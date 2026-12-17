@@ -21,7 +21,7 @@ COPY agents/rag agents/rag
 TAIL = """USER app
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=4s --start-period=30s CMD ["python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
-CMD ["uvicorn", "{mod}", "--host", "0.0.0.0", "--port", "8000", "--no-access-log", "--no-server-header"]
+CMD ["uvicorn", "{mod}", "--host", "0.0.0.0", "--port", "8000", "--no-access-log", "--no-server-header", "--timeout-keep-alive", "75"]
 """
 for p in sorted((ROOT / "agents").glob("*/main.py")):
     d = p.parent.name

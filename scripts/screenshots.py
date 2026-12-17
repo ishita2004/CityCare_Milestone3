@@ -29,6 +29,7 @@ def main() -> None:
     ap.add_argument("--only", default="")
     ap.add_argument("--out", default="docs/screenshots/app")
     ap.add_argument("--hours", type=int, default=0)
+    ap.add_argument("--no-dashboards", action="store_true", help="local set-up: the dashboards need Azure Log Analytics")
     a = ap.parse_args()
     out = ROOT / a.out
     out.mkdir(parents=True, exist_ok=True)
@@ -55,6 +56,8 @@ def main() -> None:
             for n in range(page.locator("nav button").count()):
                 item = page.locator("nav button").nth(n)
                 name = item.inner_text().strip().lower().replace(" ", "-")
+                if name == "dashboards" and a.no_dashboards:
+                    continue
                 item.click()
                 page.wait_for_load_state("networkidle")
                 page.wait_for_timeout(700)

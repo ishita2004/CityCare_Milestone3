@@ -65,7 +65,7 @@ With 200 people at the same time no request failed, but a booking took 8.4 secon
 
 ## Real incident: monitoring resources deleted from the shared resource group
 
-**What happened.** On 17 December 2026, between 12:33 and 12:41 UTC, another account deleted resources in the shared resource group through the Azure portal. Other projects were affected too. We do not know the reason; a general clean-up is likely.
+**What happened.** On 17 December 2026, between 12:33 and 12:41 UTC, another account deleted resources in the shared resource group through the Azure portal. A second round between 13:23 and 13:26 UTC removed 12 of our container apps. Other projects were affected too. We do not know the reason; a general clean-up is likely.
 
 | Item | State at 12:46 UTC |
 |---|---|
@@ -75,14 +75,24 @@ With 200 people at the same time no request failed, but a booking took 8.4 secon
 | Dashboard workbooks | 2 left. The dashboards in the web app do not depend on them |
 | 20 container apps, database, Key Vault, log store | Still there |
 
-**Effect.** The site still answered at 12:46. A container that restarts on a new node cannot download its image, so the site can fail at any time. Release r7 (staff account in the audit log, corrected administrator menu) could not be published.
+| Item | State at 14:32 UTC |
+|---|---|
+| Container apps | 8 left: notification, operations, orchestrator, lab-results, patient, pharmacy, pharmacy-safety, triage |
+| Deleted between 13:23 and 13:26 | gateway, identity, appointment, bed, billing, billing-insurance, broker, clinical-docs, concierge, doctor, emr, lab |
+| Container registry, alert notification group | None in the resource group |
+| Dashboard workbooks | 1 left |
+| Database server, Key Vault, log store | Still there |
 
-**How it was found.** Not by an alert: the upload of the new release was refused. The activity log then showed the deletions.
+**Effect.** The site still answered at 12:46. Since 13:25 it is down: the gateway was its only public address, and sign-in, booking and the broker are gone too. The 8 apps that are left cannot download their image if they restart. Release r7 (staff account in the audit log, corrected administrator menu) could not be published.
+
+**How it was found.** Not by an alert: the upload of the new release was refused. The activity log then showed the deletions. The second round was found by a manual check at 14:32.
 
 | Action | State |
 |---|---|
-| Ask the manager of the resource group whether the project can stay, or use a separate group | Open |
-| Deploy the registry, alerts and workbooks again from `infra/`, then release r7 | Open, after that answer |
+| Get a new, separate resource group | Open |
+| Deploy the registry, the 12 apps, alerts and workbooks again from `infra/`, with the latest release | Open, needs the new group. A first try at 15:01 was stopped by the deletion of the group |
 | Put a delete lock on the resource group of the project | Proposed |
+
+**Final state.** At 15:02 UTC the owner of the shared resource group deleted the whole group, with the projects of all teams. Nothing of the platform is left on Azure, including its database and logs. The code, the infrastructure templates, the measured results and the pictures are in this repository, and the platform runs locally.
 
 **Lesson.** Monitoring cannot report its own removal. Production needs its own resource group with a delete lock.

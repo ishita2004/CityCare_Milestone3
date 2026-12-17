@@ -49,7 +49,10 @@ if k6:
             ("Booking p95", "< 800 ms", f"{x('booking_ms', 'p(95)'):.0f} ms", x("booking_ms", "p(95)") < 800),
             ("Bookings without a 5xx", "> 99 %", f"{100 * x('booking_no_5xx', 'rate'):.2f} %", x("booking_no_5xx", "rate") > .99),
             ("Failed requests", "< 2 %", f"{100 * x('http_req_failed', 'rate'):.2f} %", x("http_req_failed", "rate") < .02)]]
-        out.append(f"\n{x('http_reqs', 'count'):.0f} requests and {x('booked', 'count'):.0f} bookings in {lo['state']['testRunDurationMs'] / 60000:.1f} minutes, ramp-up included. {x('http_req_failed', 'passes'):.0f} requests failed, most of them because the connection was closed. The likely cause is the web server's limit of five seconds for idle connections; this is not proven yet and is in the [backlog](backlog.md).")
+        out.append(f"\n{x('http_reqs', 'count'):.0f} requests and {x('booked', 'count'):.0f} bookings in {lo['state']['testRunDurationMs'] / 60000:.1f} minutes, ramp-up included. {x('http_req_failed', 'passes'):.0f} requests failed.")
+        if lb := load("load-local-before.json"):
+            y = lambda n, k: lb["metrics"][n]["values"].get(k, 0)
+            out.append(f"\nThe run before had {y('http_req_failed', 'passes'):.0f} failed requests and a booking p95 of {y('booking_ms', 'p(95)'):.0f} ms. Between the two runs the web servers were changed to keep idle connections open for 75 seconds instead of five. Eight minutes after the load the local broker still had about 6000 events to deliver, so confirmations were late in that time.")
 else:
     out.append(NOT)
 out.append("\n## Security tests\n")

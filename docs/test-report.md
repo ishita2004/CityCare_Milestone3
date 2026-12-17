@@ -104,11 +104,13 @@ The full ten minutes with 200 people were run against the local Docker set-up. A
 
 | Measure | Target | Measured | Met |
 |---|---|---|---|
-| Booking p95 | < 800 ms | 6057 ms | **no** |
-| Bookings without a 5xx | > 99 % | 99.79 % | yes |
-| Failed requests | < 2 % | 0.16 % | yes |
+| Booking p95 | < 800 ms | 1696 ms | **no** |
+| Bookings without a 5xx | > 99 % | 100.00 % | yes |
+| Failed requests | < 2 % | 0.00 % | yes |
 
-21381 requests and 6450 bookings in 11.5 minutes, ramp-up included. 34 requests failed, most of them because the connection was closed. The likely cause is the web server's limit of five seconds for idle connections; this is not proven yet and is in the [backlog](backlog.md).
+35357 requests and 10693 bookings in 11.5 minutes, ramp-up included. 0 requests failed.
+
+The run before had 34 failed requests and a booking p95 of 6057 ms. Between the two runs the web servers were changed to keep idle connections open for 75 seconds instead of five. Eight minutes after the load the local broker still had about 6000 events to deliver, so confirmations were late in that time.
 
 ## Security tests
 

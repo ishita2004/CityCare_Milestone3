@@ -55,6 +55,8 @@ A service or agent is done when:
 | Redeploy on an empty resource group (T10) | No right to create a group |
 | GitHub Actions run | Needs the repository to be pushed |
 | Operations agent in Microsoft Agent Framework | Optional in the brief, left out |
-| Keep idle connections open longer than five seconds (`--timeout-keep-alive`), then repeat the load test | Likely cause of the 34 failed requests in the ten-minute local test |
-| Restore the deleted Azure registry, alerts and workbooks, then publish release r7 | Waits for the manager of the shared resource group |
+| Restore the deleted Azure registry, 12 container apps, alerts and workbooks, with the latest release | The whole resource group was deleted on 17 December 2026. Needs a new resource group |
 | Repeat drills 1, 3 and 4 | Needs the alerts above |
+| Triage suggestion without a model | By design the triage agent then asks for an assessment in person. The other agents have a rule-based answer |
+| Pictures of the Application Map, an end-to-end trace and Live Metrics in the Azure portal, and one set per drill | Not taken before the resource group was deleted. The service map table is in the platform dashboard picture |
+| Proof that every alert fires | 7 of 12 alert types are in the [alerts picture](screenshots/app/operations-queues-and-alerts.png). Not shown: failure-rate, critical-lab-late, database-pressure, llm-throttled, token-budget |

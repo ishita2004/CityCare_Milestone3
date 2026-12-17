@@ -1,6 +1,6 @@
 """Run the unit, integration and contract tests of every service, each in its own process (own app, own database).
 
-    python scripts/test.py [service ...]      needs PostgreSQL: docker compose up -d postgres
+    python scripts/test.py [service ...]      needs PostgreSQL: docker compose up -d --wait postgres-test
 """
 import os
 import pathlib
