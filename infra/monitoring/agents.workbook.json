@@ -1,0 +1,260 @@
+{
+ "version": "Notebook/1.0",
+ "items": [
+  {
+   "type": 1,
+   "content": {
+    "json": "# Agents and LLM\nAudience: AI engineers, administrators. Synthetic data only."
+   },
+   "name": "title"
+  },
+  {
+   "type": 9,
+   "name": "parameters",
+   "content": {
+    "version": "KqlParameterItem/1.0",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "parameters": [
+     {
+      "id": "84d28b04-a500-5f92-a9ca-fae539052a88",
+      "version": "KqlParameterItem/1.0",
+      "name": "TimeRange",
+      "type": 4,
+      "isRequired": true,
+      "value": {
+       "durationMs": 86400000
+      },
+      "typeSettings": {
+       "selectableValues": [
+        {
+         "durationMs": 3600000
+        },
+        {
+         "durationMs": 14400000
+        },
+        {
+         "durationMs": 86400000
+        },
+        {
+         "durationMs": 172800000
+        },
+        {
+         "durationMs": 604800000
+        }
+       ]
+      }
+     },
+     {
+      "id": "ea9cbe41-319d-54d7-a155-320e3331ab61",
+      "version": "KqlParameterItem/1.0",
+      "name": "Service",
+      "type": 2,
+      "isRequired": true,
+      "value": "*",
+      "query": "AppRequests | where TimeGenerated > ago(7d) | distinct AppRoleName | project value = AppRoleName, label = AppRoleName | union (print value = '*', label = 'All services') | order by value asc",
+      "queryType": 0,
+      "resourceType": "microsoft.operationalinsights/workspaces"
+     }
+    ]
+   }
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.runs' | summarize round(100.0 * sumif(Sum, tostring(Properties['status']) != 'failed') / sum(Sum), 1)",
+    "size": 4,
+    "title": "Agent runs without system error (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-0"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.tokens' | summarize sum(Sum)",
+    "size": 4,
+    "title": "Tokens used",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-1"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.tokens' | summarize round(sumif(Sum, tostring(Properties['kind']) == 'input') * 0.05 / 1000000 + sumif(Sum, tostring(Properties['kind']) == 'output') * 0.40 / 1000000, 4)",
+    "size": 4,
+    "title": "Estimated model cost (USD)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-2"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.rag.requests' | summarize round(100.0 * sumif(Sum, tostring(Properties['result']) == 'empty') / sum(Sum), 1)",
+    "size": 4,
+    "title": "Empty retrieval rate (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-3"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.runs' | summarize sum(Sum) by bin(TimeGenerated, {TimeRange:grain}), Agent = tostring(Properties['agent'])",
+    "size": 1,
+    "title": "Runs by agent",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-4"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.runs' | summarize Runs = sum(Sum) by Agent = tostring(Properties['agent']), Status = tostring(Properties['status']) | order by Runs desc",
+    "size": 1,
+    "title": "Runs by agent and status",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "50",
+   "name": "panel-5"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppDependencies | where TimeGenerated {TimeRange} and Name == 'agent.run' | summarize Runs = count(), p50_ms = round(percentile(DurationMs, 50)), p95_ms = round(percentile(DurationMs, 95)) by Agent = tostring(Properties['agent']) | order by p95_ms desc",
+    "size": 1,
+    "title": "Agent response time",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "50",
+   "name": "panel-6"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.guardrail_blocks' | summarize Blocks = sum(Sum) by Rule = tostring(Properties['rule']) | order by Blocks desc",
+    "size": 1,
+    "title": "Guardrail blocks by rule",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "barchart"
+   },
+   "customWidth": "50",
+   "name": "panel-7"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.approvals' | summarize Approvals = sum(Sum) by Status = tostring(Properties['status'])",
+    "size": 1,
+    "title": "Approvals",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "barchart"
+   },
+   "customWidth": "50",
+   "name": "panel-8"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.approval_wait_ms' | summarize round(sum(Sum) / sum(ItemCount) / 60000, 1) by bin(TimeGenerated, {TimeRange:grain}), Agent = tostring(Properties['agent'])",
+    "size": 1,
+    "title": "Approval waiting time, average (min)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-9"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.tokens' | summarize Input = sumif(Sum, tostring(Properties['kind']) == 'input'), Output = sumif(Sum, tostring(Properties['kind']) == 'output') by Day = format_datetime(TimeGenerated, 'yyyy-MM-dd'), Agent = tostring(Properties['agent']) | extend Cost_USD = round(Input * 0.05 / 1000000 + Output * 0.40 / 1000000, 5) | order by Day desc, Input desc",
+    "size": 1,
+    "title": "Tokens and cost per agent and day",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "100",
+   "name": "panel-10"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppDependencies | where TimeGenerated {TimeRange} and Name == 'llm.call' | summarize round(percentile(DurationMs, 95)) by bin(TimeGenerated, {TimeRange:grain})",
+    "size": 1,
+    "title": "Model latency p95 (ms)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-11"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.errors' | summarize Errors = sum(Sum) by Code = tostring(Properties['code'])",
+    "size": 1,
+    "title": "Model errors by code",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "barchart"
+   },
+   "customWidth": "50",
+   "name": "panel-12"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.rag.latency_ms' | summarize round(sum(Sum) / sum(ItemCount)) by bin(TimeGenerated, {TimeRange:grain}), Source = tostring(Properties['backend'])",
+    "size": 1,
+    "title": "Retrieval latency, average (ms)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-13"
+  }
+ ],
+ "$schema": "https://github.com/Microsoft/Application-Insights-Workbooks/blob/master/schema/workbook.json"
+}

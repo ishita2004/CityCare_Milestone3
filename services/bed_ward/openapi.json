@@ -1,0 +1,609 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Bed and Ward Service",
+  "version": "1.0.0"
+ },
+ "paths": {
+  "/health": {
+   "get": {
+    "tags": [
+     "health"
+    ],
+    "summary": "Health",
+    "operationId": "health_health_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/ready": {
+   "get": {
+    "tags": [
+     "health"
+    ],
+    "summary": "Ready",
+    "operationId": "ready_ready_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/wards/occupancy": {
+   "get": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Occupancy",
+    "operationId": "occupancy_v1_wards_occupancy_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/beds": {
+   "get": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Beds",
+    "operationId": "beds_v1_beds_get",
+    "parameters": [
+     {
+      "name": "ward",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Ward"
+      }
+     },
+     {
+      "name": "status",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "title": "Status"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/beds/{bed_id}": {
+   "put": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Set Bed",
+    "operationId": "set_bed_v1_beds__bed_id__put",
+    "parameters": [
+     {
+      "name": "bed_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Bed Id"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/BedPatch"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/admissions": {
+   "get": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Admissions",
+    "operationId": "admissions_v1_admissions_get",
+    "parameters": [
+     {
+      "name": "status",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "null"
+        }
+       ],
+       "default": "admitted",
+       "title": "Status"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   },
+   "post": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Admit",
+    "operationId": "admit_v1_admissions_post",
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/Admit"
+       }
+      }
+     }
+    },
+    "responses": {
+     "201": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/admissions/{admission_id}/transfer": {
+   "post": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Transfer",
+    "operationId": "transfer_v1_admissions__admission_id__transfer_post",
+    "parameters": [
+     {
+      "name": "admission_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Admission Id"
+      }
+     }
+    ],
+    "requestBody": {
+     "required": true,
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/Transfer"
+       }
+      }
+     }
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/admissions/{admission_id}/discharge": {
+   "post": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Discharge",
+    "operationId": "discharge_v1_admissions__admission_id__discharge_post",
+    "parameters": [
+     {
+      "name": "admission_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Admission Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/admissions/{admission_id}/cancel": {
+   "post": {
+    "tags": [
+     "beds and wards"
+    ],
+    "summary": "Cancel",
+    "description": "Saga compensation: frees the bed and tells EMR and Billing to undo their part.",
+    "operationId": "cancel_v1_admissions__admission_id__cancel_post",
+    "parameters": [
+     {
+      "name": "admission_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Admission Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/failed-work": {
+   "get": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "List Failed",
+    "operationId": "list_failed_v1_ops_failed_work_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/failed-work/{work_id}/redrive": {
+   "post": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Redrive",
+    "operationId": "redrive_v1_ops_failed_work__work_id__redrive_post",
+    "parameters": [
+     {
+      "name": "work_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "integer",
+       "title": "Work Id"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/outbox/replay": {
+   "post": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Replay",
+    "description": "Send already-published events again (consumers are idempotent). Used after a broker loss.",
+    "operationId": "replay_v1_ops_outbox_replay_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "items": {
+         "type": "string"
+        },
+        "type": "array",
+        "title": "Event Ids"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Admit": {
+    "properties": {
+     "patient_id": {
+      "type": "string",
+      "maxLength": 32,
+      "title": "Patient Id"
+     },
+     "doctor_id": {
+      "type": "string",
+      "maxLength": 32,
+      "title": "Doctor Id"
+     },
+     "ward": {
+      "type": "string",
+      "maxLength": 16,
+      "title": "Ward"
+     }
+    },
+    "type": "object",
+    "required": [
+     "patient_id",
+     "doctor_id",
+     "ward"
+    ],
+    "title": "Admit"
+   },
+   "BedPatch": {
+    "properties": {
+     "status": {
+      "type": "string",
+      "pattern": "^(free|cleaning|out_of_service)$",
+      "title": "Status"
+     }
+    },
+    "type": "object",
+    "required": [
+     "status"
+    ],
+    "title": "BedPatch"
+   },
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "type": "array",
+      "title": "Detail"
+     }
+    },
+    "type": "object",
+    "title": "HTTPValidationError"
+   },
+   "Transfer": {
+    "properties": {
+     "ward": {
+      "type": "string",
+      "maxLength": 16,
+      "title": "Ward"
+     }
+    },
+    "type": "object",
+    "required": [
+     "ward"
+    ],
+    "title": "Transfer"
+   },
+   "ValidationError": {
+    "properties": {
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "type": "array",
+      "title": "Location"
+     },
+     "msg": {
+      "type": "string",
+      "title": "Message"
+     },
+     "type": {
+      "type": "string",
+      "title": "Error Type"
+     },
+     "input": {
+      "title": "Input"
+     },
+     "ctx": {
+      "type": "object",
+      "title": "Context"
+     }
+    },
+    "type": "object",
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError"
+   }
+  }
+ }
+}

@@ -1,0 +1,2856 @@
+[
+ {
+  "id": "P-0001",
+  "name": "Odika Thakkar",
+  "gender": "female",
+  "dob": "2007-08-14",
+  "phone": "+91-00000-10001",
+  "email": "patient1@example.invalid",
+  "address": "82 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700001",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0002",
+  "name": "Isaac Salvi",
+  "gender": "male",
+  "dob": "2015-11-20",
+  "phone": "+91-00000-10002",
+  "email": "patient2@example.invalid",
+  "address": "201 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700002",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0003",
+  "name": "Urvi Khatri",
+  "gender": "female",
+  "dob": "1938-04-22",
+  "phone": "+91-00000-10003",
+  "email": "patient3@example.invalid",
+  "address": "158 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700003",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0004",
+  "name": "Christopher Mani",
+  "gender": "male",
+  "dob": "1951-04-22",
+  "phone": "+91-00000-10004",
+  "email": "patient4@example.invalid",
+  "address": "174 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700004",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0005",
+  "name": "Abdul Swaminathan",
+  "gender": "male",
+  "dob": "1980-09-22",
+  "phone": "+91-00000-10005",
+  "email": "patient5@example.invalid",
+  "address": "207 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700005",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0006",
+  "name": "Rushil Krishnamurthy",
+  "gender": "male",
+  "dob": "1985-04-11",
+  "phone": "+91-00000-10006",
+  "email": "patient6@example.invalid",
+  "address": "74 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700006",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "nsaid",
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0007",
+  "name": "Raghav Varghese",
+  "gender": "male",
+  "dob": "2024-10-02",
+  "phone": "+91-00000-10007",
+  "email": "patient7@example.invalid",
+  "address": "109 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700007",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0008",
+  "name": "Onkar Chakraborty",
+  "gender": "male",
+  "dob": "2013-10-30",
+  "phone": "+91-00000-10008",
+  "email": "patient8@example.invalid",
+  "address": "102 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0009",
+  "name": "Mitali Shankar",
+  "gender": "female",
+  "dob": "1957-02-18",
+  "phone": "+91-00000-10009",
+  "email": "patient9@example.invalid",
+  "address": "148 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700009",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "latex",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0010",
+  "name": "Advik Pillay",
+  "gender": "male",
+  "dob": "1987-06-09",
+  "phone": "+91-00000-10010",
+  "email": "patient10@example.invalid",
+  "address": "121 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700010",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut",
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0011",
+  "name": "Siddharth Chana",
+  "gender": "male",
+  "dob": "1992-03-26",
+  "phone": "+91-00000-10011",
+  "email": "patient11@example.invalid",
+  "address": "183 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0012",
+  "name": "Dalbir Sandal",
+  "gender": "male",
+  "dob": "2006-11-16",
+  "phone": "+91-00000-10012",
+  "email": "patient12@example.invalid",
+  "address": "207 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0013",
+  "name": "Rushil Vohra",
+  "gender": "male",
+  "dob": "1973-02-28",
+  "phone": "+91-00000-10013",
+  "email": "patient13@example.invalid",
+  "address": "3 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700013",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0014",
+  "name": "Wakeeta Varghese",
+  "gender": "female",
+  "dob": "2008-06-16",
+  "phone": "+91-00000-10014",
+  "email": "patient14@example.invalid",
+  "address": "67 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700014",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0015",
+  "name": "Jasmit Dayal",
+  "gender": "female",
+  "dob": "1944-08-12",
+  "phone": "+91-00000-10015",
+  "email": "patient15@example.invalid",
+  "address": "213 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700015",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0016",
+  "name": "Tanish Singhal",
+  "gender": "male",
+  "dob": "1957-05-05",
+  "phone": "+91-00000-10016",
+  "email": "patient16@example.invalid",
+  "address": "116 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "macrolide",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0017",
+  "name": "Ishwar Dara",
+  "gender": "male",
+  "dob": "2023-04-01",
+  "phone": "+91-00000-10017",
+  "email": "patient17@example.invalid",
+  "address": "232 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700017",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "macrolide",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0018",
+  "name": "Wahab Krishnamurthy",
+  "gender": "male",
+  "dob": "2014-02-23",
+  "phone": "+91-00000-10018",
+  "email": "patient18@example.invalid",
+  "address": "235 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700018",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0019",
+  "name": "Nikita Thaker",
+  "gender": "female",
+  "dob": "2003-02-19",
+  "phone": "+91-00000-10019",
+  "email": "patient19@example.invalid",
+  "address": "157 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0020",
+  "name": "Tarak Jain",
+  "gender": "male",
+  "dob": "1978-01-09",
+  "phone": "+91-00000-10020",
+  "email": "patient20@example.invalid",
+  "address": "172 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0021",
+  "name": "Aayush Bali",
+  "gender": "male",
+  "dob": "1958-05-09",
+  "phone": "+91-00000-10021",
+  "email": "patient21@example.invalid",
+  "address": "171 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700021",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0022",
+  "name": "Yash Parsa",
+  "gender": "male",
+  "dob": "1965-02-26",
+  "phone": "+91-00000-10022",
+  "email": "patient22@example.invalid",
+  "address": "151 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700022",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0023",
+  "name": "Watika Shukla",
+  "gender": "female",
+  "dob": "2007-07-18",
+  "phone": "+91-00000-10023",
+  "email": "patient23@example.invalid",
+  "address": "240 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700023",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0024",
+  "name": "Urishilla Bandi",
+  "gender": "female",
+  "dob": "1977-06-09",
+  "phone": "+91-00000-10024",
+  "email": "patient24@example.invalid",
+  "address": "97 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700024",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0025",
+  "name": "Vasudha Chaudhari",
+  "gender": "female",
+  "dob": "1997-08-19",
+  "phone": "+91-00000-10025",
+  "email": "patient25@example.invalid",
+  "address": "214 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700025",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0026",
+  "name": "Upkaar Goswami",
+  "gender": "male",
+  "dob": "1995-11-28",
+  "phone": "+91-00000-10026",
+  "email": "patient26@example.invalid",
+  "address": "84 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700026",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0027",
+  "name": "Azad Lata",
+  "gender": "male",
+  "dob": "2005-10-17",
+  "phone": "+91-00000-10027",
+  "email": "patient27@example.invalid",
+  "address": "243 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700027",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0028",
+  "name": "Chasmum Hayer",
+  "gender": "female",
+  "dob": "1993-12-09",
+  "phone": "+91-00000-10028",
+  "email": "patient28@example.invalid",
+  "address": "112 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700028",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0029",
+  "name": "Umang Atwal",
+  "gender": "male",
+  "dob": "1950-07-03",
+  "phone": "+91-00000-10029",
+  "email": "patient29@example.invalid",
+  "address": "9 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700029",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "latex",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0030",
+  "name": "Upkaar Chacko",
+  "gender": "male",
+  "dob": "2020-12-30",
+  "phone": "+91-00000-10030",
+  "email": "patient30@example.invalid",
+  "address": "223 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0031",
+  "name": "Krishna Dara",
+  "gender": "female",
+  "dob": "2022-06-27",
+  "phone": "+91-00000-10031",
+  "email": "patient31@example.invalid",
+  "address": "166 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700031",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide",
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0032",
+  "name": "Krish Parikh",
+  "gender": "male",
+  "dob": "1959-01-09",
+  "phone": "+91-00000-10032",
+  "email": "patient32@example.invalid",
+  "address": "109 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700032",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0033",
+  "name": "Nirja Swamy",
+  "gender": "female",
+  "dob": "1956-04-25",
+  "phone": "+91-00000-10033",
+  "email": "patient33@example.invalid",
+  "address": "89 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700033",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0034",
+  "name": "Warjas Deep",
+  "gender": "male",
+  "dob": "2019-05-14",
+  "phone": "+91-00000-10034",
+  "email": "patient34@example.invalid",
+  "address": "46 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700034",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0035",
+  "name": "Brijesh Sahni",
+  "gender": "male",
+  "dob": "1959-10-02",
+  "phone": "+91-00000-10035",
+  "email": "patient35@example.invalid",
+  "address": "209 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700035",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0036",
+  "name": "Niharika Tripathi",
+  "gender": "female",
+  "dob": "1994-01-14",
+  "phone": "+91-00000-10036",
+  "email": "patient36@example.invalid",
+  "address": "225 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700036",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0037",
+  "name": "Falguni Venkatesh",
+  "gender": "female",
+  "dob": "1964-09-23",
+  "phone": "+91-00000-10037",
+  "email": "patient37@example.invalid",
+  "address": "247 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700037",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0038",
+  "name": "Advika Cherian",
+  "gender": "female",
+  "dob": "1990-12-13",
+  "phone": "+91-00000-10038",
+  "email": "patient38@example.invalid",
+  "address": "29 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700038",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0039",
+  "name": "Atharv Palan",
+  "gender": "male",
+  "dob": "2025-12-01",
+  "phone": "+91-00000-10039",
+  "email": "patient39@example.invalid",
+  "address": "172 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700039",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0040",
+  "name": "Agastya Bal",
+  "gender": "male",
+  "dob": "2007-06-04",
+  "phone": "+91-00000-10040",
+  "email": "patient40@example.invalid",
+  "address": "44 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700040",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "sulfonamide",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0041",
+  "name": "Nihal Mitter",
+  "gender": "male",
+  "dob": "1999-03-23",
+  "phone": "+91-00000-10041",
+  "email": "patient41@example.invalid",
+  "address": "71 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700041",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0042",
+  "name": "Divya Tank",
+  "gender": "female",
+  "dob": "2001-06-17",
+  "phone": "+91-00000-10042",
+  "email": "patient42@example.invalid",
+  "address": "67 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700042",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0043",
+  "name": "Faraj Venkatesh",
+  "gender": "male",
+  "dob": "1966-02-17",
+  "phone": "+91-00000-10043",
+  "email": "patient43@example.invalid",
+  "address": "248 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700043",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0044",
+  "name": "Om Shanker",
+  "gender": "male",
+  "dob": "2019-05-18",
+  "phone": "+91-00000-10044",
+  "email": "patient44@example.invalid",
+  "address": "32 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700044",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0045",
+  "name": "Bhavya Rastogi",
+  "gender": "female",
+  "dob": "1942-08-10",
+  "phone": "+91-00000-10045",
+  "email": "patient45@example.invalid",
+  "address": "237 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700045",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0046",
+  "name": "Harini Bath",
+  "gender": "female",
+  "dob": "2012-02-07",
+  "phone": "+91-00000-10046",
+  "email": "patient46@example.invalid",
+  "address": "176 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700046",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0047",
+  "name": "Upkaar Gulati",
+  "gender": "male",
+  "dob": "2003-10-23",
+  "phone": "+91-00000-10047",
+  "email": "patient47@example.invalid",
+  "address": "15 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0048",
+  "name": "Dhruv Wagle",
+  "gender": "male",
+  "dob": "1967-09-23",
+  "phone": "+91-00000-10048",
+  "email": "patient48@example.invalid",
+  "address": "75 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0049",
+  "name": "Gaurika Grewal",
+  "gender": "female",
+  "dob": "1991-01-13",
+  "phone": "+91-00000-10049",
+  "email": "patient49@example.invalid",
+  "address": "139 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0050",
+  "name": "Unnati Walia",
+  "gender": "female",
+  "dob": "1994-04-26",
+  "phone": "+91-00000-10050",
+  "email": "patient50@example.invalid",
+  "address": "31 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700050",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0051",
+  "name": "Rehaan Mody",
+  "gender": "male",
+  "dob": "1963-06-09",
+  "phone": "+91-00000-10051",
+  "email": "patient51@example.invalid",
+  "address": "149 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700051",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0052",
+  "name": "Gagan Lall",
+  "gender": "male",
+  "dob": "2001-02-05",
+  "phone": "+91-00000-10052",
+  "email": "patient52@example.invalid",
+  "address": "170 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700052",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0053",
+  "name": "Sarthak Mani",
+  "gender": "male",
+  "dob": "2001-08-12",
+  "phone": "+91-00000-10053",
+  "email": "patient53@example.invalid",
+  "address": "228 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700053",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0054",
+  "name": "Omaja Venkataraman",
+  "gender": "female",
+  "dob": "2003-07-26",
+  "phone": "+91-00000-10054",
+  "email": "patient54@example.invalid",
+  "address": "71 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700054",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0055",
+  "name": "Dipta Vyas",
+  "gender": "female",
+  "dob": "2009-05-15",
+  "phone": "+91-00000-10055",
+  "email": "patient55@example.invalid",
+  "address": "242 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700055",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0056",
+  "name": "Champak Kala",
+  "gender": "male",
+  "dob": "1969-06-11",
+  "phone": "+91-00000-10056",
+  "email": "patient56@example.invalid",
+  "address": "88 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700056",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0057",
+  "name": "Chakradhar Sha",
+  "gender": "male",
+  "dob": "2025-11-01",
+  "phone": "+91-00000-10057",
+  "email": "patient57@example.invalid",
+  "address": "15 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0058",
+  "name": "Samar Gopal",
+  "gender": "male",
+  "dob": "1941-08-29",
+  "phone": "+91-00000-10058",
+  "email": "patient58@example.invalid",
+  "address": "88 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0059",
+  "name": "Farhan Pandey",
+  "gender": "male",
+  "dob": "2014-06-13",
+  "phone": "+91-00000-10059",
+  "email": "patient59@example.invalid",
+  "address": "141 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0060",
+  "name": "Christopher Mand",
+  "gender": "male",
+  "dob": "2013-08-08",
+  "phone": "+91-00000-10060",
+  "email": "patient60@example.invalid",
+  "address": "40 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700060",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0061",
+  "name": "Manan Loyal",
+  "gender": "male",
+  "dob": "2013-08-05",
+  "phone": "+91-00000-10061",
+  "email": "patient61@example.invalid",
+  "address": "204 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700061",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0062",
+  "name": "Chandresh Lalla",
+  "gender": "male",
+  "dob": "1951-01-31",
+  "phone": "+91-00000-10062",
+  "email": "patient62@example.invalid",
+  "address": "140 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0063",
+  "name": "Harinakshi Cherian",
+  "gender": "female",
+  "dob": "1946-03-08",
+  "phone": "+91-00000-10063",
+  "email": "patient63@example.invalid",
+  "address": "218 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0064",
+  "name": "Hiral Cherian",
+  "gender": "female",
+  "dob": "2006-11-29",
+  "phone": "+91-00000-10064",
+  "email": "patient64@example.invalid",
+  "address": "248 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700064",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "macrolide",
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0065",
+  "name": "Lakshit Bhatt",
+  "gender": "male",
+  "dob": "1977-07-27",
+  "phone": "+91-00000-10065",
+  "email": "patient65@example.invalid",
+  "address": "80 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700065",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0066",
+  "name": "Faris Lal",
+  "gender": "male",
+  "dob": "1972-10-25",
+  "phone": "+91-00000-10066",
+  "email": "patient66@example.invalid",
+  "address": "139 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700066",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0067",
+  "name": "Advika Sabharwal",
+  "gender": "female",
+  "dob": "1972-12-10",
+  "phone": "+91-00000-10067",
+  "email": "patient67@example.invalid",
+  "address": "217 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700067",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0068",
+  "name": "Advika Bhandari",
+  "gender": "female",
+  "dob": "1951-02-01",
+  "phone": "+91-00000-10068",
+  "email": "patient68@example.invalid",
+  "address": "185 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700068",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0069",
+  "name": "Alka Mukherjee",
+  "gender": "female",
+  "dob": "1954-09-14",
+  "phone": "+91-00000-10069",
+  "email": "patient69@example.invalid",
+  "address": "8 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0070",
+  "name": "Parth Murty",
+  "gender": "male",
+  "dob": "2000-01-11",
+  "phone": "+91-00000-10070",
+  "email": "patient70@example.invalid",
+  "address": "78 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700070",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0071",
+  "name": "Tamanna Mutti",
+  "gender": "female",
+  "dob": "2020-09-05",
+  "phone": "+91-00000-10071",
+  "email": "patient71@example.invalid",
+  "address": "84 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700071",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0072",
+  "name": "Vihaan Sandhu",
+  "gender": "male",
+  "dob": "1954-03-20",
+  "phone": "+91-00000-10072",
+  "email": "patient72@example.invalid",
+  "address": "166 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700072",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0073",
+  "name": "Yamini Krishnamurthy",
+  "gender": "female",
+  "dob": "1990-11-28",
+  "phone": "+91-00000-10073",
+  "email": "patient73@example.invalid",
+  "address": "213 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700073",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0074",
+  "name": "Rachana Bhardwaj",
+  "gender": "female",
+  "dob": "1997-05-26",
+  "phone": "+91-00000-10074",
+  "email": "patient74@example.invalid",
+  "address": "200 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0075",
+  "name": "Megha Narayanan",
+  "gender": "female",
+  "dob": "1977-05-14",
+  "phone": "+91-00000-10075",
+  "email": "patient75@example.invalid",
+  "address": "44 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700075",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut",
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0076",
+  "name": "Manthan Saha",
+  "gender": "male",
+  "dob": "1981-05-11",
+  "phone": "+91-00000-10076",
+  "email": "patient76@example.invalid",
+  "address": "81 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700076",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "nsaid",
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0077",
+  "name": "Onveer Hora",
+  "gender": "male",
+  "dob": "2014-04-17",
+  "phone": "+91-00000-10077",
+  "email": "patient77@example.invalid",
+  "address": "213 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0078",
+  "name": "Daksh Gaba",
+  "gender": "male",
+  "dob": "2022-03-15",
+  "phone": "+91-00000-10078",
+  "email": "patient78@example.invalid",
+  "address": "191 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700078",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0079",
+  "name": "Daniel Barad",
+  "gender": "male",
+  "dob": "1955-01-24",
+  "phone": "+91-00000-10079",
+  "email": "patient79@example.invalid",
+  "address": "214 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700079",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0080",
+  "name": "Nidhi Balakrishnan",
+  "gender": "female",
+  "dob": "1995-10-09",
+  "phone": "+91-00000-10080",
+  "email": "patient80@example.invalid",
+  "address": "140 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700080",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0081",
+  "name": "Rachana Sagar",
+  "gender": "female",
+  "dob": "1990-03-28",
+  "phone": "+91-00000-10081",
+  "email": "patient81@example.invalid",
+  "address": "69 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700081",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0082",
+  "name": "Jagdish Sama",
+  "gender": "male",
+  "dob": "1967-11-04",
+  "phone": "+91-00000-10082",
+  "email": "patient82@example.invalid",
+  "address": "173 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700082",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0083",
+  "name": "Hemani Balakrishnan",
+  "gender": "female",
+  "dob": "2011-08-20",
+  "phone": "+91-00000-10083",
+  "email": "patient83@example.invalid",
+  "address": "109 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700083",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0084",
+  "name": "Lakshmi Divan",
+  "gender": "female",
+  "dob": "1969-01-09",
+  "phone": "+91-00000-10084",
+  "email": "patient84@example.invalid",
+  "address": "3 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700084",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0085",
+  "name": "Abhiram Malhotra",
+  "gender": "male",
+  "dob": "2011-08-11",
+  "phone": "+91-00000-10085",
+  "email": "patient85@example.invalid",
+  "address": "214 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0086",
+  "name": "Turvi Lalla",
+  "gender": "female",
+  "dob": "1980-10-18",
+  "phone": "+91-00000-10086",
+  "email": "patient86@example.invalid",
+  "address": "10 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0087",
+  "name": "Chanchal Gola",
+  "gender": "female",
+  "dob": "2013-03-21",
+  "phone": "+91-00000-10087",
+  "email": "patient87@example.invalid",
+  "address": "200 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700087",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0088",
+  "name": "Kevin Oak",
+  "gender": "male",
+  "dob": "2024-02-10",
+  "phone": "+91-00000-10088",
+  "email": "patient88@example.invalid",
+  "address": "21 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700088",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0089",
+  "name": "Baghyawati Apte",
+  "gender": "female",
+  "dob": "2023-05-30",
+  "phone": "+91-00000-10089",
+  "email": "patient89@example.invalid",
+  "address": "85 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0090",
+  "name": "Vrinda Bhardwaj",
+  "gender": "female",
+  "dob": "1968-02-25",
+  "phone": "+91-00000-10090",
+  "email": "patient90@example.invalid",
+  "address": "181 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700090",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0091",
+  "name": "Sudiksha Parsa",
+  "gender": "female",
+  "dob": "1969-08-09",
+  "phone": "+91-00000-10091",
+  "email": "patient91@example.invalid",
+  "address": "70 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0092",
+  "name": "Pavani Iyer",
+  "gender": "female",
+  "dob": "1988-12-16",
+  "phone": "+91-00000-10092",
+  "email": "patient92@example.invalid",
+  "address": "242 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0093",
+  "name": "Victor Shankar",
+  "gender": "male",
+  "dob": "2012-08-25",
+  "phone": "+91-00000-10093",
+  "email": "patient93@example.invalid",
+  "address": "156 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700093",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0094",
+  "name": "Nimrat Guha",
+  "gender": "female",
+  "dob": "1959-07-03",
+  "phone": "+91-00000-10094",
+  "email": "patient94@example.invalid",
+  "address": "165 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700094",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0095",
+  "name": "Faraj Sundaram",
+  "gender": "male",
+  "dob": "1938-09-07",
+  "phone": "+91-00000-10095",
+  "email": "patient95@example.invalid",
+  "address": "215 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0096",
+  "name": "Samarth Barad",
+  "gender": "male",
+  "dob": "2024-12-10",
+  "phone": "+91-00000-10096",
+  "email": "patient96@example.invalid",
+  "address": "78 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700096",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0097",
+  "name": "Brijesh Mistry",
+  "gender": "male",
+  "dob": "1988-09-11",
+  "phone": "+91-00000-10097",
+  "email": "patient97@example.invalid",
+  "address": "124 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700097",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0098",
+  "name": "Ekapad Chaudhuri",
+  "gender": "male",
+  "dob": "1940-06-16",
+  "phone": "+91-00000-10098",
+  "email": "patient98@example.invalid",
+  "address": "93 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700098",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0099",
+  "name": "Mitesh Basu",
+  "gender": "male",
+  "dob": "1991-06-26",
+  "phone": "+91-00000-10099",
+  "email": "patient99@example.invalid",
+  "address": "162 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700099",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0100",
+  "name": "Yauvani Dugar",
+  "gender": "female",
+  "dob": "2007-03-15",
+  "phone": "+91-00000-10100",
+  "email": "patient100@example.invalid",
+  "address": "110 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700100",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0101",
+  "name": "Brijesh Dhar",
+  "gender": "male",
+  "dob": "1990-12-06",
+  "phone": "+91-00000-10101",
+  "email": "patient101@example.invalid",
+  "address": "35 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700101",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "macrolide",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0102",
+  "name": "Leena Mukherjee",
+  "gender": "female",
+  "dob": "1943-08-15",
+  "phone": "+91-00000-10102",
+  "email": "patient102@example.invalid",
+  "address": "39 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700102",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0103",
+  "name": "Gautami Master",
+  "gender": "female",
+  "dob": "1978-02-24",
+  "phone": "+91-00000-10103",
+  "email": "patient103@example.invalid",
+  "address": "206 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700103",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0104",
+  "name": "Rachana Desai",
+  "gender": "female",
+  "dob": "1990-11-07",
+  "phone": "+91-00000-10104",
+  "email": "patient104@example.invalid",
+  "address": "36 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700104",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0105",
+  "name": "Aarna Srinivasan",
+  "gender": "female",
+  "dob": "1995-06-26",
+  "phone": "+91-00000-10105",
+  "email": "patient105@example.invalid",
+  "address": "178 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700105",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0106",
+  "name": "Frederick Varty",
+  "gender": "male",
+  "dob": "1941-12-23",
+  "phone": "+91-00000-10106",
+  "email": "patient106@example.invalid",
+  "address": "234 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700106",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0107",
+  "name": "Nakul Zacharia",
+  "gender": "male",
+  "dob": "1957-08-29",
+  "phone": "+91-00000-10107",
+  "email": "patient107@example.invalid",
+  "address": "228 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700107",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0108",
+  "name": "Akshay Dada",
+  "gender": "male",
+  "dob": "2008-01-19",
+  "phone": "+91-00000-10108",
+  "email": "patient108@example.invalid",
+  "address": "38 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0109",
+  "name": "Ridhi Bhatt",
+  "gender": "female",
+  "dob": "1988-01-17",
+  "phone": "+91-00000-10109",
+  "email": "patient109@example.invalid",
+  "address": "25 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700109",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0110",
+  "name": "Janaki Wali",
+  "gender": "female",
+  "dob": "1958-12-13",
+  "phone": "+91-00000-10110",
+  "email": "patient110@example.invalid",
+  "address": "129 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700110",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "macrolide",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0111",
+  "name": "Edhitha Cherian",
+  "gender": "female",
+  "dob": "1982-05-15",
+  "phone": "+91-00000-10111",
+  "email": "patient111@example.invalid",
+  "address": "62 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700111",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0112",
+  "name": "Damyanti Bora",
+  "gender": "female",
+  "dob": "1989-11-03",
+  "phone": "+91-00000-10112",
+  "email": "patient112@example.invalid",
+  "address": "138 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0113",
+  "name": "Nidhi Dalal",
+  "gender": "female",
+  "dob": "1985-04-18",
+  "phone": "+91-00000-10113",
+  "email": "patient113@example.invalid",
+  "address": "248 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700113",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0114",
+  "name": "Yahvi Dara",
+  "gender": "female",
+  "dob": "2013-07-29",
+  "phone": "+91-00000-10114",
+  "email": "patient114@example.invalid",
+  "address": "190 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700114",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0115",
+  "name": "Rachita Shah",
+  "gender": "female",
+  "dob": "2017-08-15",
+  "phone": "+91-00000-10115",
+  "email": "patient115@example.invalid",
+  "address": "30 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700115",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0116",
+  "name": "Chakrika Biswas",
+  "gender": "female",
+  "dob": "1949-12-01",
+  "phone": "+91-00000-10116",
+  "email": "patient116@example.invalid",
+  "address": "166 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid",
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0117",
+  "name": "Nimrat Lanka",
+  "gender": "female",
+  "dob": "1968-09-21",
+  "phone": "+91-00000-10117",
+  "email": "patient117@example.invalid",
+  "address": "123 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700117",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0118",
+  "name": "Omaja Sankaran",
+  "gender": "female",
+  "dob": "2006-11-11",
+  "phone": "+91-00000-10118",
+  "email": "patient118@example.invalid",
+  "address": "204 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700118",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0119",
+  "name": "Ojasvi Tak",
+  "gender": "female",
+  "dob": "1992-10-25",
+  "phone": "+91-00000-10119",
+  "email": "patient119@example.invalid",
+  "address": "239 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700119",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin",
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0120",
+  "name": "Gaurang Hegde",
+  "gender": "male",
+  "dob": "2000-12-22",
+  "phone": "+91-00000-10120",
+  "email": "patient120@example.invalid",
+  "address": "89 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700120",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0121",
+  "name": "Priya Palla",
+  "gender": "female",
+  "dob": "1993-09-20",
+  "phone": "+91-00000-10121",
+  "email": "patient121@example.invalid",
+  "address": "21 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700121",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0122",
+  "name": "Hitesh Dubey",
+  "gender": "male",
+  "dob": "1998-01-26",
+  "phone": "+91-00000-10122",
+  "email": "patient122@example.invalid",
+  "address": "205 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700122",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0123",
+  "name": "Upasna Loyal",
+  "gender": "female",
+  "dob": "1982-09-25",
+  "phone": "+91-00000-10123",
+  "email": "patient123@example.invalid",
+  "address": "230 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700123",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0124",
+  "name": "Odika Lata",
+  "gender": "female",
+  "dob": "1998-06-13",
+  "phone": "+91-00000-10124",
+  "email": "patient124@example.invalid",
+  "address": "137 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0125",
+  "name": "Eta Loyal",
+  "gender": "female",
+  "dob": "1969-11-05",
+  "phone": "+91-00000-10125",
+  "email": "patient125@example.invalid",
+  "address": "188 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0126",
+  "name": "Ekbal Dasgupta",
+  "gender": "male",
+  "dob": "1974-06-03",
+  "phone": "+91-00000-10126",
+  "email": "patient126@example.invalid",
+  "address": "62 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700126",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0127",
+  "name": "Veer Rattan",
+  "gender": "male",
+  "dob": "1992-04-28",
+  "phone": "+91-00000-10127",
+  "email": "patient127@example.invalid",
+  "address": "108 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700127",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0128",
+  "name": "Omya Rout",
+  "gender": "female",
+  "dob": "1983-10-21",
+  "phone": "+91-00000-10128",
+  "email": "patient128@example.invalid",
+  "address": "151 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700128",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0129",
+  "name": "Yug Varughese",
+  "gender": "male",
+  "dob": "1966-07-12",
+  "phone": "+91-00000-10129",
+  "email": "patient129@example.invalid",
+  "address": "243 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700129",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0130",
+  "name": "Patrick Narayanan",
+  "gender": "male",
+  "dob": "1946-02-17",
+  "phone": "+91-00000-10130",
+  "email": "patient130@example.invalid",
+  "address": "62 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0131",
+  "name": "Harini Anne",
+  "gender": "female",
+  "dob": "1974-04-22",
+  "phone": "+91-00000-10131",
+  "email": "patient131@example.invalid",
+  "address": "91 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700131",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0132",
+  "name": "Eiravati Natt",
+  "gender": "female",
+  "dob": "2016-10-02",
+  "phone": "+91-00000-10132",
+  "email": "patient132@example.invalid",
+  "address": "151 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700132",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0133",
+  "name": "Vyanjana Subramanian",
+  "gender": "female",
+  "dob": "1984-01-24",
+  "phone": "+91-00000-10133",
+  "email": "patient133@example.invalid",
+  "address": "207 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0134",
+  "name": "Anjali Kannan",
+  "gender": "female",
+  "dob": "2024-07-22",
+  "phone": "+91-00000-10134",
+  "email": "patient134@example.invalid",
+  "address": "14 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700134",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0135",
+  "name": "Lipika Narain",
+  "gender": "female",
+  "dob": "1940-05-19",
+  "phone": "+91-00000-10135",
+  "email": "patient135@example.invalid",
+  "address": "66 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700135",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0136",
+  "name": "Vasudha Varma",
+  "gender": "female",
+  "dob": "1975-08-25",
+  "phone": "+91-00000-10136",
+  "email": "patient136@example.invalid",
+  "address": "231 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700136",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "macrolide",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0137",
+  "name": "Chaaya Guha",
+  "gender": "female",
+  "dob": "2011-04-24",
+  "phone": "+91-00000-10137",
+  "email": "patient137@example.invalid",
+  "address": "245 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0138",
+  "name": "Champak Dugal",
+  "gender": "male",
+  "dob": "1982-11-14",
+  "phone": "+91-00000-10138",
+  "email": "patient138@example.invalid",
+  "address": "24 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700138",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0139",
+  "name": "Vedika Jhaveri",
+  "gender": "female",
+  "dob": "2020-06-12",
+  "phone": "+91-00000-10139",
+  "email": "patient139@example.invalid",
+  "address": "74 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700139",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0140",
+  "name": "Nilima Chad",
+  "gender": "female",
+  "dob": "2015-03-19",
+  "phone": "+91-00000-10140",
+  "email": "patient140@example.invalid",
+  "address": "227 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0141",
+  "name": "Ekalinga Chokshi",
+  "gender": "male",
+  "dob": "1941-10-24",
+  "phone": "+91-00000-10141",
+  "email": "patient141@example.invalid",
+  "address": "59 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700141",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0142",
+  "name": "Ubika Basu",
+  "gender": "female",
+  "dob": "1963-03-05",
+  "phone": "+91-00000-10142",
+  "email": "patient142@example.invalid",
+  "address": "4 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700142",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0143",
+  "name": "Vrishti Om",
+  "gender": "female",
+  "dob": "1984-09-19",
+  "phone": "+91-00000-10143",
+  "email": "patient143@example.invalid",
+  "address": "61 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700143",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0144",
+  "name": "Nitara Srinivasan",
+  "gender": "female",
+  "dob": "1972-09-17",
+  "phone": "+91-00000-10144",
+  "email": "patient144@example.invalid",
+  "address": "120 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700144",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0145",
+  "name": "Omisha Krishna",
+  "gender": "female",
+  "dob": "1942-12-16",
+  "phone": "+91-00000-10145",
+  "email": "patient145@example.invalid",
+  "address": "211 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0146",
+  "name": "Ekalinga Bains",
+  "gender": "male",
+  "dob": "2003-05-19",
+  "phone": "+91-00000-10146",
+  "email": "patient146@example.invalid",
+  "address": "141 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700146",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0147",
+  "name": "Jonathan Shukla",
+  "gender": "male",
+  "dob": "1965-01-03",
+  "phone": "+91-00000-10147",
+  "email": "patient147@example.invalid",
+  "address": "162 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700147",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0148",
+  "name": "Mahika Vala",
+  "gender": "female",
+  "dob": "1992-05-22",
+  "phone": "+91-00000-10148",
+  "email": "patient148@example.invalid",
+  "address": "167 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700148",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0149",
+  "name": "Ikbal Bhagat",
+  "gender": "male",
+  "dob": "1993-11-16",
+  "phone": "+91-00000-10149",
+  "email": "patient149@example.invalid",
+  "address": "153 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700149",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0150",
+  "name": "Yashoda Walia",
+  "gender": "female",
+  "dob": "1978-08-07",
+  "phone": "+91-00000-10150",
+  "email": "patient150@example.invalid",
+  "address": "88 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0151",
+  "name": "Chandani Upadhyay",
+  "gender": "female",
+  "dob": "2009-01-23",
+  "phone": "+91-00000-10151",
+  "email": "patient151@example.invalid",
+  "address": "171 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700151",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0152",
+  "name": "Wishi Nadkarni",
+  "gender": "female",
+  "dob": "1984-03-07",
+  "phone": "+91-00000-10152",
+  "email": "patient152@example.invalid",
+  "address": "33 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700152",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0153",
+  "name": "Hemangini Brahmbhatt",
+  "gender": "female",
+  "dob": "2014-06-15",
+  "phone": "+91-00000-10153",
+  "email": "patient153@example.invalid",
+  "address": "114 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700153",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0154",
+  "name": "Kabir Wable",
+  "gender": "male",
+  "dob": "2008-10-21",
+  "phone": "+91-00000-10154",
+  "email": "patient154@example.invalid",
+  "address": "151 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700154",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0155",
+  "name": "Chatresh Kala",
+  "gender": "male",
+  "dob": "1941-11-21",
+  "phone": "+91-00000-10155",
+  "email": "patient155@example.invalid",
+  "address": "245 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700155",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0156",
+  "name": "Jai Kadakia",
+  "gender": "male",
+  "dob": "1996-05-06",
+  "phone": "+91-00000-10156",
+  "email": "patient156@example.invalid",
+  "address": "190 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700156",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0157",
+  "name": "Yasti Kakar",
+  "gender": "female",
+  "dob": "1974-10-19",
+  "phone": "+91-00000-10157",
+  "email": "patient157@example.invalid",
+  "address": "27 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700157",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0158",
+  "name": "Ekansh Nanda",
+  "gender": "male",
+  "dob": "1987-06-19",
+  "phone": "+91-00000-10158",
+  "email": "patient158@example.invalid",
+  "address": "183 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut",
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0159",
+  "name": "Zinal Zacharia",
+  "gender": "female",
+  "dob": "1963-09-09",
+  "phone": "+91-00000-10159",
+  "email": "patient159@example.invalid",
+  "address": "205 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700159",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0160",
+  "name": "Faraj Dhawan",
+  "gender": "male",
+  "dob": "1955-10-28",
+  "phone": "+91-00000-10160",
+  "email": "patient160@example.invalid",
+  "address": "54 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700160",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid",
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0161",
+  "name": "Anay Mand",
+  "gender": "male",
+  "dob": "1978-09-13",
+  "phone": "+91-00000-10161",
+  "email": "patient161@example.invalid",
+  "address": "63 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700161",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "latex",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0162",
+  "name": "Ekaraj Loke",
+  "gender": "male",
+  "dob": "2011-07-01",
+  "phone": "+91-00000-10162",
+  "email": "patient162@example.invalid",
+  "address": "44 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0163",
+  "name": "Devansh Shankar",
+  "gender": "male",
+  "dob": "1960-11-11",
+  "phone": "+91-00000-10163",
+  "email": "patient163@example.invalid",
+  "address": "175 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700163",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0164",
+  "name": "Avi Grewal",
+  "gender": "male",
+  "dob": "1958-11-27",
+  "phone": "+91-00000-10164",
+  "email": "patient164@example.invalid",
+  "address": "144 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700164",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "peanut",
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0165",
+  "name": "Yash Balakrishnan",
+  "gender": "male",
+  "dob": "1978-11-17",
+  "phone": "+91-00000-10165",
+  "email": "patient165@example.invalid",
+  "address": "206 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700165",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0166",
+  "name": "Yasti Patla",
+  "gender": "female",
+  "dob": "2011-10-30",
+  "phone": "+91-00000-10166",
+  "email": "patient166@example.invalid",
+  "address": "4 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700166",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0167",
+  "name": "Vidhi Ray",
+  "gender": "female",
+  "dob": "1959-01-21",
+  "phone": "+91-00000-10167",
+  "email": "patient167@example.invalid",
+  "address": "144 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700167",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0168",
+  "name": "Eta Trivedi",
+  "gender": "female",
+  "dob": "1943-06-10",
+  "phone": "+91-00000-10168",
+  "email": "patient168@example.invalid",
+  "address": "56 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700168",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0169",
+  "name": "Aarush Bhardwaj",
+  "gender": "male",
+  "dob": "1950-11-04",
+  "phone": "+91-00000-10169",
+  "email": "patient169@example.invalid",
+  "address": "132 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700169",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0170",
+  "name": "Lavanya Narasimhan",
+  "gender": "female",
+  "dob": "1941-10-13",
+  "phone": "+91-00000-10170",
+  "email": "patient170@example.invalid",
+  "address": "56 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700170",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex",
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0171",
+  "name": "Zayan Halder",
+  "gender": "male",
+  "dob": "1950-03-20",
+  "phone": "+91-00000-10171",
+  "email": "patient171@example.invalid",
+  "address": "61 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700171",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0172",
+  "name": "Tarak Iyengar",
+  "gender": "male",
+  "dob": "1961-03-10",
+  "phone": "+91-00000-10172",
+  "email": "patient172@example.invalid",
+  "address": "169 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700172",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "penicillin",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0173",
+  "name": "Isaiah Talwar",
+  "gender": "male",
+  "dob": "1966-11-29",
+  "phone": "+91-00000-10173",
+  "email": "patient173@example.invalid",
+  "address": "88 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700173",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0174",
+  "name": "Gauri Wason",
+  "gender": "female",
+  "dob": "1995-05-23",
+  "phone": "+91-00000-10174",
+  "email": "patient174@example.invalid",
+  "address": "39 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700174",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0175",
+  "name": "Veda Patil",
+  "gender": "female",
+  "dob": "1966-06-06",
+  "phone": "+91-00000-10175",
+  "email": "patient175@example.invalid",
+  "address": "6 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700175",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0176",
+  "name": "Urvi Subramaniam",
+  "gender": "female",
+  "dob": "1950-06-13",
+  "phone": "+91-00000-10176",
+  "email": "patient176@example.invalid",
+  "address": "115 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700176",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0177",
+  "name": "Guneet D’Alia",
+  "gender": "male",
+  "dob": "1948-09-08",
+  "phone": "+91-00000-10177",
+  "email": "patient177@example.invalid",
+  "address": "164 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700177",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0178",
+  "name": "Farhan Contractor",
+  "gender": "male",
+  "dob": "1961-05-21",
+  "phone": "+91-00000-10178",
+  "email": "patient178@example.invalid",
+  "address": "244 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700178",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0179",
+  "name": "Tarak Gulati",
+  "gender": "male",
+  "dob": "1996-03-12",
+  "phone": "+91-00000-10179",
+  "email": "patient179@example.invalid",
+  "address": "202 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700179",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0180",
+  "name": "Elijah Luthra",
+  "gender": "male",
+  "dob": "1977-01-13",
+  "phone": "+91-00000-10180",
+  "email": "patient180@example.invalid",
+  "address": "225 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700180",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0181",
+  "name": "Rushil Andra",
+  "gender": "male",
+  "dob": "2002-10-27",
+  "phone": "+91-00000-10181",
+  "email": "patient181@example.invalid",
+  "address": "60 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0182",
+  "name": "Madhavi Pandya",
+  "gender": "female",
+  "dob": "2004-05-26",
+  "phone": "+91-00000-10182",
+  "email": "patient182@example.invalid",
+  "address": "143 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700182",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0183",
+  "name": "Chatura Dhawan",
+  "gender": "male",
+  "dob": "2014-02-16",
+  "phone": "+91-00000-10183",
+  "email": "patient183@example.invalid",
+  "address": "54 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0184",
+  "name": "Praneel Shah",
+  "gender": "male",
+  "dob": "1989-04-28",
+  "phone": "+91-00000-10184",
+  "email": "patient184@example.invalid",
+  "address": "244 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700184",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0185",
+  "name": "Omisha Kumar",
+  "gender": "female",
+  "dob": "1948-09-08",
+  "phone": "+91-00000-10185",
+  "email": "patient185@example.invalid",
+  "address": "154 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700185",
+  "language": "hi",
+  "reminder_channel": "sms",
+  "allergies": [
+   "nsaid",
+   "macrolide"
+  ]
+ },
+ {
+  "id": "P-0186",
+  "name": "Vivaan Pal",
+  "gender": "male",
+  "dob": "2012-04-13",
+  "phone": "+91-00000-10186",
+  "email": "patient186@example.invalid",
+  "address": "157 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700186",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0187",
+  "name": "Lakshit Minhas",
+  "gender": "male",
+  "dob": "1943-01-10",
+  "phone": "+91-00000-10187",
+  "email": "patient187@example.invalid",
+  "address": "194 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700187",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0188",
+  "name": "Anvi Boase",
+  "gender": "female",
+  "dob": "2009-10-09",
+  "phone": "+91-00000-10188",
+  "email": "patient188@example.invalid",
+  "address": "195 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700188",
+  "language": "hi",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin"
+  ]
+ },
+ {
+  "id": "P-0189",
+  "name": "Chatura Raju",
+  "gender": "male",
+  "dob": "2025-10-22",
+  "phone": "+91-00000-10189",
+  "email": "patient189@example.invalid",
+  "address": "106 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700189",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "latex"
+  ]
+ },
+ {
+  "id": "P-0190",
+  "name": "Wakeeta Zachariah",
+  "gender": "female",
+  "dob": "1940-12-12",
+  "phone": "+91-00000-10190",
+  "email": "patient190@example.invalid",
+  "address": "30 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0191",
+  "name": "Nathaniel Desai",
+  "gender": "male",
+  "dob": "1941-07-30",
+  "phone": "+91-00000-10191",
+  "email": "patient191@example.invalid",
+  "address": "1 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700191",
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0192",
+  "name": "Shivani Chanda",
+  "gender": "female",
+  "dob": "1960-11-06",
+  "phone": "+91-00000-10192",
+  "email": "patient192@example.invalid",
+  "address": "13 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": [
+   "latex",
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0193",
+  "name": "Adya Batra",
+  "gender": "female",
+  "dob": "1947-08-22",
+  "phone": "+91-00000-10193",
+  "email": "patient193@example.invalid",
+  "address": "75 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700193",
+  "language": "ta",
+  "reminder_channel": "sms",
+  "allergies": []
+ },
+ {
+  "id": "P-0194",
+  "name": "Oviya Dua",
+  "gender": "female",
+  "dob": "1979-09-30",
+  "phone": "+91-00000-10194",
+  "email": "patient194@example.invalid",
+  "address": "233 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700194",
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0195",
+  "name": "Kavya Nagy",
+  "gender": "female",
+  "dob": "2001-09-29",
+  "phone": "+91-00000-10195",
+  "email": "patient195@example.invalid",
+  "address": "113 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "nsaid"
+  ]
+ },
+ {
+  "id": "P-0196",
+  "name": "Ryan Khare",
+  "gender": "male",
+  "dob": "2007-12-05",
+  "phone": "+91-00000-10196",
+  "email": "patient196@example.invalid",
+  "address": "49 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": []
+ },
+ {
+  "id": "P-0197",
+  "name": "Shaurya Barman",
+  "gender": "male",
+  "dob": "2004-07-04",
+  "phone": "+91-00000-10197",
+  "email": "patient197@example.invalid",
+  "address": "164 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "email",
+  "allergies": [
+   "penicillin",
+   "peanut"
+  ]
+ },
+ {
+  "id": "P-0198",
+  "name": "George Sarna",
+  "gender": "male",
+  "dob": "1963-08-18",
+  "phone": "+91-00000-10198",
+  "email": "patient198@example.invalid",
+  "address": "248 Sample Street, Testnagar",
+  "insurance_id": "INS-TEST-700198",
+  "language": "ta",
+  "reminder_channel": "email",
+  "allergies": [
+   "peanut",
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0199",
+  "name": "Vyanjana Raj",
+  "gender": "female",
+  "dob": "2003-09-03",
+  "phone": "+91-00000-10199",
+  "email": "patient199@example.invalid",
+  "address": "74 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": [
+   "sulfonamide"
+  ]
+ },
+ {
+  "id": "P-0200",
+  "name": "Zaid Kamdar",
+  "gender": "male",
+  "dob": "1990-04-27",
+  "phone": "+91-00000-10200",
+  "email": "patient200@example.invalid",
+  "address": "247 Sample Street, Testnagar",
+  "insurance_id": null,
+  "language": "en",
+  "reminder_channel": "sms",
+  "allergies": []
+ }
+]

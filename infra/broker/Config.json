@@ -1,0 +1,496 @@
+{
+  "UserConfig": {
+    "Namespaces": [
+      {
+        "Name": "sbemulatorns",
+        "Queues": [
+          {
+            "Name": "inbox-agent-orchestrator",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "LockDuration": "PT1M",
+              "MaxDeliveryCount": 5,
+              "DeadLetteringOnMessageExpiration": true,
+              "ForwardDeadLetteredMessagesTo": "",
+              "ForwardTo": "",
+              "RequiresSession": false,
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            }
+          },
+          {
+            "Name": "inbox-billing-service",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "LockDuration": "PT1M",
+              "MaxDeliveryCount": 5,
+              "DeadLetteringOnMessageExpiration": true,
+              "ForwardDeadLetteredMessagesTo": "",
+              "ForwardTo": "",
+              "RequiresSession": false,
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            }
+          },
+          {
+            "Name": "inbox-doctor-service",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "LockDuration": "PT1M",
+              "MaxDeliveryCount": 5,
+              "DeadLetteringOnMessageExpiration": true,
+              "ForwardDeadLetteredMessagesTo": "",
+              "ForwardTo": "",
+              "RequiresSession": false,
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            }
+          },
+          {
+            "Name": "inbox-emr-service",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "LockDuration": "PT1M",
+              "MaxDeliveryCount": 5,
+              "DeadLetteringOnMessageExpiration": true,
+              "ForwardDeadLetteredMessagesTo": "",
+              "ForwardTo": "",
+              "RequiresSession": false,
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            }
+          },
+          {
+            "Name": "inbox-lab-service",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "LockDuration": "PT1M",
+              "MaxDeliveryCount": 5,
+              "DeadLetteringOnMessageExpiration": true,
+              "ForwardDeadLetteredMessagesTo": "",
+              "ForwardTo": "",
+              "RequiresSession": false,
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            }
+          },
+          {
+            "Name": "inbox-notification-service",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "LockDuration": "PT1M",
+              "MaxDeliveryCount": 5,
+              "DeadLetteringOnMessageExpiration": true,
+              "ForwardDeadLetteredMessagesTo": "",
+              "ForwardTo": "",
+              "RequiresSession": false,
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            }
+          },
+          {
+            "Name": "inbox-pharmacy-service",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "LockDuration": "PT1M",
+              "MaxDeliveryCount": 5,
+              "DeadLetteringOnMessageExpiration": true,
+              "ForwardDeadLetteredMessagesTo": "",
+              "ForwardTo": "",
+              "RequiresSession": false,
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            }
+          }
+        ],
+        "Topics": [
+          {
+            "Name": "patient-events",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            },
+            "Subscriptions": [
+              {
+                "Name": "emr-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-emr-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "billing-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-billing-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "notification-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-notification-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              }
+            ]
+          },
+          {
+            "Name": "appointment-events",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            },
+            "Subscriptions": [
+              {
+                "Name": "doctor-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-doctor-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "emr-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-emr-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "notification-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-notification-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "agent-orchestrator",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-agent-orchestrator",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              }
+            ]
+          },
+          {
+            "Name": "emr-events",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            },
+            "Subscriptions": [
+              {
+                "Name": "lab-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-lab-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "pharmacy-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-pharmacy-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "billing-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-billing-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "agent-orchestrator",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-agent-orchestrator",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              }
+            ]
+          },
+          {
+            "Name": "lab-events",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            },
+            "Subscriptions": [
+              {
+                "Name": "emr-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-emr-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "billing-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-billing-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "notification-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-notification-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "agent-orchestrator",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-agent-orchestrator",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              }
+            ]
+          },
+          {
+            "Name": "pharmacy-events",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            },
+            "Subscriptions": [
+              {
+                "Name": "emr-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-emr-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "billing-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-billing-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "notification-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-notification-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "agent-orchestrator",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-agent-orchestrator",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              }
+            ]
+          },
+          {
+            "Name": "billing-events",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            },
+            "Subscriptions": [
+              {
+                "Name": "notification-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-notification-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              }
+            ]
+          },
+          {
+            "Name": "bed-events",
+            "Properties": {
+              "DefaultMessageTimeToLive": "PT1H",
+              "RequiresDuplicateDetection": false,
+              "DuplicateDetectionHistoryTimeWindow": "PT20S"
+            },
+            "Subscriptions": [
+              {
+                "Name": "emr-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-emr-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "billing-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-billing-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "notification-service",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-notification-service",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              },
+              {
+                "Name": "agent-orchestrator",
+                "Properties": {
+                  "DefaultMessageTimeToLive": "PT1H",
+                  "LockDuration": "PT1M",
+                  "MaxDeliveryCount": 5,
+                  "DeadLetteringOnMessageExpiration": true,
+                  "ForwardDeadLetteredMessagesTo": "",
+                  "ForwardTo": "inbox-agent-orchestrator",
+                  "RequiresSession": false
+                },
+                "Rules": []
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "Logging": {
+      "Type": "File"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+// Failure rate per service
+AppRequests
+| where TimeGenerated > ago(1h)
+| summarize Total = sum(ItemCount), Failed = sumif(ItemCount, toint(ResultCode) >= 500) by AppRoleName
+| extend FailurePct = round(100.0 * Failed / Total, 2)
+| order by FailurePct desc

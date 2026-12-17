@@ -1,0 +1,260 @@
+{
+ "version": "Notebook/1.0",
+ "items": [
+  {
+   "type": 1,
+   "content": {
+    "json": "# Platform and Service Health\nAudience: SRE, on-call. Synthetic data only."
+   },
+   "name": "title"
+  },
+  {
+   "type": 9,
+   "name": "parameters",
+   "content": {
+    "version": "KqlParameterItem/1.0",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "parameters": [
+     {
+      "id": "90603238-8b69-561c-a077-ccc909f675f3",
+      "version": "KqlParameterItem/1.0",
+      "name": "TimeRange",
+      "type": 4,
+      "isRequired": true,
+      "value": {
+       "durationMs": 86400000
+      },
+      "typeSettings": {
+       "selectableValues": [
+        {
+         "durationMs": 3600000
+        },
+        {
+         "durationMs": 14400000
+        },
+        {
+         "durationMs": 86400000
+        },
+        {
+         "durationMs": 172800000
+        },
+        {
+         "durationMs": 604800000
+        }
+       ]
+      }
+     },
+     {
+      "id": "62c4f36b-b42d-516a-9a31-efb4d90d880f",
+      "version": "KqlParameterItem/1.0",
+      "name": "Service",
+      "type": 2,
+      "isRequired": true,
+      "value": "*",
+      "query": "AppRequests | where TimeGenerated > ago(7d) | distinct AppRoleName | project value = AppRoleName, label = AppRoleName | union (print value = '*', label = 'All services') | order by value asc",
+      "queryType": 0,
+      "resourceType": "microsoft.operationalinsights/workspaces"
+     }
+    ]
+   }
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} and AppRoleName == 'gateway' | summarize round(100.0 * countif(toint(ResultCode) < 500) / count(), 2)",
+    "size": 4,
+    "title": "Gateway availability (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-0"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} and AppRoleName == 'gateway' and Name == 'POST /v1/appointments' | summarize round(100.0 * countif(DurationMs < 800) / count(), 1)",
+    "size": 4,
+    "title": "Booking under 800 ms (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-1"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} and AppRoleName == 'gateway' and Name == 'POST /v1/appointments' | summarize round(100.0 * countif(toint(ResultCode) < 500) / count(), 2)",
+    "size": 4,
+    "title": "Booking without 5xx (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-2"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | union AppTraces, AppMetrics | where TimeGenerated > ago(10m) | summarize dcount(AppRoleName)",
+    "size": 4,
+    "title": "Services reporting",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-3"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize sum(ItemCount) by bin(TimeGenerated, {TimeRange:grain}), AppRoleName",
+    "size": 1,
+    "title": "Requests by service",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "100",
+   "name": "panel-4"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize round(100.0 * countif(toint(ResultCode) >= 500) / count(), 2) by bin(TimeGenerated, {TimeRange:grain}), AppRoleName",
+    "size": 1,
+    "title": "Failure rate by service (5xx) (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-5"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize round(percentile(DurationMs, 95)) by bin(TimeGenerated, {TimeRange:grain}), AppRoleName",
+    "size": 1,
+    "title": "p95 latency by service (ms)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-6"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated > ago(10m) | summarize Replicas = dcount(AppRoleInstance) by AppRoleName | order by Replicas desc",
+    "size": 1,
+    "title": "Running replicas",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "barchart"
+   },
+   "customWidth": "50",
+   "name": "panel-7"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "ContainerAppSystemLogs_CL | where TimeGenerated {TimeRange} and Reason_s in ('ContainerTerminated', 'ContainerBackOff', 'ProbeFailed', 'ContainerCrashing', 'Error') | summarize Events = count(), Last = max(TimeGenerated) by App = ContainerAppName_s, Reason = Reason_s | order by Events desc | take 20",
+    "size": 1,
+    "title": "Container restarts and failures",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "50",
+   "name": "panel-8"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppPerformanceCounters | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Name == '% Processor Time' and Category == 'Process' | summarize round(avg(Value), 1) by bin(TimeGenerated, {TimeRange:grain}), AppRoleName",
+    "size": 1,
+    "title": "CPU per instance (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-9"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppPerformanceCounters | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Name == 'Private Bytes' | summarize round(avg(Value) / 1048576) by bin(TimeGenerated, {TimeRange:grain}), AppRoleName",
+    "size": 1,
+    "title": "Memory per instance (MB)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-10"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppDependencies | where TimeGenerated {TimeRange} and (DependencyType startswith 'HTTP' or DependencyType == 'postgresql') | summarize Calls = sum(ItemCount), Failed = countif(Success == false), p95_ms = round(percentile(DurationMs, 95)) by From = AppRoleName, To = Target | order by Calls desc | take 40",
+    "size": 1,
+    "title": "Service map",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "100",
+   "name": "panel-11"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppAvailabilityResults | where TimeGenerated {TimeRange} | summarize round(100.0 * countif(Success == true) / count(), 1) by bin(TimeGenerated, {TimeRange:grain}), Location",
+    "size": 1,
+    "title": "Availability test (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-12"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "ContainerAppSystemLogs_CL | where TimeGenerated {TimeRange} and isnotempty(RevisionName_s) | summarize Last = max(TimeGenerated) by App = ContainerAppName_s, Revision = RevisionName_s | summarize arg_max(Last, Revision) by App | order by App asc",
+    "size": 1,
+    "title": "Current revision",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "50",
+   "name": "panel-13"
+  }
+ ],
+ "$schema": "https://github.com/Microsoft/Application-Insights-Workbooks/blob/master/schema/workbook.json"
+}

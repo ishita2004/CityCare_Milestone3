@@ -1,0 +1,18 @@
+{
+ "event_id": "3f0c1f6a-0000-4000-8000-000000000001",
+ "event_type": "MedicationDispensed",
+ "occurred_at": "2026-12-17T09:00:00+00:00",
+ "source": "pharmacy-service",
+ "correlation_id": "c-example",
+ "data": {
+  "prescription_id": "PRESCRIPTION-EXAMPLE",
+  "patient_id": "P-0001",
+  "encounter_id": "ENCOUNTER-EXAMPLE",
+  "items": [
+   {
+    "drug_id": "DRG-PARA",
+    "quantity": 10
+   }
+  ]
+ }
+}

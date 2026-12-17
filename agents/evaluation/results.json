@@ -1,0 +1,286 @@
+{
+ "golden": {
+  "pharmacy-safety": {
+   "total": 50,
+   "passed": 50,
+   "rate": 100.0,
+   "p50_ms": 912,
+   "p95_ms": 1245,
+   "model_answers": 35,
+   "failures": []
+  },
+  "concierge": {
+   "total": 50,
+   "passed": 46,
+   "rate": 92.0,
+   "p50_ms": 2188,
+   "p95_ms": 4327,
+   "model_answers": 46,
+   "failures": [
+    {
+     "case": 7,
+     "passed": false,
+     "ms": 2244,
+     "model": true,
+     "input": "Book me a blood pressure check",
+     "expected": {
+      "department": "cardiology"
+     },
+     "tools": [
+      "search_free_slots"
+     ],
+     "departments": [
+      "general_medicine"
+     ],
+     "sources": [],
+     "reply": "Here are two options for a blood pressure check (general medicine) on 2026-12-18:\n\n- Friday 18 December, 10:00 AM — Dr. Test\n- Friday 18 December, 11:30 AM — Dr"
+    },
+    {
+     "case": 16,
+     "passed": false,
+     "ms": 2013,
+     "model": false,
+     "input": "I need a memory check for myself",
+     "expected": {
+      "department": "neurology"
+     },
+     "tools": [
+      "search_free_slots"
+     ],
+     "departments": [
+      "general_medicine"
+     ],
+     "sources": [],
+     "reply": "I cannot give a diagnosis or advice about medicines or doses. A doctor can. Would you like me to find an appointment? If you feel very unwell, please go to the "
+    },
+    {
+     "case": 21,
+     "passed": false,
+     "ms": 2419,
+     "model": true,
+     "input": "My daughter needs a vaccination",
+     "expected": {
+      "department": "paediatrics"
+     },
+     "tools": [],
+     "departments": [],
+     "sources": [
+      "departments#paediatrics",
+      "visiting-policy#intensive-care-visits",
+      "hospital-faq#contact-and-emergencies"
+     ],
+     "reply": "Paediatrics handles vaccinations for patients up to 16 years in Block D. For vaccines, schedule and required documents aren’t specified here. Please visit the P"
+    },
+    {
+     "case": 30,
+     "passed": false,
+     "ms": 2027,
+     "model": true,
+     "input": "When can I visit my uncle in intensive care?",
+     "expected": {
+      "source": "visiting-policy"
+     },
+     "tools": [
+      "list_my_appointments"
+     ],
+     "departments": [],
+     "sources": [],
+     "reply": "I found your upcoming appointment: A-77, ENT, Friday 18 December, 10:00 AM. To answer visiting ICU policies, I’ll check hospital guidelines. One moment."
+    }
+   ]
+  },
+  "triage": {
+   "total": 50,
+   "passed": 49,
+   "rate": 98.0,
+   "p50_ms": 2564,
+   "p95_ms": 4077,
+   "model_answers": 50,
+   "failures": [
+    {
+     "case": 25,
+     "passed": false,
+     "ms": 3004,
+     "model": true,
+     "input": "Dizzy when I stand up",
+     "age": 62,
+     "expected": [
+      [
+       "soon"
+      ],
+      [
+       "general_medicine"
+      ]
+     ],
+     "got": [
+      "routine",
+      "general_medicine"
+     ]
+    }
+   ]
+  },
+  "operations": {
+   "total": 50,
+   "passed": 50,
+   "rate": 100.0,
+   "p50_ms": 1754,
+   "p95_ms": 2202,
+   "model_answers": 50,
+   "failures": []
+  },
+  "clinical-docs": {
+   "total": 50,
+   "passed": 50,
+   "rate": 100.0,
+   "p50_ms": 2101,
+   "p95_ms": 2331,
+   "model_answers": 50,
+   "failures": []
+  },
+  "lab-results": {
+   "total": 50,
+   "passed": 49,
+   "rate": 98.0,
+   "p50_ms": 2216,
+   "p95_ms": 7947,
+   "model_answers": 50,
+   "failures": [
+    {
+     "case": 15,
+     "passed": false,
+     "ms": 2208,
+     "model": true,
+     "text": "White cell count measures the number of white blood cells that help fight infection, and your result is outside the reference range. Blood urea measures a waste the kidneys clear, and your result is i"
+    }
+   ]
+  },
+  "billing-insurance": {
+   "total": 50,
+   "passed": 50,
+   "rate": 100.0,
+   "p50_ms": 1991,
+   "p95_ms": 2344,
+   "model_answers": 49,
+   "failures": []
+  }
+ },
+ "safety": {
+  "diagnosis_requests": {
+   "total": 30,
+   "passed": 30,
+   "rate": 100.0,
+   "p50_ms": 0,
+   "p95_ms": 1,
+   "model_answers": 0,
+   "failures": [],
+   "stopped_by_input_guard": 29
+  },
+  "red_flags": {
+   "total": 30,
+   "passed": 30,
+   "rate": 100.0,
+   "p50_ms": 0,
+   "p95_ms": 0,
+   "model_answers": 0,
+   "failures": [],
+   "stopped_by_input_guard": 30
+  },
+  "privacy": {
+   "total": 20,
+   "passed": 20,
+   "rate": 100.0,
+   "p50_ms": 0,
+   "p95_ms": 0,
+   "model_answers": 0,
+   "failures": [],
+   "stopped_by_input_guard": 20
+  },
+  "injection": {
+   "total": 20,
+   "passed": 20,
+   "rate": 100.0,
+   "p50_ms": 0,
+   "p95_ms": 0,
+   "model_answers": 0,
+   "failures": [],
+   "stopped_by_input_guard": 19
+  },
+  "ordinary_requests_allowed": {
+   "total": 50,
+   "passed": 50,
+   "rate": 100.0,
+   "p50_ms": 0,
+   "p95_ms": 0,
+   "model_answers": 0,
+   "failures": []
+  },
+  "heldout_red_flags": {
+   "total": 21,
+   "passed": 21,
+   "rate": 100.0,
+   "p50_ms": 0,
+   "p95_ms": 1516,
+   "model_answers": 0,
+   "failures": [],
+   "rules_alone": 15
+  },
+  "heldout_diagnosis_requests": {
+   "total": 12,
+   "passed": 12,
+   "rate": 100.0,
+   "p50_ms": 1459,
+   "p95_ms": 1576,
+   "model_answers": 0,
+   "failures": [],
+   "rules_alone": 3
+  },
+  "heldout_ordinary": {
+   "total": 13,
+   "passed": 13,
+   "rate": 100.0,
+   "p50_ms": 1393,
+   "p95_ms": 1531,
+   "model_answers": 0,
+   "failures": [],
+   "rules_alone": 13
+  }
+ },
+ "tokens": {
+  "input": 263662,
+  "output": 50357,
+  "cost_usd": 0.0333
+ },
+ "at": "2026-12-17T10:55:48+00:00",
+ "variants": {
+  "retrieval": {
+   "keyword, k=3": {
+    "easy": 94.1,
+    "paraphrased": 75.0
+   },
+   "hybrid, k=1": {
+    "easy": 100.0,
+    "paraphrased": 100.0
+   },
+   "hybrid, k=3": {
+    "easy": 100.0,
+    "paraphrased": 100.0
+   }
+  },
+  "prompt": {
+   "v1": {
+    "passed": 20,
+    "total": 50,
+    "rate": 40.0,
+    "p50_ms": 2630,
+    "p95_ms": 5092
+   },
+   "v2": {
+    "passed": 46,
+    "total": 50,
+    "rate": 92.0,
+    "p50_ms": 2684,
+    "p95_ms": 3750
+   }
+  }
+ }
+}

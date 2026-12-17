@@ -1,0 +1,14 @@
+{
+  "max_delivery_count": 5,
+  "lock_duration": "PT1M",
+  "ttl": "PT1H",
+  "topics": {
+    "patient-events":     ["emr-service", "billing-service", "notification-service"],
+    "appointment-events": ["doctor-service", "emr-service", "notification-service", "agent-orchestrator"],
+    "emr-events":         ["lab-service", "pharmacy-service", "billing-service", "agent-orchestrator"],
+    "lab-events":         ["emr-service", "billing-service", "notification-service", "agent-orchestrator"],
+    "pharmacy-events":    ["emr-service", "billing-service", "notification-service", "agent-orchestrator"],
+    "billing-events":     ["notification-service"],
+    "bed-events":         ["emr-service", "billing-service", "notification-service", "agent-orchestrator"]
+  }
+}

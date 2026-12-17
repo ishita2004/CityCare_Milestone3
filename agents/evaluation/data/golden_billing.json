@@ -1,0 +1,1600 @@
+[
+ {
+  "id": "INV-E0",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 2,
+    "unit_price": 9000.0,
+    "amount": 18000
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 18600,
+  "paid": 0.0,
+  "balance": 18600.0
+ },
+ {
+  "id": "INV-E1",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 27,
+    "unit_price": 2.0,
+    "amount": 54
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 29,
+    "unit_price": 9.5,
+    "amount": 275.5
+   }
+  ],
+  "total": 329.5,
+  "paid": 82.38,
+  "balance": 247.12
+ },
+ {
+  "id": "INV-E2",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 16,
+    "unit_price": 9.5,
+    "amount": 152.0
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 22,
+    "unit_price": 2.0,
+    "amount": 44
+   }
+  ],
+  "total": 346.0,
+  "paid": 86.5,
+  "balance": 259.5
+ },
+ {
+  "id": "INV-E3",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 21,
+    "unit_price": 2.0,
+    "amount": 42
+   }
+  ],
+  "total": 42,
+  "paid": 0.0,
+  "balance": 42.0
+ },
+ {
+  "id": "INV-E4",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 5,
+    "unit_price": 9000.0,
+    "amount": 45000
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 5,
+    "unit_price": 1500.0,
+    "amount": 7500
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 26,
+    "unit_price": 2.0,
+    "amount": 52
+   }
+  ],
+  "total": 52732,
+  "paid": 13183.0,
+  "balance": 39549.0
+ },
+ {
+  "id": "INV-E5",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 2,
+    "unit_price": 1500.0,
+    "amount": 3000
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 10,
+    "unit_price": 2.0,
+    "amount": 20
+   }
+  ],
+  "total": 3020,
+  "paid": 0.0,
+  "balance": 3020.0
+ },
+ {
+  "id": "INV-E6",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 5,
+    "unit_price": 1500.0,
+    "amount": 7500
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 28,
+    "unit_price": 2.0,
+    "amount": 56
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 10,
+    "unit_price": 9.5,
+    "amount": 95.0
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 2,
+    "unit_price": 9000.0,
+    "amount": 18000
+   }
+  ],
+  "total": 25651.0,
+  "paid": 25651.0,
+  "balance": 0.0
+ },
+ {
+  "id": "INV-E7",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 21,
+    "unit_price": 9.5,
+    "amount": 199.5
+   }
+  ],
+  "total": 379.5,
+  "paid": 379.5,
+  "balance": 0.0
+ },
+ {
+  "id": "INV-E8",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 5,
+    "unit_price": 9000.0,
+    "amount": 45000
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 3,
+    "unit_price": 1500.0,
+    "amount": 4500
+   }
+  ],
+  "total": 49500,
+  "paid": 12375.0,
+  "balance": 37125.0
+ },
+ {
+  "id": "INV-E9",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 3,
+    "unit_price": 9000.0,
+    "amount": 27000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 5,
+    "unit_price": 9.5,
+    "amount": 47.5
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 3,
+    "unit_price": 1500.0,
+    "amount": 4500
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 32297.5,
+  "paid": 8074.38,
+  "balance": 24223.12
+ },
+ {
+  "id": "INV-E10",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 2,
+    "unit_price": 9000.0,
+    "amount": 18000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 15,
+    "unit_price": 9.5,
+    "amount": 142.5
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 18472.5,
+  "paid": 4618.12,
+  "balance": 13854.38
+ },
+ {
+  "id": "INV-E11",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 20,
+    "unit_price": 2.0,
+    "amount": 40
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 5,
+    "unit_price": 1500.0,
+    "amount": 7500
+   }
+  ],
+  "total": 7540,
+  "paid": 0.0,
+  "balance": 7540.0
+ },
+ {
+  "id": "INV-E12",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 20,
+    "unit_price": 9.5,
+    "amount": 190.0
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 1,
+    "unit_price": 1500.0,
+    "amount": 1500
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 4,
+    "unit_price": 9000.0,
+    "amount": 36000
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 38290.0,
+  "paid": 0.0,
+  "balance": 38290.0
+ },
+ {
+  "id": "INV-E13",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 3,
+    "unit_price": 9000.0,
+    "amount": 27000
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 2,
+    "unit_price": 1500.0,
+    "amount": 3000
+   }
+  ],
+  "total": 30780,
+  "paid": 0.0,
+  "balance": 30780.0
+ },
+ {
+  "id": "INV-E14",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 1,
+    "unit_price": 9000.0,
+    "amount": 9000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 13,
+    "unit_price": 9.5,
+    "amount": 123.5
+   }
+  ],
+  "total": 9303.5,
+  "paid": 0.0,
+  "balance": 9303.5
+ },
+ {
+  "id": "INV-E15",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 150,
+  "paid": 0.0,
+  "balance": 150.0
+ },
+ {
+  "id": "INV-E16",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 1,
+    "unit_price": 1500.0,
+    "amount": 1500
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 3,
+    "unit_price": 9000.0,
+    "amount": 27000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 14,
+    "unit_price": 9.5,
+    "amount": 133.0
+   }
+  ],
+  "total": 29233.0,
+  "paid": 0.0,
+  "balance": 29233.0
+ },
+ {
+  "id": "INV-E17",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 5,
+    "unit_price": 2.0,
+    "amount": 10
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 5,
+    "unit_price": 9.5,
+    "amount": 47.5
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 207.5,
+  "paid": 207.5,
+  "balance": 0.0
+ },
+ {
+  "id": "INV-E18",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 7,
+    "unit_price": 2.0,
+    "amount": 14
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 2,
+    "unit_price": 9000.0,
+    "amount": 18000
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 5,
+    "unit_price": 1500.0,
+    "amount": 7500
+   }
+  ],
+  "total": 25514,
+  "paid": 6378.5,
+  "balance": 19135.5
+ },
+ {
+  "id": "INV-E19",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 13,
+    "unit_price": 9.5,
+    "amount": 123.5
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 1053.5,
+  "paid": 0.0,
+  "balance": 1053.5
+ },
+ {
+  "id": "INV-E20",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 8,
+    "unit_price": 2.0,
+    "amount": 16
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 21,
+    "unit_price": 9.5,
+    "amount": 199.5
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 965.5,
+  "paid": 965.5,
+  "balance": 0.0
+ },
+ {
+  "id": "INV-E21",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 3,
+    "unit_price": 9000.0,
+    "amount": 27000
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 8,
+    "unit_price": 2.0,
+    "amount": 16
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 27166,
+  "paid": 27166,
+  "balance": 0
+ },
+ {
+  "id": "INV-E22",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 16,
+    "unit_price": 9.5,
+    "amount": 152.0
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 1,
+    "unit_price": 9000.0,
+    "amount": 9000
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 27,
+    "unit_price": 2.0,
+    "amount": 54
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 9956.0,
+  "paid": 9956.0,
+  "balance": 0.0
+ },
+ {
+  "id": "INV-E23",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 4,
+    "unit_price": 1500.0,
+    "amount": 6000
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 1,
+    "unit_price": 9000.0,
+    "amount": 9000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 8,
+    "unit_price": 9.5,
+    "amount": 76.0
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 22,
+    "unit_price": 2.0,
+    "amount": 44
+   }
+  ],
+  "total": 15300.0,
+  "paid": 0.0,
+  "balance": 15300.0
+ },
+ {
+  "id": "INV-E24",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 4,
+    "unit_price": 1500.0,
+    "amount": 6000
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 5,
+    "unit_price": 9000.0,
+    "amount": 45000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 14,
+    "unit_price": 9.5,
+    "amount": 133.0
+   }
+  ],
+  "total": 51133.0,
+  "paid": 0.0,
+  "balance": 51133.0
+ },
+ {
+  "id": "INV-E25",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 8,
+    "unit_price": 2.0,
+    "amount": 16
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 946,
+  "paid": 0.0,
+  "balance": 946.0
+ },
+ {
+  "id": "INV-E26",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 13,
+    "unit_price": 9.5,
+    "amount": 123.5
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 3,
+    "unit_price": 9000.0,
+    "amount": 27000
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 17,
+    "unit_price": 2.0,
+    "amount": 34
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 27907.5,
+  "paid": 0.0,
+  "balance": 27907.5
+ },
+ {
+  "id": "INV-E27",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 21,
+    "unit_price": 2.0,
+    "amount": 42
+   }
+  ],
+  "total": 642,
+  "paid": 642,
+  "balance": 0
+ },
+ {
+  "id": "INV-E28",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 3,
+    "unit_price": 1500.0,
+    "amount": 4500
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 15,
+    "unit_price": 9.5,
+    "amount": 142.5
+   }
+  ],
+  "total": 4642.5,
+  "paid": 1160.62,
+  "balance": 3481.88
+ },
+ {
+  "id": "INV-E29",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 8,
+    "unit_price": 9.5,
+    "amount": 76.0
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 9,
+    "unit_price": 2.0,
+    "amount": 18
+   }
+  ],
+  "total": 844.0,
+  "paid": 844.0,
+  "balance": 0.0
+ },
+ {
+  "id": "INV-E30",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 2,
+    "unit_price": 1500.0,
+    "amount": 3000
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 5,
+    "unit_price": 9000.0,
+    "amount": 45000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 18,
+    "unit_price": 9.5,
+    "amount": 171.0
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 26,
+    "unit_price": 2.0,
+    "amount": 52
+   }
+  ],
+  "total": 48823.0,
+  "paid": 12205.75,
+  "balance": 36617.25
+ },
+ {
+  "id": "INV-E31",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 9,
+    "unit_price": 9.5,
+    "amount": 85.5
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 4,
+    "unit_price": 9000.0,
+    "amount": 36000
+   }
+  ],
+  "total": 36085.5,
+  "paid": 0.0,
+  "balance": 36085.5
+ },
+ {
+  "id": "INV-E32",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 13,
+    "unit_price": 9.5,
+    "amount": 123.5
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 3,
+    "unit_price": 9000.0,
+    "amount": 27000
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 3,
+    "unit_price": 1500.0,
+    "amount": 4500
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 32403.5,
+  "paid": 0.0,
+  "balance": 32403.5
+ },
+ {
+  "id": "INV-E33",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 25,
+    "unit_price": 2.0,
+    "amount": 50
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 4,
+    "unit_price": 9000.0,
+    "amount": 36000
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 21,
+    "unit_price": 9.5,
+    "amount": 199.5
+   }
+  ],
+  "total": 36399.5,
+  "paid": 36399.5,
+  "balance": 0.0
+ },
+ {
+  "id": "INV-E34",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 8,
+    "unit_price": 9.5,
+    "amount": 76.0
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 2,
+    "unit_price": 9000.0,
+    "amount": 18000
+   }
+  ],
+  "total": 18856.0,
+  "paid": 4714.0,
+  "balance": 14142.0
+ },
+ {
+  "id": "INV-E35",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 19,
+    "unit_price": 9.5,
+    "amount": 180.5
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 2,
+    "unit_price": 1500.0,
+    "amount": 3000
+   }
+  ],
+  "total": 3180.5,
+  "paid": 0.0,
+  "balance": 3180.5
+ },
+ {
+  "id": "INV-E36",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 23,
+    "unit_price": 9.5,
+    "amount": 218.5
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 14,
+    "unit_price": 2.0,
+    "amount": 28
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 2,
+    "unit_price": 1500.0,
+    "amount": 3000
+   }
+  ],
+  "total": 4026.5,
+  "paid": 0.0,
+  "balance": 4026.5
+ },
+ {
+  "id": "INV-E37",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 1,
+    "unit_price": 9000.0,
+    "amount": 9000
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 16,
+    "unit_price": 9.5,
+    "amount": 152.0
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 5,
+    "unit_price": 1500.0,
+    "amount": 7500
+   }
+  ],
+  "total": 17252.0,
+  "paid": 0.0,
+  "balance": 17252.0
+ },
+ {
+  "id": "INV-E38",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 15,
+    "unit_price": 2.0,
+    "amount": 30
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 15,
+    "unit_price": 9.5,
+    "amount": 142.5
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 3,
+    "unit_price": 9000.0,
+    "amount": 27000
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   }
+  ],
+  "total": 27952.5,
+  "paid": 0.0,
+  "balance": 27952.5
+ },
+ {
+  "id": "INV-E39",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 5,
+    "unit_price": 9000.0,
+    "amount": 45000
+   }
+  ],
+  "total": 45000,
+  "paid": 0.0,
+  "balance": 45000.0
+ },
+ {
+  "id": "INV-E40",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 3,
+    "unit_price": 1500.0,
+    "amount": 4500
+   }
+  ],
+  "total": 4500,
+  "paid": 0.0,
+  "balance": 4500.0
+ },
+ {
+  "id": "INV-E41",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 2,
+    "unit_price": 9000.0,
+    "amount": 18000
+   }
+  ],
+  "total": 18000,
+  "paid": 4500.0,
+  "balance": 13500.0
+ },
+ {
+  "id": "INV-E42",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 8,
+    "unit_price": 2.0,
+    "amount": 16
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 166,
+  "paid": 0.0,
+  "balance": 166.0
+ },
+ {
+  "id": "INV-E43",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 4,
+    "unit_price": 1500.0,
+    "amount": 6000
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 20,
+    "unit_price": 2.0,
+    "amount": 40
+   }
+  ],
+  "total": 6820,
+  "paid": 0.0,
+  "balance": 6820.0
+ },
+ {
+  "id": "INV-E44",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 1,
+    "unit_price": 9000.0,
+    "amount": 9000
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 19,
+    "unit_price": 2.0,
+    "amount": 38
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "stay",
+    "description": "General ward, per day",
+    "quantity": 4,
+    "unit_price": 1500.0,
+    "amount": 6000
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 29,
+    "unit_price": 9.5,
+    "amount": 275.5
+   }
+  ],
+  "total": 15493.5,
+  "paid": 3873.38,
+  "balance": 11620.12
+ },
+ {
+  "id": "INV-E45",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 16,
+    "unit_price": 2.0,
+    "amount": 32
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   }
+  ],
+  "total": 962,
+  "paid": 962,
+  "balance": 0
+ },
+ {
+  "id": "INV-E46",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 12,
+    "unit_price": 9.5,
+    "amount": 114.0
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 1,
+    "unit_price": 9000.0,
+    "amount": 9000
+   },
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 30,
+    "unit_price": 2.0,
+    "amount": 60
+   }
+  ],
+  "total": 9324.0,
+  "paid": 0.0,
+  "balance": 9324.0
+ },
+ {
+  "id": "INV-E47",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 4,
+    "unit_price": 9000.0,
+    "amount": 36000
+   },
+   {
+    "category": "laboratory",
+    "description": "Potassium",
+    "quantity": 1,
+    "unit_price": 150.0,
+    "amount": 150
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   }
+  ],
+  "total": 36330,
+  "paid": 0.0,
+  "balance": 36330.0
+ },
+ {
+  "id": "INV-E48",
+  "type": "opd",
+  "lines": [
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   }
+  ],
+  "total": 780,
+  "paid": 0.0,
+  "balance": 780.0
+ },
+ {
+  "id": "INV-E49",
+  "type": "ipd",
+  "lines": [
+   {
+    "category": "medicine",
+    "description": "Paracetamol 500 mg",
+    "quantity": 8,
+    "unit_price": 2.0,
+    "amount": 16
+   },
+   {
+    "category": "medicine",
+    "description": "Amoxicillin 500 mg",
+    "quantity": 24,
+    "unit_price": 9.5,
+    "amount": 228.0
+   },
+   {
+    "category": "laboratory",
+    "description": "Haemoglobin",
+    "quantity": 1,
+    "unit_price": 180.0,
+    "amount": 180
+   },
+   {
+    "category": "consultation",
+    "description": "Outpatient consultation",
+    "quantity": 1,
+    "unit_price": 600.0,
+    "amount": 600
+   },
+   {
+    "category": "stay",
+    "description": "Intensive care, per day",
+    "quantity": 2,
+    "unit_price": 9000.0,
+    "amount": 18000
+   }
+  ],
+  "total": 19024.0,
+  "paid": 4756.0,
+  "balance": 14268.0
+ }
+]

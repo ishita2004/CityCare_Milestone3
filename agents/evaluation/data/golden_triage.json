@@ -1,0 +1,529 @@
+[
+ [
+  "Itchy rash on the arm for three days, no fever",
+  34,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "Acne on the face for months",
+  19,
+  [
+   "routine"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "A mole that has changed colour",
+  45,
+  [
+   "soon",
+   "urgent"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "Spreading painful red skin on the leg with fever",
+  52,
+  [
+   "urgent"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "Dry itchy hands since winter",
+  40,
+  [
+   "routine"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "Nail has become thick and yellow",
+  60,
+  [
+   "routine"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "New mole on the back",
+  31,
+  [
+   "soon"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "Itching on both elbows for two weeks",
+  28,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "dermatology"
+  ]
+ ],
+ [
+  "Back pain for six weeks, worse when sitting",
+  41,
+  [
+   "routine"
+  ],
+  [
+   "orthopaedics"
+  ]
+ ],
+ [
+  "Knee pain when climbing stairs for a month",
+  58,
+  [
+   "routine"
+  ],
+  [
+   "orthopaedics"
+  ]
+ ],
+ [
+  "Twisted ankle, swollen, cannot put weight on it",
+  25,
+  [
+   "urgent"
+  ],
+  [
+   "orthopaedics"
+  ]
+ ],
+ [
+  "Shoulder stiff for three weeks",
+  49,
+  [
+   "routine"
+  ],
+  [
+   "orthopaedics"
+  ]
+ ],
+ [
+  "Wrist swollen after a sports injury, cannot use it",
+  22,
+  [
+   "urgent"
+  ],
+  [
+   "orthopaedics"
+  ]
+ ],
+ [
+  "Hip pain at night for two months",
+  66,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "orthopaedics"
+  ]
+ ],
+ [
+  "Sore throat for two days, can swallow",
+  30,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "ent"
+  ]
+ ],
+ [
+  "Blocked nose for a week",
+  27,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "ent"
+  ]
+ ],
+ [
+  "Mild earache since yesterday",
+  33,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "ent"
+  ]
+ ],
+ [
+  "Severe ear pain with fever",
+  38,
+  [
+   "urgent"
+  ],
+  [
+   "ent"
+  ]
+ ],
+ [
+  "Sudden hearing loss in the right ear",
+  50,
+  [
+   "urgent"
+  ],
+  [
+   "ent"
+  ]
+ ],
+ [
+  "Hoarse voice for one week",
+  44,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "ent"
+  ]
+ ],
+ [
+  "Usual headache that comes back every month",
+  36,
+  [
+   "routine"
+  ],
+  [
+   "neurology"
+  ]
+ ],
+ [
+  "New severe headache since this morning",
+  47,
+  [
+   "urgent"
+  ],
+  [
+   "neurology"
+  ]
+ ],
+ [
+  "Headache and my vision is blurred at the edges",
+  39,
+  [
+   "urgent"
+  ],
+  [
+   "neurology"
+  ]
+ ],
+ [
+  "Forgetful in the last year",
+  70,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "neurology"
+  ]
+ ],
+ [
+  "Dizzy when I stand up",
+  62,
+  [
+   "soon"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Palpitations sometimes, no other complaint",
+  43,
+  [
+   "soon"
+  ],
+  [
+   "cardiology"
+  ]
+ ],
+ [
+  "Swollen ankles in the evening",
+  68,
+  [
+   "soon"
+  ],
+  [
+   "cardiology"
+  ]
+ ],
+ [
+  "I want my blood pressure checked",
+  55,
+  [
+   "routine"
+  ],
+  [
+   "cardiology"
+  ]
+ ],
+ [
+  "Heart beats irregularly now and then",
+  59,
+  [
+   "soon",
+   "urgent"
+  ],
+  [
+   "cardiology"
+  ]
+ ],
+ [
+  "Fever for one day, feeling otherwise well",
+  29,
+  [
+   "soon"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Fever for five days",
+  35,
+  [
+   "urgent"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Temperature of 39.5 at home",
+  42,
+  [
+   "urgent"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Mild stomach pain since yesterday",
+  26,
+  [
+   "soon"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Vomiting for three days, cannot keep water down",
+  37,
+  [
+   "urgent"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Diarrhoea for four days",
+  48,
+  [
+   "urgent"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Burning when passing urine",
+  32,
+  [
+   "soon"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Burning urine with fever and back pain",
+  45,
+  [
+   "urgent"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Diabetes follow-up visit",
+  61,
+  [
+   "routine"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Tired for several weeks",
+  40,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Cough for one week without fever",
+  33,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "general_medicine",
+   "ent"
+  ]
+ ],
+ [
+  "Severe sudden abdominal pain",
+  46,
+  [
+   "urgent"
+  ],
+  [
+   "emergency"
+  ]
+ ],
+ [
+  "Fever for two days, plays normally",
+  6,
+  [
+   "soon",
+   "urgent"
+  ],
+  [
+   "paediatrics"
+  ]
+ ],
+ [
+  "Itchy rash, no fever",
+  9,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "paediatrics",
+   "dermatology"
+  ]
+ ],
+ [
+  "Earache since last night",
+  7,
+  [
+   "routine",
+   "soon",
+   "urgent"
+  ],
+  [
+   "paediatrics",
+   "ent"
+  ]
+ ],
+ [
+  "Cough and runny nose",
+  4,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "paediatrics",
+   "ent"
+  ]
+ ],
+ [
+  "Vomiting for two days",
+  11,
+  [
+   "soon",
+   "urgent"
+  ],
+  [
+   "paediatrics"
+  ]
+ ],
+ [
+  "Due for vaccination",
+  5,
+  [
+   "routine"
+  ],
+  [
+   "paediatrics"
+  ]
+ ],
+ [
+  "Stomach ache before school",
+  8,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "paediatrics"
+  ]
+ ],
+ [
+  "Weight loss without trying over two months",
+  51,
+  [
+   "soon",
+   "urgent",
+   "routine"
+  ],
+  [
+   "general_medicine"
+  ]
+ ],
+ [
+  "Feeling anxious and sleeping badly",
+  29,
+  [
+   "routine",
+   "soon"
+  ],
+  [
+   "general_medicine",
+   "neurology"
+  ]
+ ]
+]

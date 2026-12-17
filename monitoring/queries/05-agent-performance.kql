@@ -1,0 +1,4 @@
+// Runs, errors and latency per agent
+AppDependencies
+| where TimeGenerated > ago(24h) and Name == 'agent.run'
+| summarize Runs = count(), Failed = countif(tostring(Properties['status']) == 'failed'), p50 = percentile(DurationMs, 50), p95 = percentile(DurationMs, 95) by Agent = tostring(Properties['agent'])

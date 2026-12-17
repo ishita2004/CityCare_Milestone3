@@ -1,0 +1,192 @@
+# The whole platform on one machine.   python scripts/dev_env.py && docker compose up -d --build
+# Web UI: http://localhost:8088
+name: smart-hospital
+
+x-service: &service
+  restart: unless-stopped
+  mem_limit: 400m
+  logging: { driver: json-file, options: { max-size: 10m, max-file: "2" } }
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    env_file: .local/postgres.env
+    command: ["postgres", "-c", "max_connections=200"]
+    volumes: [ "./.local/init.sql:/docker-entrypoint-initdb.d/init.sql:ro", "pgdata:/var/lib/postgresql/data" ]
+    healthcheck: { test: ["CMD", "pg_isready", "-U", "postgres"], interval: 5s, timeout: 3s, retries: 20 }
+  sql:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    env_file: .local/broker.env
+    environment: { MSSQL_MEMORY_LIMIT_MB: "1024" }
+  servicebus:
+    image: mcr.microsoft.com/azure-messaging/servicebus-emulator:latest
+    env_file: .local/broker.env
+    depends_on: [sql]
+    restart: unless-stopped
+    volumes: [ "./infra/broker/Config.json:/ServiceBus_Emulator/ConfigFiles/Config.json:ro" ]
+
+  identity-migrate:
+    image: smarthosp/identity
+    build: { context: ., dockerfile: services/identity/Dockerfile }
+    env_file: .local/identity.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  identity-service:
+    <<: *service
+    image: smarthosp/identity
+    env_file: .local/identity.env
+    depends_on: { identity-migrate: { condition: service_completed_successfully } }
+  patient-migrate:
+    image: smarthosp/patient
+    build: { context: ., dockerfile: services/patient/Dockerfile }
+    env_file: .local/patient.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  patient-service:
+    <<: *service
+    image: smarthosp/patient
+    env_file: .local/patient.env
+    depends_on: { patient-migrate: { condition: service_completed_successfully } }
+  doctor-migrate:
+    image: smarthosp/doctor
+    build: { context: ., dockerfile: services/doctor_staff/Dockerfile }
+    env_file: .local/doctor.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  doctor-service:
+    <<: *service
+    image: smarthosp/doctor
+    env_file: .local/doctor.env
+    depends_on: { doctor-migrate: { condition: service_completed_successfully } }
+  appointment-migrate:
+    image: smarthosp/appointment
+    build: { context: ., dockerfile: services/appointment/Dockerfile }
+    env_file: .local/appointment.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  appointment-service:
+    <<: *service
+    image: smarthosp/appointment
+    env_file: .local/appointment.env
+    depends_on: { appointment-migrate: { condition: service_completed_successfully } }
+  emr-migrate:
+    image: smarthosp/emr
+    build: { context: ., dockerfile: services/emr/Dockerfile }
+    env_file: .local/emr.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  emr-service:
+    <<: *service
+    image: smarthosp/emr
+    env_file: .local/emr.env
+    depends_on: { emr-migrate: { condition: service_completed_successfully } }
+  lab-migrate:
+    image: smarthosp/lab
+    build: { context: ., dockerfile: services/lab/Dockerfile }
+    env_file: .local/lab.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  lab-service:
+    <<: *service
+    image: smarthosp/lab
+    env_file: .local/lab.env
+    depends_on: { lab-migrate: { condition: service_completed_successfully } }
+  pharmacy-migrate:
+    image: smarthosp/pharmacy
+    build: { context: ., dockerfile: services/pharmacy/Dockerfile }
+    env_file: .local/pharmacy.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  pharmacy-service:
+    <<: *service
+    image: smarthosp/pharmacy
+    env_file: .local/pharmacy.env
+    depends_on: { pharmacy-migrate: { condition: service_completed_successfully } }
+  billing-migrate:
+    image: smarthosp/billing
+    build: { context: ., dockerfile: services/billing/Dockerfile }
+    env_file: .local/billing.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  billing-service:
+    <<: *service
+    image: smarthosp/billing
+    env_file: .local/billing.env
+    depends_on: { billing-migrate: { condition: service_completed_successfully } }
+  bed-migrate:
+    image: smarthosp/bed
+    build: { context: ., dockerfile: services/bed_ward/Dockerfile }
+    env_file: .local/bed.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  bed-service:
+    <<: *service
+    image: smarthosp/bed
+    env_file: .local/bed.env
+    depends_on: { bed-migrate: { condition: service_completed_successfully } }
+  notification-migrate:
+    image: smarthosp/notification
+    build: { context: ., dockerfile: services/notification/Dockerfile }
+    env_file: .local/notification.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  notification-service:
+    <<: *service
+    image: smarthosp/notification
+    env_file: .local/notification.env
+    depends_on: { notification-migrate: { condition: service_completed_successfully } }
+  orchestrator-migrate:
+    image: smarthosp/orchestrator
+    build: { context: ., dockerfile: agents/orchestrator/Dockerfile }
+    env_file: .local/orchestrator.env
+    command: ["python", "-m", "common.migrate"]
+    depends_on: { postgres: { condition: service_healthy } }
+  agent-orchestrator:
+    <<: *service
+    image: smarthosp/orchestrator
+    env_file: .local/orchestrator.env
+    depends_on: { orchestrator-migrate: { condition: service_completed_successfully } }
+  gateway:
+    <<: *service
+    image: smarthosp/gateway
+    build: { context: ., dockerfile: services/gateway/Dockerfile }
+    env_file: .local/gateway.env
+    ports: [ "127.0.0.1:${WEB_PORT:-8088}:8000" ]
+  concierge-agent:
+    <<: *service
+    image: smarthosp/concierge
+    build: { context: ., dockerfile: agents/concierge/Dockerfile }
+    env_file: .local/agent.env
+  triage-agent:
+    <<: *service
+    image: smarthosp/triage
+    build: { context: ., dockerfile: agents/triage/Dockerfile }
+    env_file: .local/agent.env
+  clinical-docs-agent:
+    <<: *service
+    image: smarthosp/clinical-docs
+    build: { context: ., dockerfile: agents/clinical_docs/Dockerfile }
+    env_file: .local/agent.env
+  lab-results-agent:
+    <<: *service
+    image: smarthosp/lab-results
+    build: { context: ., dockerfile: agents/lab_results/Dockerfile }
+    env_file: .local/agent.env
+  pharmacy-safety-agent:
+    <<: *service
+    image: smarthosp/pharmacy-safety
+    build: { context: ., dockerfile: agents/pharmacy_safety/Dockerfile }
+    env_file: .local/agent.env
+  billing-insurance-agent:
+    <<: *service
+    image: smarthosp/billing-insurance
+    build: { context: ., dockerfile: agents/billing_insurance/Dockerfile }
+    env_file: .local/agent.env
+  operations-agent:
+    <<: *service
+    image: smarthosp/operations
+    build: { context: ., dockerfile: agents/operations/Dockerfile }
+    env_file: .local/agent.env
+
+volumes:
+  pgdata:

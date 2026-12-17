@@ -1,0 +1,11 @@
+$ .venv/Scripts/ruff check . && .venv/Scripts/python scripts/export_contracts.py --check && for f in infra/bicep/*.bicep; do az bicep build --file $f --stdout >/dev/null && echo "Succeeded $f"; done
+
+All checks passed!
+19 event schemas, 12 OpenAPI documents up to date
+Succeeded infra/bicep/apim.bicep
+Succeeded infra/bicep/app.bicep
+Succeeded infra/bicep/apps.bicep
+Succeeded infra/bicep/broker.bicep
+Succeeded infra/bicep/foundation.bicep
+Succeeded infra/bicep/monitoring.bicep
+Succeeded infra/bicep/servicebus.bicep

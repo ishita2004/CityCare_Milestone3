@@ -1,0 +1,6 @@
+// Where the time of the slowest booking went
+let op = toscalar(AppRequests | where TimeGenerated > ago(1h) and AppRoleName == 'gateway' and Name == 'POST /v1/appointments' | top 1 by DurationMs | project OperationId);
+union AppRequests, AppDependencies
+| where TimeGenerated > ago(1h) and OperationId == op
+| project TimeGenerated, AppRoleName, Name, DurationMs, ParentId, Id
+| order by TimeGenerated asc

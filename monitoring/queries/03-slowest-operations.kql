@@ -1,0 +1,6 @@
+// p95 per operation
+AppRequests
+| where TimeGenerated > ago(1h)
+| summarize Calls = sum(ItemCount), p50 = percentile(DurationMs, 50), p95 = percentile(DurationMs, 95) by AppRoleName, Name
+| order by p95 desc
+| take 20

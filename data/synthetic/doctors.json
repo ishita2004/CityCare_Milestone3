@@ -1,0 +1,122 @@
+[
+ {
+  "id": "D-01",
+  "name": "Dr. Zilmil Shroff",
+  "department": "cardiology"
+ },
+ {
+  "id": "D-02",
+  "name": "Dr. Manan Khosla",
+  "department": "cardiology"
+ },
+ {
+  "id": "D-03",
+  "name": "Dr. Lila Sankaran",
+  "department": "cardiology"
+ },
+ {
+  "id": "D-04",
+  "name": "Dr. Patrick Venkatesh",
+  "department": "dermatology"
+ },
+ {
+  "id": "D-05",
+  "name": "Dr. Zilmil Das",
+  "department": "dermatology"
+ },
+ {
+  "id": "D-06",
+  "name": "Dr. Ikbal Borra",
+  "department": "dermatology"
+ },
+ {
+  "id": "D-07",
+  "name": "Dr. Vasudha Ravi",
+  "department": "ent"
+ },
+ {
+  "id": "D-08",
+  "name": "Dr. Chatresh Sagar",
+  "department": "ent"
+ },
+ {
+  "id": "D-09",
+  "name": "Dr. Aahana Konda",
+  "department": "ent"
+ },
+ {
+  "id": "D-10",
+  "name": "Dr. Atharv Lala",
+  "department": "general_medicine"
+ },
+ {
+  "id": "D-11",
+  "name": "Dr. Zaitra Lata",
+  "department": "general_medicine"
+ },
+ {
+  "id": "D-12",
+  "name": "Dr. Brijesh Kumer",
+  "department": "general_medicine"
+ },
+ {
+  "id": "D-13",
+  "name": "Dr. Anita Kamdar",
+  "department": "neurology"
+ },
+ {
+  "id": "D-14",
+  "name": "Dr. Udarsh Banik",
+  "department": "neurology"
+ },
+ {
+  "id": "D-15",
+  "name": "Dr. Vinaya Varma",
+  "department": "neurology"
+ },
+ {
+  "id": "D-16",
+  "name": "Dr. Girish Subramaniam",
+  "department": "orthopaedics"
+ },
+ {
+  "id": "D-17",
+  "name": "Dr. Mugdha Chand",
+  "department": "orthopaedics"
+ },
+ {
+  "id": "D-18",
+  "name": "Dr. Bachittar Mallick",
+  "department": "orthopaedics"
+ },
+ {
+  "id": "D-19",
+  "name": "Dr. Aarini Mangat",
+  "department": "paediatrics"
+ },
+ {
+  "id": "D-20",
+  "name": "Dr. Warinder Lad",
+  "department": "paediatrics"
+ },
+ {
+  "id": "D-21",
+  "name": "Dr. Geetika Varughese",
+  "department": "paediatrics"
+ },
+ {
+  "id": "D-22",
+  "name": "Dr. Yug Bera",
+  "department": "emergency"
+ },
+ {
+  "id": "D-23",
+  "name": "Dr. Jhalak Yadav",
+  "department": "emergency"
+ },
+ {
+  "id": "D-24",
+  "name": "Dr. Vincent Chahal",
+  "department": "emergency"
+ }
+]

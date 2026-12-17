@@ -1,0 +1,5 @@
+// Error budget used by bookings per hour
+AppRequests
+| where TimeGenerated > ago(24h) and AppRoleName == 'gateway' and Name == 'POST /v1/appointments'
+| summarize Total = count(), Slow = countif(DurationMs >= 800), Failed = countif(toint(ResultCode) >= 500) by bin(TimeGenerated, 1h)
+| extend LatencyBudgetUsed = round(Slow / (0.05 * Total), 2), ErrorBudgetUsed = round(Failed / (0.01 * Total), 2)

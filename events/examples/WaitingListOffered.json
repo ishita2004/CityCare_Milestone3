@@ -1,0 +1,14 @@
+{
+ "event_id": "3f0c1f6a-0000-4000-8000-000000000001",
+ "event_type": "WaitingListOffered",
+ "occurred_at": "2026-12-17T09:00:00+00:00",
+ "source": "appointment-service",
+ "correlation_id": "c-example",
+ "data": {
+  "waiting_id": "WAITING-EXAMPLE",
+  "patient_id": "P-0001",
+  "slot_id": "SLOT-EXAMPLE",
+  "slot": "2026-12-18T04:30:00+00:00",
+  "department": "dermatology"
+ }
+}

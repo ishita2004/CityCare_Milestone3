@@ -1,0 +1,5 @@
+// Each critical lab value from detection to acknowledgement
+AppTraces
+| where TimeGenerated > ago(24h) and Message in ('lab.critical_detected', 'lab.critical_acknowledged', 'lab.critical_ack_late', 'notification.delivery', 'agent.run')
+| project TimeGenerated, AppRoleName, Message, Cid = tostring(Properties['correlation_id']), OperationId
+| order by Cid asc, TimeGenerated asc

@@ -1,0 +1,24 @@
+{
+ "rows": [
+  {
+   "host": "self-hosted",
+   "passed": 20,
+   "total": 20,
+   "p50_ms": 1942,
+   "p95_ms": 2490,
+   "tokens": 8821
+  },
+  {
+   "host": "foundry",
+   "passed": 20,
+   "total": 20,
+   "p50_ms": 21446,
+   "p95_ms": 33164,
+   "tokens": 60490
+  }
+ ],
+ "mcp_tool_called": [
+  "lookup_claim_rules"
+ ],
+ "conclusion": "An answer is correct when the model's own text was used, it states the total and every number in it is on the bill. Both hosts use the same model, instruction and 20 bills. The hosted agent called its MCP tool in a separate question: lookup_claim_rules. Self-hosted is faster at the median. We keep the self-hosted version in production: it uses the caller's token for its tools, returns typed output and stays inside the private environment. Foundry removes the work of running a container and keeps versions of the agent."
+}

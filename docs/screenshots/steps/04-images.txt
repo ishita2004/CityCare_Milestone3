@@ -1,0 +1,24 @@
+$ az acr repository list -n acrsmarthospmwxfj -o table
+
+Result
+-----------------
+appointment
+bed
+billing
+billing-insurance
+broker
+clinical-docs
+concierge
+doctor
+emr
+gateway
+identity
+lab
+lab-results
+notification
+operations
+orchestrator
+patient
+pharmacy
+pharmacy-safety
+triage

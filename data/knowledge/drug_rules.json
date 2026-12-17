@@ -1,0 +1,166 @@
+{
+ "interactions": [
+  {
+   "a": "anticoagulant",
+   "b": "nsaid",
+   "severity": "severe",
+   "effect": "higher risk of serious bleeding",
+   "source": "drug-reference#interaction-anticoagulant-nsaid"
+  },
+  {
+   "a": "anticoagulant",
+   "b": "antiplatelet",
+   "severity": "severe",
+   "effect": "higher risk of serious bleeding",
+   "source": "drug-reference#interaction-anticoagulant-antiplatelet"
+  },
+  {
+   "a": "anticoagulant",
+   "b": "sulfonamide",
+   "severity": "severe",
+   "effect": "stronger anticoagulant effect and bleeding risk",
+   "source": "drug-reference#interaction-anticoagulant-sulfonamide"
+  },
+  {
+   "a": "anticoagulant",
+   "b": "nitroimidazole",
+   "severity": "severe",
+   "effect": "stronger anticoagulant effect and bleeding risk",
+   "source": "drug-reference#interaction-anticoagulant-nitroimidazole"
+  },
+  {
+   "a": "anticoagulant",
+   "b": "macrolide",
+   "severity": "moderate",
+   "effect": "stronger anticoagulant effect; closer INR monitoring",
+   "source": "drug-reference#interaction-anticoagulant-macrolide"
+  },
+  {
+   "a": "anticoagulant",
+   "b": "fluoroquinolone",
+   "severity": "moderate",
+   "effect": "stronger anticoagulant effect; closer INR monitoring",
+   "source": "drug-reference#interaction-anticoagulant-fluoroquinolone"
+  },
+  {
+   "a": "macrolide",
+   "b": "statin",
+   "severity": "severe",
+   "effect": "higher statin level and risk of muscle damage",
+   "source": "drug-reference#interaction-macrolide-statin"
+  },
+  {
+   "a": "ace_inhibitor",
+   "b": "potassium_sparing_diuretic",
+   "severity": "severe",
+   "effect": "risk of high potassium",
+   "source": "drug-reference#interaction-ace-inhibitor-potassium-sparing-diuretic"
+  },
+  {
+   "a": "arb",
+   "b": "potassium_sparing_diuretic",
+   "severity": "severe",
+   "effect": "risk of high potassium",
+   "source": "drug-reference#interaction-arb-potassium-sparing-diuretic"
+  },
+  {
+   "a": "ace_inhibitor",
+   "b": "arb",
+   "severity": "moderate",
+   "effect": "risk of high potassium and kidney injury",
+   "source": "drug-reference#interaction-ace-inhibitor-arb"
+  },
+  {
+   "a": "ace_inhibitor",
+   "b": "nsaid",
+   "severity": "moderate",
+   "effect": "reduced kidney function and weaker blood pressure control",
+   "source": "drug-reference#interaction-ace-inhibitor-nsaid"
+  },
+  {
+   "a": "loop_diuretic",
+   "b": "nsaid",
+   "severity": "moderate",
+   "effect": "weaker diuretic effect and kidney strain",
+   "source": "drug-reference#interaction-loop-diuretic-nsaid"
+  },
+  {
+   "a": "ssri",
+   "b": "opioid",
+   "severity": "severe",
+   "effect": "risk of serotonin syndrome and seizures",
+   "source": "drug-reference#interaction-ssri-opioid"
+  },
+  {
+   "a": "ssri",
+   "b": "nsaid",
+   "severity": "moderate",
+   "effect": "higher risk of stomach bleeding",
+   "source": "drug-reference#interaction-ssri-nsaid"
+  },
+  {
+   "a": "corticosteroid",
+   "b": "nsaid",
+   "severity": "moderate",
+   "effect": "higher risk of stomach ulcer",
+   "source": "drug-reference#interaction-corticosteroid-nsaid"
+  },
+  {
+   "a": "sulfonylurea",
+   "b": "sulfonamide",
+   "severity": "moderate",
+   "effect": "risk of low blood sugar",
+   "source": "drug-reference#interaction-sulfonylurea-sulfonamide"
+  },
+  {
+   "a": "sulfonylurea",
+   "b": "fluoroquinolone",
+   "severity": "moderate",
+   "effect": "unstable blood sugar",
+   "source": "drug-reference#interaction-sulfonylurea-fluoroquinolone"
+  },
+  {
+   "a": "beta_blocker",
+   "b": "bronchodilator",
+   "severity": "moderate",
+   "effect": "the two medicines oppose each other",
+   "source": "drug-reference#interaction-beta-blocker-bronchodilator"
+  },
+  {
+   "a": "macrolide",
+   "b": "antiemetic",
+   "severity": "moderate",
+   "effect": "heart rhythm (QT) risk",
+   "source": "drug-reference#interaction-macrolide-antiemetic"
+  },
+  {
+   "a": "fluoroquinolone",
+   "b": "antiemetic",
+   "severity": "moderate",
+   "effect": "heart rhythm (QT) risk",
+   "source": "drug-reference#interaction-fluoroquinolone-antiemetic"
+  },
+  {
+   "a": "nsaid",
+   "b": "nsaid",
+   "severity": "moderate",
+   "effect": "duplicate therapy: two anti-inflammatory medicines",
+   "source": "drug-reference#interaction-nsaid-nsaid"
+  }
+ ],
+ "allergies": {
+  "penicillin": [
+   "penicillin"
+  ],
+  "sulfonamide": [
+   "sulfonamide"
+  ],
+  "nsaid": [
+   "nsaid",
+   "antiplatelet"
+  ],
+  "macrolide": [
+   "macrolide"
+  ]
+ }
+}

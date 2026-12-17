@@ -1,0 +1,748 @@
+{
+ "dashboards": [
+  {
+   "id": "platform",
+   "title": "Platform and Service Health",
+   "audience": "SRE, on-call",
+   "roles": [
+    "sre"
+   ],
+   "panels": [
+    {
+     "title": "Gateway availability",
+     "viz": "tile",
+     "unit": "%",
+     "help": "SLO 99.5 percent of requests without a 5xx",
+     "wide": false,
+     "target": {
+      "op": ">=",
+      "value": 99.5
+     },
+     "kql": "AppRequests | where TimeGenerated {TimeRange} and AppRoleName == 'gateway' | summarize round(100.0 * countif(toint(ResultCode) < 500) / count(), 2)"
+    },
+    {
+     "title": "Booking under 800 ms",
+     "viz": "tile",
+     "unit": "%",
+     "help": "SLO 95 percent of bookings",
+     "wide": false,
+     "target": {
+      "op": ">=",
+      "value": 95
+     },
+     "kql": "AppRequests | where TimeGenerated {TimeRange} and AppRoleName == 'gateway' and Name == 'POST /v1/appointments' | summarize round(100.0 * countif(DurationMs < 800) / count(), 1)"
+    },
+    {
+     "title": "Booking without 5xx",
+     "viz": "tile",
+     "unit": "%",
+     "help": "SLO 99 percent of bookings",
+     "wide": false,
+     "target": {
+      "op": ">=",
+      "value": 99
+     },
+     "kql": "AppRequests | where TimeGenerated {TimeRange} and AppRoleName == 'gateway' and Name == 'POST /v1/appointments' | summarize round(100.0 * countif(toint(ResultCode) < 500) / count(), 2)"
+    },
+    {
+     "title": "Services reporting",
+     "viz": "tile",
+     "unit": "",
+     "help": "Roles that sent telemetry in the last 10 minutes",
+     "wide": false,
+     "target": null,
+     "kql": "AppRequests | union AppTraces, AppMetrics | where TimeGenerated > ago(10m) | summarize dcount(AppRoleName)"
+    },
+    {
+     "title": "Requests by service",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": true,
+     "target": null,
+     "kql": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize sum(ItemCount) by bin(TimeGenerated, {bin}), AppRoleName"
+    },
+    {
+     "title": "Failure rate by service (5xx)",
+     "viz": "line",
+     "unit": "%",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize round(100.0 * countif(toint(ResultCode) >= 500) / count(), 2) by bin(TimeGenerated, {bin}), AppRoleName"
+    },
+    {
+     "title": "p95 latency by service",
+     "viz": "line",
+     "unit": "ms",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize round(percentile(DurationMs, 95)) by bin(TimeGenerated, {bin}), AppRoleName"
+    },
+    {
+     "title": "Running replicas",
+     "viz": "bar",
+     "unit": "",
+     "help": "Distinct instances in the last 10 minutes",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated > ago(10m) | summarize Replicas = dcount(AppRoleInstance) by AppRoleName | order by Replicas desc"
+    },
+    {
+     "title": "Container restarts and failures",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "ContainerAppSystemLogs_CL | where TimeGenerated {TimeRange} and Reason_s in ('ContainerTerminated', 'ContainerBackOff', 'ProbeFailed', 'ContainerCrashing', 'Error') | summarize Events = count(), Last = max(TimeGenerated) by App = ContainerAppName_s, Reason = Reason_s | order by Events desc | take 20"
+    },
+    {
+     "title": "CPU per instance",
+     "viz": "line",
+     "unit": "%",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppPerformanceCounters | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Name == '% Processor Time' and Category == 'Process' | summarize round(avg(Value), 1) by bin(TimeGenerated, {bin}), AppRoleName"
+    },
+    {
+     "title": "Memory per instance",
+     "viz": "line",
+     "unit": "MB",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppPerformanceCounters | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Name == 'Private Bytes' | summarize round(avg(Value) / 1048576) by bin(TimeGenerated, {bin}), AppRoleName"
+    },
+    {
+     "title": "Service map",
+     "viz": "table",
+     "unit": "",
+     "help": "Who calls whom; the same data as the Application Map",
+     "wide": true,
+     "target": null,
+     "kql": "AppDependencies | where TimeGenerated {TimeRange} and (DependencyType startswith 'HTTP' or DependencyType == 'postgresql') | summarize Calls = sum(ItemCount), Failed = countif(Success == false), p95_ms = round(percentile(DurationMs, 95)) by From = AppRoleName, To = Target | order by Calls desc | take 40"
+    },
+    {
+     "title": "Availability test",
+     "viz": "line",
+     "unit": "%",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppAvailabilityResults | where TimeGenerated {TimeRange} | summarize round(100.0 * countif(Success == true) / count(), 1) by bin(TimeGenerated, {bin}), Location"
+    },
+    {
+     "title": "Current revision",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "ContainerAppSystemLogs_CL | where TimeGenerated {TimeRange} and isnotempty(RevisionName_s) | summarize Last = max(TimeGenerated) by App = ContainerAppName_s, Revision = RevisionName_s | summarize arg_max(Last, Revision) by App | order by App asc"
+    }
+   ]
+  },
+  {
+   "id": "api",
+   "title": "API and Dependency Performance",
+   "audience": "Developers, SRE",
+   "roles": [
+    "sre"
+   ],
+   "panels": [
+    {
+     "title": "Requests",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize sum(ItemCount)"
+    },
+    {
+     "title": "p95 latency",
+     "viz": "tile",
+     "unit": "ms",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize round(percentile(DurationMs, 95))"
+    },
+    {
+     "title": "Slot cache hit rate",
+     "viz": "tile",
+     "unit": "%",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.cache.requests' | summarize round(100.0 * sumif(Sum, tostring(Properties['result']) == 'hit') / sum(Sum), 1)"
+    },
+    {
+     "title": "Failed dependency calls",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppDependencies | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Success == false | summarize sum(ItemCount)"
+    },
+    {
+     "title": "Slowest operations",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": true,
+     "target": null,
+     "kql": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize Calls = sum(ItemCount), p50_ms = round(percentile(DurationMs, 50)), p95_ms = round(percentile(DurationMs, 95)), Max_ms = round(max(DurationMs)) by Service = AppRoleName, Operation = Name | order by p95_ms desc | take 15"
+    },
+    {
+     "title": "Responses by status code",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | where toint(ResultCode) >= 400 | summarize sum(ItemCount) by bin(TimeGenerated, {bin}), ResultCode"
+    },
+    {
+     "title": "Errors by code",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and isnotempty(tostring(Properties['error_code'])) | summarize Errors = sum(ItemCount) by Code = tostring(Properties['error_code']) | order by Errors desc | take 12"
+    },
+    {
+     "title": "Database query p95",
+     "viz": "line",
+     "unit": "ms",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppDependencies | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and DependencyType == 'postgresql' | summarize round(percentile(DurationMs, 95), 1) by bin(TimeGenerated, {bin}), AppRoleName"
+    },
+    {
+     "title": "Database CPU and connections",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AzureMetrics | where TimeGenerated {TimeRange} and ResourceProvider == 'MICROSOFT.DBFORPOSTGRESQL' and MetricName in ('cpu_percent', 'active_connections', 'memory_percent', 'storage_percent') | summarize Average = round(avg(Average), 1), Maximum = round(max(Maximum), 1) by MetricName"
+    },
+    {
+     "title": "Dependency failures by target",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppDependencies | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Success == false | summarize Failed = sum(ItemCount) by Target | order by Failed desc | take 12"
+    },
+    {
+     "title": "Circuit breaker events",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.http.circuit_events' | summarize Events = sum(Sum), Last = max(TimeGenerated) by Service = AppRoleName, Dependency = tostring(Properties['dependency']), State = tostring(Properties['state']) | order by Last desc"
+    }
+   ]
+  },
+  {
+   "id": "clinical",
+   "title": "Clinical Operations",
+   "audience": "Hospital operations",
+   "roles": [
+    "sre",
+    "administrator"
+   ],
+   "panels": [
+    {
+     "title": "Appointments booked",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.appointments.booked' | summarize sum(Sum)"
+    },
+    {
+     "title": "No-shows",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.appointments.noshow' | summarize sum(Sum)"
+    },
+    {
+     "title": "Critical alerts sent in 1 minute",
+     "viz": "tile",
+     "unit": "%",
+     "help": "SLO 99 percent within one minute",
+     "wide": false,
+     "target": {
+      "op": ">=",
+      "value": 99
+     },
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.lab.critical_delivery_ms' | summarize round(100.0 * sumif(ItemCount, Max <= 60000) / sum(ItemCount), 1)"
+    },
+    {
+     "title": "Prescriptions issued",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.prescriptions.issued' | summarize sum(Sum)"
+    },
+    {
+     "title": "Bookings by channel",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.appointments.booked' | summarize sum(Sum) by bin(TimeGenerated, {bin}), Channel = tostring(Properties['channel'])"
+    },
+    {
+     "title": "Bookings by department",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.appointments.booked' | summarize Bookings = sum(Sum) by Department = tostring(Properties['department']) | order by Bookings desc"
+    },
+    {
+     "title": "Outpatient waiting time, average",
+     "viz": "line",
+     "unit": "min",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.opd.wait_ms' | summarize round(sum(Sum) / sum(ItemCount) / 60000, 1) by bin(TimeGenerated, {bin})"
+    },
+    {
+     "title": "Lab turnaround, average",
+     "viz": "line",
+     "unit": "min",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.lab.turnaround_ms' | summarize round(sum(Sum) / sum(ItemCount) / 60000, 1) by bin(TimeGenerated, {bin})"
+    },
+    {
+     "title": "Bed occupancy by ward",
+     "viz": "bar",
+     "unit": "%",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.beds.occupancy_ratio' | summarize arg_max(TimeGenerated, Sum, ItemCount) by Ward = tostring(Properties['ward']) | project Ward, Occupancy = round(100.0 * Sum / ItemCount, 1) | order by Occupancy desc"
+    },
+    {
+     "title": "Critical alerts by state",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.lab.critical_alerts' | summarize Alerts = sum(Sum) by State = tostring(Properties['status'])"
+    },
+    {
+     "title": "Critical alert acknowledgement time, average",
+     "viz": "line",
+     "unit": "min",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.lab.critical_ack_ms' | summarize round(sum(Sum) / sum(ItemCount) / 60000, 2) by bin(TimeGenerated, {bin})"
+    },
+    {
+     "title": "Low stock events by category",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.pharmacy.stock_low' | summarize Events = sum(Sum) by Category = tostring(Properties['category'])"
+    }
+   ]
+  },
+  {
+   "id": "messaging",
+   "title": "Messaging and Workflow",
+   "audience": "SRE, developers",
+   "roles": [
+    "sre"
+   ],
+   "panels": [
+    {
+     "title": "Events without dead-letter",
+     "viz": "tile",
+     "unit": "%",
+     "help": "SLO 99.9 percent of events",
+     "wide": false,
+     "target": {
+      "op": ">=",
+      "value": 99.9
+     },
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name in ('sh.events.consumed', 'sh.events.dead_lettered') | summarize c = sumif(Sum, Name == 'sh.events.consumed'), d = sumif(Sum, Name == 'sh.events.dead_lettered') | project round(100.0 * c / (c + d), 2)"
+    },
+    {
+     "title": "Lab result to record in 60 s",
+     "viz": "tile",
+     "unit": "%",
+     "help": "SLO 95 percent within 60 seconds",
+     "wide": false,
+     "target": {
+      "op": ">=",
+      "value": 95
+     },
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message in ('event.consumed') and AppRoleName == 'emr-service' and tostring(Properties['event_type']) == 'LabResultReady' | project OperationId, Done = TimeGenerated | join kind=inner (AppDependencies | where TimeGenerated {TimeRange} and Name == 'event.publish' and tostring(Properties['event_type']) == 'LabResultReady' | project OperationId, Sent = TimeGenerated) on OperationId | summarize round(100.0 * countif(Done - Sent < 60s) / count(), 1)"
+    },
+    {
+     "title": "Messages in dead-letter queues",
+     "viz": "tile",
+     "unit": "",
+     "help": "Should be zero",
+     "wide": false,
+     "target": {
+      "op": "<=",
+      "value": 0
+     },
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.events.dlq_messages' | summarize arg_max(TimeGenerated, Max) by tostring(Properties['subscription']) | summarize sum(Max)"
+    },
+    {
+     "title": "Outbox backlog",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.events.outbox_backlog' | summarize arg_max(TimeGenerated, Max) by AppRoleName | summarize sum(Max)"
+    },
+    {
+     "title": "Active messages by consumer",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.events.active_messages' | summarize max(Max) by bin(TimeGenerated, {bin}), Consumer = tostring(Properties['subscription'])"
+    },
+    {
+     "title": "Dead-letter messages by consumer",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.events.dlq_messages' | summarize max(Max) by bin(TimeGenerated, {bin}), Consumer = tostring(Properties['subscription'])"
+    },
+    {
+     "title": "Oldest waiting message",
+     "viz": "line",
+     "unit": "s",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.events.oldest_age_ms' | summarize round(max(Max) / 1000, 1) by bin(TimeGenerated, {bin}), Consumer = tostring(Properties['subscription'])"
+    },
+    {
+     "title": "Published and consumed events",
+     "viz": "line",
+     "unit": "",
+     "help": "Consumed is higher because one event has several consumers",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name in ('sh.events.published', 'sh.events.consumed') | summarize sum(Sum) by bin(TimeGenerated, {bin}), Kind = iff(Name endswith 'published', 'published', 'consumed')"
+    },
+    {
+     "title": "Event latency by type",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": true,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.events.latency_ms' | summarize Events = sum(ItemCount), Average_ms = round(sum(Sum) / sum(ItemCount)), Max_ms = round(max(Max)) by Event = tostring(Properties['event_type']) | order by Average_ms desc"
+    },
+    {
+     "title": "Admission workflow progress",
+     "viz": "bar",
+     "unit": "",
+     "help": "Steps handled by all consumers",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.events.consumed' | extend e = tostring(Properties['event_type']) | where e in ('PatientAdmitted', 'PatientTransferred', 'PatientDischarged', 'EncounterClosed', 'InvoiceGenerated', 'AdmissionCancelled') | summarize Steps = sum(Sum) by Step = e"
+    },
+    {
+     "title": "Notifications by status",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.notifications.sent' | summarize Messages = sum(Sum) by Status = tostring(Properties['status'])"
+    }
+   ]
+  },
+  {
+   "id": "agents",
+   "title": "Agents and LLM",
+   "audience": "AI engineers, administrators",
+   "roles": [
+    "sre",
+    "administrator"
+   ],
+   "panels": [
+    {
+     "title": "Agent runs without system error",
+     "viz": "tile",
+     "unit": "%",
+     "help": "SLO 97 percent",
+     "wide": false,
+     "target": {
+      "op": ">=",
+      "value": 97
+     },
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.runs' | summarize round(100.0 * sumif(Sum, tostring(Properties['status']) != 'failed') / sum(Sum), 1)"
+    },
+    {
+     "title": "Tokens used",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.tokens' | summarize sum(Sum)"
+    },
+    {
+     "title": "Estimated model cost",
+     "viz": "tile",
+     "unit": "USD",
+     "help": "List price of gpt-5-nano: 0.05 USD input and 0.40 USD output per million tokens",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.tokens' | summarize round(sumif(Sum, tostring(Properties['kind']) == 'input') * 0.05 / 1000000 + sumif(Sum, tostring(Properties['kind']) == 'output') * 0.40 / 1000000, 4)"
+    },
+    {
+     "title": "Empty retrieval rate",
+     "viz": "tile",
+     "unit": "%",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.rag.requests' | summarize round(100.0 * sumif(Sum, tostring(Properties['result']) == 'empty') / sum(Sum), 1)"
+    },
+    {
+     "title": "Runs by agent",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.runs' | summarize sum(Sum) by bin(TimeGenerated, {bin}), Agent = tostring(Properties['agent'])"
+    },
+    {
+     "title": "Runs by agent and status",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.runs' | summarize Runs = sum(Sum) by Agent = tostring(Properties['agent']), Status = tostring(Properties['status']) | order by Runs desc"
+    },
+    {
+     "title": "Agent response time",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppDependencies | where TimeGenerated {TimeRange} and Name == 'agent.run' | summarize Runs = count(), p50_ms = round(percentile(DurationMs, 50)), p95_ms = round(percentile(DurationMs, 95)) by Agent = tostring(Properties['agent']) | order by p95_ms desc"
+    },
+    {
+     "title": "Guardrail blocks by rule",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.guardrail_blocks' | summarize Blocks = sum(Sum) by Rule = tostring(Properties['rule']) | order by Blocks desc"
+    },
+    {
+     "title": "Approvals",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.approvals' | summarize Approvals = sum(Sum) by Status = tostring(Properties['status'])"
+    },
+    {
+     "title": "Approval waiting time, average",
+     "viz": "line",
+     "unit": "min",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.agent.approval_wait_ms' | summarize round(sum(Sum) / sum(ItemCount) / 60000, 1) by bin(TimeGenerated, {bin}), Agent = tostring(Properties['agent'])"
+    },
+    {
+     "title": "Tokens and cost per agent and day",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": true,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.tokens' | summarize Input = sumif(Sum, tostring(Properties['kind']) == 'input'), Output = sumif(Sum, tostring(Properties['kind']) == 'output') by Day = format_datetime(TimeGenerated, 'yyyy-MM-dd'), Agent = tostring(Properties['agent']) | extend Cost_USD = round(Input * 0.05 / 1000000 + Output * 0.40 / 1000000, 5) | order by Day desc, Input desc"
+    },
+    {
+     "title": "Model latency p95",
+     "viz": "line",
+     "unit": "ms",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppDependencies | where TimeGenerated {TimeRange} and Name == 'llm.call' | summarize round(percentile(DurationMs, 95)) by bin(TimeGenerated, {bin})"
+    },
+    {
+     "title": "Model errors by code",
+     "viz": "bar",
+     "unit": "",
+     "help": "429 means the model deployment is throttling",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.llm.errors' | summarize Errors = sum(Sum) by Code = tostring(Properties['code'])"
+    },
+    {
+     "title": "Retrieval latency, average",
+     "viz": "line",
+     "unit": "ms",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.rag.latency_ms' | summarize round(sum(Sum) / sum(ItemCount)) by bin(TimeGenerated, {bin}), Source = tostring(Properties['backend'])"
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "title": "Security and Audit",
+   "audience": "Security officer, administrators",
+   "roles": [
+    "sre",
+    "administrator"
+   ],
+   "panels": [
+    {
+     "title": "Failed sign-ins",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'auth.login_failed' | summarize sum(ItemCount)"
+    },
+    {
+     "title": "Rejected tokens",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'auth.failed' | summarize sum(ItemCount)"
+    },
+    {
+     "title": "Forbidden requests",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'access.denied' | summarize sum(ItemCount)"
+    },
+    {
+     "title": "Audit records",
+     "viz": "tile",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'audit.access' | summarize sum(ItemCount)"
+    },
+    {
+     "title": "Authentication failures over time",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": true,
+     "target": null,
+     "kql": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.auth.failures' | summarize sum(Sum) by bin(TimeGenerated, {bin}), Reason = tostring(Properties['reason'])"
+    },
+    {
+     "title": "Forbidden requests by role and service",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'access.denied' | summarize Denied = sum(ItemCount), Last = max(TimeGenerated) by Role = tostring(Properties['user_role']), Service = AppRoleName, Operation = tostring(Properties['operation']) | order by Denied desc | take 20"
+    },
+    {
+     "title": "Access to patient records by role",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'audit.access' | summarize Reads = sum(ItemCount) by Role = tostring(Properties['user_role']) | order by Reads desc"
+    },
+    {
+     "title": "Record access outside working hours",
+     "viz": "table",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'audit.access' and tolower(tostring(Properties['after_hours'])) == 'true' | summarize Access = sum(ItemCount), Last = max(TimeGenerated) by Role = tostring(Properties['user_role']), Resource = tostring(Properties['resource']) | order by Access desc"
+    },
+    {
+     "title": "Accounts with the most record access",
+     "viz": "table",
+     "unit": "",
+     "help": "Patients are counted by pseudonym",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'audit.access' | summarize Records = sum(ItemCount), Patients = dcount(tostring(Properties['patient_ref'])) by Account = tostring(Properties['subject']) | order by Records desc | take 10"
+    },
+    {
+     "title": "Audit volume",
+     "viz": "line",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message == 'audit.access' | summarize sum(ItemCount) by bin(TimeGenerated, {bin}), AppRoleName"
+    },
+    {
+     "title": "Guardrail decisions",
+     "viz": "bar",
+     "unit": "",
+     "help": "",
+     "wide": false,
+     "target": null,
+     "kql": "AppTraces | where TimeGenerated {TimeRange} and Message startswith 'guardrail.' | summarize Decisions = sum(ItemCount) by Rule = tostring(Properties['rule'])"
+    }
+   ]
+  }
+ ]
+}

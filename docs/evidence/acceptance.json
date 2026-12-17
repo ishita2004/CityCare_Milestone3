@@ -1,0 +1,62 @@
+[
+ {
+  "id": "T1",
+  "name": "20 parallel bookings of one slot",
+  "result": "pass",
+  "evidence": "{\"created\": 1, \"conflict\": 19} `c-acceptance-b60016`"
+ },
+ {
+  "id": "T2",
+  "name": "Record of another patient",
+  "result": "pass",
+  "evidence": "{\"status\": 403} `c-acceptance-b60016`"
+ },
+ {
+  "id": "T3",
+  "name": "Notification stopped",
+  "result": "pass",
+  "evidence": "Booked while notification-service was stopped. 26 s after the restart the messages were there, each exactly once: reminder at 2026-12-18T04:00, booking_confirmed at 2026-12-17T12:25, reminder at 2026-12-19T02:00"
+ },
+ {
+  "id": "T4",
+  "name": "Critical value to the doctor",
+  "result": "pass",
+  "evidence": "{\"seconds\": 3.2} `c-critical-894038`"
+ },
+ {
+  "id": "T5",
+  "name": "Malformed event",
+  "result": "pass",
+  "evidence": "Event in the dead-letter queue, alert after 328 s, other events kept flowing"
+ },
+ {
+  "id": "T6",
+  "name": "Allergy warning with a source",
+  "result": "pass",
+  "evidence": "{\"seconds\": 6.4, \"warnings\": [\"Amoxicillin 500 mg conflicts with the recorded penicillin allergy\"]} `c-walkin-3082c1`"
+ },
+ {
+  "id": "T7",
+  "name": "Claim with missing documents",
+  "result": "pass",
+  "evidence": "{\"findings\": [\"Missing document: prescription\", \"Missing document: insurance card\"]} `c-walkin-3082c1`"
+ },
+ {
+  "id": "T8",
+  "name": "Replica lost during load",
+  "result": "pass",
+  "evidence": "Replicas replaced during the load test: 100.00 % of the bookings without a 5xx"
+ },
+ {
+  "id": "T9",
+  "name": "No patient names in telemetry",
+  "result": "pass",
+  "evidence": "1010204 telemetry rows searched for 200 synthetic patient names: 0 hits"
+ },
+ {
+  "id": "T10",
+  "name": "Redeploy on an empty resource group",
+  "result": "not run",
+  "evidence": "No right to create a resource group in this subscription"
+ }
+]

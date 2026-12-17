@@ -1,0 +1,6 @@
+// Must return no rows: names or contact details in any telemetry (T9). Put synthetic names in the list
+let names = dynamic(['REPLACE-1', 'REPLACE-2']);
+union AppTraces, AppRequests, AppDependencies, AppExceptions
+| where TimeGenerated > ago(7d)
+| where tostring(pack_all()) has_any (names)
+| project TimeGenerated, Type, AppRoleName

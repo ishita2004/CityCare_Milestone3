@@ -1,0 +1,18 @@
+{
+ "event_id": "3f0c1f6a-0000-4000-8000-000000000001",
+ "event_type": "LabResultReady",
+ "occurred_at": "2026-12-17T09:00:00+00:00",
+ "source": "lab-service",
+ "correlation_id": "c-example",
+ "data": {
+  "order_id": "ORDER-EXAMPLE",
+  "patient_id": "P-0001",
+  "doctor_id": "D-04",
+  "encounter_id": "ENCOUNTER-EXAMPLE",
+  "result_ref": "RESULT-EXAMPLE",
+  "abnormal": false,
+  "tests": [
+   "K"
+  ]
+ }
+}

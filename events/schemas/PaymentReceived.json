@@ -1,0 +1,70 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "PaymentReceived",
+ "description": "Topic billing-events, published by billing-service",
+ "type": "object",
+ "required": [
+  "event_id",
+  "event_type",
+  "occurred_at",
+  "data"
+ ],
+ "properties": {
+  "event_id": {
+   "type": "string"
+  },
+  "event_type": {
+   "const": "PaymentReceived"
+  },
+  "occurred_at": {
+   "type": "string"
+  },
+  "source": {
+   "type": "string"
+  },
+  "correlation_id": {
+   "type": "string"
+  },
+  "traceparent": {
+   "type": "string"
+  },
+  "patient_ref": {
+   "type": "string"
+  },
+  "data": {
+   "type": "object",
+   "required": [
+    "invoice_id",
+    "patient_id",
+    "amount"
+   ],
+   "properties": {
+    "invoice_id": {
+     "type": "string"
+    },
+    "patient_id": {
+     "type": "string"
+    },
+    "amount": {
+     "type": "number"
+    }
+   },
+   "propertyNames": {
+    "not": {
+     "enum": [
+      "address",
+      "complaints",
+      "diagnosis",
+      "dob",
+      "email",
+      "insurance_id",
+      "name",
+      "note",
+      "notes",
+      "phone"
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,12 @@
+**
+!common/**
+!services/**
+!agents/**
+!data/synthetic/**
+!data/knowledge/**
+!events/topology.json
+!monitoring/dashboards.json
+!infra/broker/**
+**/__pycache__
+**/tests
+**/*.log

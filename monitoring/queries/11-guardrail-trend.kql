@@ -1,0 +1,5 @@
+// Guardrail blocks per hour and rule
+AppMetrics
+| where TimeGenerated > ago(24h) and Name == 'sh.agent.guardrail_blocks'
+| summarize Blocks = sum(Sum) by bin(TimeGenerated, 1h), Rule = tostring(Properties['rule'])
+| render timechart

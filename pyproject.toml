@@ -1,0 +1,31 @@
+[project]
+name = "smart-hospital"
+version = "1.0.0"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
+asyncio_default_test_loop_scope = "session"
+addopts = "-q --import-mode=importlib"
+
+[tool.ruff]
+line-length = 150
+target-version = "py312"
+extend-exclude = ["services/*/migrations/versions", "agents/*/migrations/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S", "ASYNC", "BLE"]
+# E501: prompts, rules and KQL are kept on one line on purpose. E402: scripts set the import path first.
+ignore = ["B008", "S101", "S311", "E731", "E501", "E402"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["common", "app", "base"]
+
+[tool.ruff.lint.per-file-ignores]
+"**/tests/**" = ["S", "ASYNC", "E501"]
+"tests/**" = ["S", "ASYNC", "E501", "BLE"]
+"scripts/**" = ["S", "ASYNC", "BLE", "E501"]
+"infra/**" = ["S", "E501"]
+"common/testing.py" = ["S", "ASYNC"]
+"data/**" = ["S"]

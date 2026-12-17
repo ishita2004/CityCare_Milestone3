@@ -1,0 +1,160 @@
+[
+ {
+  "drill": 1,
+  "title": "The lab service stops",
+  "alert": "service-down",
+  "fault_at": "2026-12-17T11:38:19+00:00",
+  "alert_at": null,
+  "cause_at": "2026-12-17T11:45:35+00:00",
+  "recovered_at": "2026-12-17T11:46:10+00:00",
+  "detect_s": null,
+  "diagnose_s": 436,
+  "recover_s": 35,
+  "query": "AppRequests | where TimeGenerated > ago(15m) and AppRoleName == 'gateway' and Url contains '/lab/' or Name contains '/lab/' | summarize Failed = countif(toint(ResultCode) >= 500), Total = count() by Name, ResultCode",
+  "evidence": [
+   {
+    "Name": "GET /v1/lab/orders",
+    "ResultCode": "503",
+    "Failed": 3,
+    "Total": 3
+   },
+   {
+    "Name": "GET /v1/lab/orders",
+    "ResultCode": "200",
+    "Failed": 0,
+    "Total": 528
+   },
+   {
+    "Name": "POST /v1/lab/orders/{id}/sample",
+    "ResultCode": "200",
+    "Failed": 0,
+    "Total": 2
+   },
+   {
+    "Name": "POST /v1/lab/orders/{order_id}/sample",
+    "ResultCode": "200",
+    "Failed": 0,
+    "Total": 4
+   },
+   {
+    "Name": "POST /v1/lab/orders/{id}/results",
+    "ResultCode": "201",
+    "Failed": 0,
+    "Total": 4
+   },
+   {
+    "Name": "POST /v1/lab/orders/{order_id}/results",
+    "ResultCode": "201",
+    "Failed": 0,
+    "Total": 8
+   }
+  ]
+ },
+ {
+  "drill": 2,
+  "title": "The appointment database answers slowly",
+  "alert": "booking-slow",
+  "fault_at": "2026-12-17T11:46:36+00:00",
+  "alert_at": "2026-12-17T11:52:59+00:00",
+  "cause_at": "2026-12-17T11:53:10+00:00",
+  "recovered_at": "2026-12-17T11:54:51+00:00",
+  "detect_s": 383,
+  "diagnose_s": 11,
+  "recover_s": 101,
+  "query": "AppDependencies | where TimeGenerated > ago(10m) and AppRoleName == 'appointment-service' | summarize p95 = round(percentile(DurationMs, 95)), n = count() by Name | top 5 by p95",
+  "evidence": [
+   {
+    "Name": "event.publish",
+    "p95": 531,
+    "n": 119
+   },
+   {
+    "Name": "SELECT",
+    "p95": 405,
+    "n": 1307
+   },
+   {
+    "Name": "UPDATE",
+    "p95": 405,
+    "n": 163
+   },
+   {
+    "Name": "INSERT",
+    "p95": 404,
+    "n": 298
+   },
+   {
+    "Name": "fastapi.endpoint",
+    "p95": 148,
+    "n": 244
+   }
+  ]
+ },
+ {
+  "drill": 3,
+  "title": "The concierge points to a model deployment that does not exist",
+  "alert": "llm-throttled",
+  "fault_at": "2026-12-17T11:56:24+00:00",
+  "alert_at": null,
+  "cause_at": "2026-12-17T12:07:23+00:00",
+  "recovered_at": "2026-12-17T12:08:27+00:00",
+  "detect_s": null,
+  "diagnose_s": 659,
+  "recover_s": 64,
+  "query": "AppMetrics | where TimeGenerated > ago(15m) and Name == 'sh.llm.errors' | summarize Errors = sum(Sum) by Code = tostring(Properties['code']), Deployment = tostring(Properties['deployment'])",
+  "evidence": []
+ },
+ {
+  "drill": 4,
+  "title": "Twenty requests with forged tokens",
+  "alert": "suspicious-access",
+  "fault_at": "2026-12-17T12:08:33+00:00",
+  "alert_at": null,
+  "cause_at": "2026-12-17T12:19:20+00:00",
+  "recovered_at": "2026-12-17T12:19:21+00:00",
+  "detect_s": null,
+  "diagnose_s": 648,
+  "recover_s": 1,
+  "query": "AppTraces | where TimeGenerated > ago(15m) and Message == 'auth.failed' | summarize Refused = sum(ItemCount) by Source = tostring(Properties['source'])",
+  "evidence": []
+ },
+ {
+  "drill": 5,
+  "title": "A malformed event reaches four consumers",
+  "alert": "dead-letter",
+  "fault_at": "2026-12-17T11:15:54+00:00",
+  "alert_at": "2026-12-17T11:21:22+00:00",
+  "cause_at": "2026-12-17T11:21:36+00:00",
+  "recovered_at": "2026-12-17T11:24:38+00:00",
+  "detect_s": 328,
+  "diagnose_s": 14,
+  "recover_s": 182,
+  "query": "AppTraces | where TimeGenerated > ago(15m) and Message startswith 'event.' and Message has_any ('dead', 'malformed') | summarize n = count() by Message, AppRoleName, Reason = tostring(Properties['reason'])",
+  "evidence": [
+   {
+    "Message": "event.dead_lettered",
+    "AppRoleName": "billing-service",
+    "Reason": "malformed event: KeyError",
+    "n": 1
+   },
+   {
+    "Message": "event.dead_lettered",
+    "AppRoleName": "pharmacy-service",
+    "Reason": "malformed event: KeyError",
+    "n": 1
+   },
+   {
+    "Message": "event.dead_lettered",
+    "AppRoleName": "lab-service",
+    "Reason": "malformed event: KeyError",
+    "n": 1
+   },
+   {
+    "Message": "event.dead_lettered",
+    "AppRoleName": "agent-orchestrator",
+    "Reason": "malformed event: KeyError",
+    "n": 1
+   }
+  ]
+ }
+]

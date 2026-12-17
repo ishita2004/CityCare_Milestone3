@@ -1,0 +1,367 @@
+{
+ "openapi": "3.1.0",
+ "info": {
+  "title": "Smart Hospital API Gateway",
+  "version": "1.0.0"
+ },
+ "paths": {
+  "/health": {
+   "get": {
+    "tags": [
+     "health"
+    ],
+    "summary": "Health",
+    "operationId": "health_health_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/ready": {
+   "get": {
+    "tags": [
+     "health"
+    ],
+    "summary": "Ready",
+    "operationId": "ready_ready_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/dashboards": {
+   "get": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Index",
+    "operationId": "index_v1_ops_dashboards_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/dashboards/{dashboard_id}": {
+   "get": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Dashboard",
+    "operationId": "dashboard_v1_ops_dashboards__dashboard_id__get",
+    "parameters": [
+     {
+      "name": "dashboard_id",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Dashboard Id"
+      }
+     },
+     {
+      "name": "hours",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "integer",
+       "maximum": 168,
+       "minimum": 1,
+       "default": 24,
+       "title": "Hours"
+      }
+     },
+     {
+      "name": "service",
+      "in": "query",
+      "required": false,
+      "schema": {
+       "type": "string",
+       "pattern": "^(\\*|[a-z][a-z-]{2,40})$",
+       "default": "*",
+       "title": "Service"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/metrics-summary": {
+   "get": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Metrics Summary",
+    "description": "Fixed, named queries only: an agent can never send its own KQL.",
+    "operationId": "metrics_summary_v1_ops_metrics_summary_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/queues": {
+   "get": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Queues",
+    "operationId": "queues_v1_ops_queues_get",
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/dead-letters/{consumer}": {
+   "get": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Dead Letters",
+    "description": "Envelope and reason only; the data block is not shown to operators.",
+    "operationId": "dead_letters_v1_ops_dead_letters__consumer__get",
+    "parameters": [
+     {
+      "name": "consumer",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Consumer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/dead-letters/{consumer}/replay": {
+   "post": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Replay",
+    "description": "Valid envelopes go back to the consumer's inbox (it is idempotent); malformed ones are discarded and logged.",
+    "operationId": "replay_v1_ops_dead_letters__consumer__replay_post",
+    "parameters": [
+     {
+      "name": "consumer",
+      "in": "path",
+      "required": true,
+      "schema": {
+       "type": "string",
+       "title": "Consumer"
+      }
+     }
+    ],
+    "responses": {
+     "200": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "/v1/ops/drill/malformed-event": {
+   "post": {
+    "tags": [
+     "operations"
+    ],
+    "summary": "Malformed",
+    "description": "Incident drill 5: put one malformed event on a topic.",
+    "operationId": "malformed_v1_ops_drill_malformed_event_post",
+    "requestBody": {
+     "content": {
+      "application/json": {
+       "schema": {
+        "$ref": "#/components/schemas/Drill"
+       }
+      }
+     },
+     "required": true
+    },
+    "responses": {
+     "202": {
+      "description": "Successful Response",
+      "content": {
+       "application/json": {
+        "schema": {}
+       }
+      }
+     },
+     "422": {
+      "description": "Validation Error",
+      "content": {
+       "application/json": {
+        "schema": {
+         "$ref": "#/components/schemas/HTTPValidationError"
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ },
+ "components": {
+  "schemas": {
+   "Drill": {
+    "properties": {
+     "topic": {
+      "type": "string",
+      "maxLength": 40,
+      "title": "Topic"
+     },
+     "kind": {
+      "type": "string",
+      "pattern": "^(missing_fields|not_json)$",
+      "title": "Kind",
+      "default": "missing_fields"
+     }
+    },
+    "type": "object",
+    "required": [
+     "topic"
+    ],
+    "title": "Drill"
+   },
+   "HTTPValidationError": {
+    "properties": {
+     "detail": {
+      "items": {
+       "$ref": "#/components/schemas/ValidationError"
+      },
+      "type": "array",
+      "title": "Detail"
+     }
+    },
+    "type": "object",
+    "title": "HTTPValidationError"
+   },
+   "ValidationError": {
+    "properties": {
+     "loc": {
+      "items": {
+       "anyOf": [
+        {
+         "type": "string"
+        },
+        {
+         "type": "integer"
+        }
+       ]
+      },
+      "type": "array",
+      "title": "Location"
+     },
+     "msg": {
+      "type": "string",
+      "title": "Message"
+     },
+     "type": {
+      "type": "string",
+      "title": "Error Type"
+     },
+     "input": {
+      "title": "Input"
+     },
+     "ctx": {
+      "type": "object",
+      "title": "Context"
+     }
+    },
+    "type": "object",
+    "required": [
+     "loc",
+     "msg",
+     "type"
+    ],
+    "title": "ValidationError"
+   }
+  }
+ }
+}

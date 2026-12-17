@@ -1,0 +1,2735 @@
+[
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 27,
+     "ratio": 0.675,
+     "free": 13
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 20,
+     "ratio": 0.8333,
+     "free": 4
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 6,
+     "ratio": 0.6,
+     "free": 4
+    }
+   ],
+   "total": {
+    "occupied": 53,
+    "beds": 74,
+    "ratio": 0.7162
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 3,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 48
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 39,
+     "ratio": 0.975,
+     "free": 1
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 13,
+     "ratio": 0.5417,
+     "free": 11
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 60,
+    "beds": 74,
+    "ratio": 0.8108
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 3,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.12,
+   "upcoming_24h": 16
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "occupancy:General"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 14,
+     "ratio": 0.35,
+     "free": 26
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 21,
+     "ratio": 0.875,
+     "free": 3
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 40,
+    "beds": 74,
+    "ratio": 0.5405
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 3,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.04,
+   "upcoming_24h": 25
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "occupancy:Surgical"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 31,
+     "ratio": 0.775,
+     "free": 9
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 19,
+     "ratio": 0.7917,
+     "free": 5
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 7,
+     "ratio": 0.7,
+     "free": 3
+    }
+   ],
+   "total": {
+    "occupied": 57,
+    "beds": 74,
+    "ratio": 0.7703
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 9,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 84
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 17,
+     "ratio": 0.425,
+     "free": 23
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 14,
+     "ratio": 0.5833,
+     "free": 10
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 39,
+    "beds": 74,
+    "ratio": 0.527
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 6,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 85
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 32,
+     "ratio": 0.8,
+     "free": 8
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 19,
+     "ratio": 0.7917,
+     "free": 5
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 59,
+    "beds": 74,
+    "ratio": 0.7973
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 5,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 33
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 29,
+     "ratio": 0.725,
+     "free": 11
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 15,
+     "ratio": 0.625,
+     "free": 9
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 52,
+    "beds": 74,
+    "ratio": 0.7027
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 20
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 44
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 28,
+     "ratio": 0.7,
+     "free": 12
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 18,
+     "ratio": 0.75,
+     "free": 6
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 51,
+    "beds": 74,
+    "ratio": 0.6892
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 1,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 18
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 30,
+     "ratio": 0.75,
+     "free": 10
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 17,
+     "ratio": 0.7083,
+     "free": 7
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 3,
+     "ratio": 0.3,
+     "free": 7
+    }
+   ],
+   "total": {
+    "occupied": 50,
+    "beds": 74,
+    "ratio": 0.6757
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 20
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 37
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 24,
+     "ratio": 0.6,
+     "free": 16
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 24,
+     "ratio": 1.0,
+     "free": 0
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 6,
+     "ratio": 0.6,
+     "free": 4
+    }
+   ],
+   "total": {
+    "occupied": 54,
+    "beds": 74,
+    "ratio": 0.7297
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 2,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 65
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "occupancy:Surgical"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 25,
+     "ratio": 0.625,
+     "free": 15
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 19,
+     "ratio": 0.7917,
+     "free": 5
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 3,
+     "ratio": 0.3,
+     "free": 7
+    }
+   ],
+   "total": {
+    "occupied": 47,
+    "beds": 74,
+    "ratio": 0.6351
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 9,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 57
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 24,
+     "ratio": 0.6,
+     "free": 16
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 11,
+     "ratio": 0.4583,
+     "free": 13
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 10,
+     "ratio": 1.0,
+     "free": 0
+    }
+   ],
+   "total": {
+    "occupied": 45,
+    "beds": 74,
+    "ratio": 0.6081
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 4,
+     "longest_wait_min": 20
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 10
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "occupancy:ICU"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 32,
+     "ratio": 0.8,
+     "free": 8
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 8,
+     "ratio": 0.3333,
+     "free": 16
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 45,
+    "beds": 74,
+    "ratio": 0.6081
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 6,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.12,
+   "upcoming_24h": 65
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": []
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 13,
+     "ratio": 0.325,
+     "free": 27
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 8,
+     "ratio": 0.3333,
+     "free": 16
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 29,
+    "beds": 74,
+    "ratio": 0.3919
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 6,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 37
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 34,
+     "ratio": 0.85,
+     "free": 6
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 11,
+     "ratio": 0.4583,
+     "free": 13
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 9,
+     "ratio": 0.9,
+     "free": 1
+    }
+   ],
+   "total": {
+    "occupied": 54,
+    "beds": 74,
+    "ratio": 0.7297
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 3,
+     "longest_wait_min": 20
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 49
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "occupancy:General",
+   "occupancy:ICU"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 19,
+     "ratio": 0.475,
+     "free": 21
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 11,
+     "ratio": 0.4583,
+     "free": 13
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 35,
+    "beds": 74,
+    "ratio": 0.473
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.04,
+   "upcoming_24h": 13
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 25,
+     "ratio": 0.625,
+     "free": 15
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 8,
+     "ratio": 0.3333,
+     "free": 16
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 10,
+     "ratio": 1.0,
+     "free": 0
+    }
+   ],
+   "total": {
+    "occupied": 43,
+    "beds": 74,
+    "ratio": 0.5811
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 5,
+     "longest_wait_min": 20
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 27
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "occupancy:ICU"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 29,
+     "ratio": 0.725,
+     "free": 11
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 21,
+     "ratio": 0.875,
+     "free": 3
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 7,
+     "ratio": 0.7,
+     "free": 3
+    }
+   ],
+   "total": {
+    "occupied": 57,
+    "beds": 74,
+    "ratio": 0.7703
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 2,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 20
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "occupancy:Surgical",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 37,
+     "ratio": 0.925,
+     "free": 3
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 18,
+     "ratio": 0.75,
+     "free": 6
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 4,
+     "ratio": 0.4,
+     "free": 6
+    }
+   ],
+   "total": {
+    "occupied": 59,
+    "beds": 74,
+    "ratio": 0.7973
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 8,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 64
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "occupancy:General"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 16,
+     "ratio": 0.4,
+     "free": 24
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 18,
+     "ratio": 0.75,
+     "free": 6
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 9,
+     "ratio": 0.9,
+     "free": 1
+    }
+   ],
+   "total": {
+    "occupied": 43,
+    "beds": 74,
+    "ratio": 0.5811
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 6,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.12,
+   "upcoming_24h": 35
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "occupancy:ICU",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 15,
+     "ratio": 0.375,
+     "free": 25
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 9,
+     "ratio": 0.375,
+     "free": 15
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 3,
+     "ratio": 0.3,
+     "free": 7
+    }
+   ],
+   "total": {
+    "occupied": 27,
+    "beds": 74,
+    "ratio": 0.3649
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 2,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.12,
+   "upcoming_24h": 33
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 28,
+     "ratio": 0.7,
+     "free": 12
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 20,
+     "ratio": 0.8333,
+     "free": 4
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 7,
+     "ratio": 0.7,
+     "free": 3
+    }
+   ],
+   "total": {
+    "occupied": 55,
+    "beds": 74,
+    "ratio": 0.7432
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 9,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 39
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 22,
+     "ratio": 0.55,
+     "free": 18
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 18,
+     "ratio": 0.75,
+     "free": 6
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 45,
+    "beds": 74,
+    "ratio": 0.6081
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 9,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 55
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 40,
+     "ratio": 1.0,
+     "free": 0
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 24,
+     "ratio": 1.0,
+     "free": 0
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 6,
+     "ratio": 0.6,
+     "free": 4
+    }
+   ],
+   "total": {
+    "occupied": 70,
+    "beds": 74,
+    "ratio": 0.9459
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.04,
+   "upcoming_24h": 49
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "occupancy:General",
+   "occupancy:Surgical",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 28,
+     "ratio": 0.7,
+     "free": 12
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 14,
+     "ratio": 0.5833,
+     "free": 10
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 47,
+    "beds": 74,
+    "ratio": 0.6351
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 2,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 74
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 19,
+     "ratio": 0.475,
+     "free": 21
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 18,
+     "ratio": 0.75,
+     "free": 6
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 42,
+    "beds": 74,
+    "ratio": 0.5676
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 8,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 41
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 40,
+     "ratio": 1.0,
+     "free": 0
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 9,
+     "ratio": 0.375,
+     "free": 15
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 6,
+     "ratio": 0.6,
+     "free": 4
+    }
+   ],
+   "total": {
+    "occupied": 55,
+    "beds": 74,
+    "ratio": 0.7432
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 38
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "occupancy:General",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 21,
+     "ratio": 0.525,
+     "free": 19
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 19,
+     "ratio": 0.7917,
+     "free": 5
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 7,
+     "ratio": 0.7,
+     "free": 3
+    }
+   ],
+   "total": {
+    "occupied": 47,
+    "beds": 74,
+    "ratio": 0.6351
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 2,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 36
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 27,
+     "ratio": 0.675,
+     "free": 13
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 13,
+     "ratio": 0.5417,
+     "free": 11
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 45,
+    "beds": 74,
+    "ratio": 0.6081
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 4,
+     "longest_wait_min": 20
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 37
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 24,
+     "ratio": 0.6,
+     "free": 16
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 15,
+     "ratio": 0.625,
+     "free": 9
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 44,
+    "beds": 74,
+    "ratio": 0.5946
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 9,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 64
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 33,
+     "ratio": 0.825,
+     "free": 7
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 17,
+     "ratio": 0.7083,
+     "free": 7
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 10,
+     "ratio": 1.0,
+     "free": 0
+    }
+   ],
+   "total": {
+    "occupied": 60,
+    "beds": 74,
+    "ratio": 0.8108
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 2,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.04,
+   "upcoming_24h": 78
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "occupancy:ICU"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 28,
+     "ratio": 0.7,
+     "free": 12
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 8,
+     "ratio": 0.3333,
+     "free": 16
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 41,
+    "beds": 74,
+    "ratio": 0.5541
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 8,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 38
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 29,
+     "ratio": 0.725,
+     "free": 11
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 23,
+     "ratio": 0.9583,
+     "free": 1
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 60,
+    "beds": 74,
+    "ratio": 0.8108
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 3,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 24
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "occupancy:Surgical",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 23,
+     "ratio": 0.575,
+     "free": 17
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 12,
+     "ratio": 0.5,
+     "free": 12
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 43,
+    "beds": 74,
+    "ratio": 0.5811
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 9,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 28
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 28,
+     "ratio": 0.7,
+     "free": 12
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 12,
+     "ratio": 0.5,
+     "free": 12
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 10,
+     "ratio": 1.0,
+     "free": 0
+    }
+   ],
+   "total": {
+    "occupied": 50,
+    "beds": 74,
+    "ratio": 0.6757
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 1,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 84
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "occupancy:ICU"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 33,
+     "ratio": 0.825,
+     "free": 7
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 14,
+     "ratio": 0.5833,
+     "free": 10
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 4,
+     "ratio": 0.4,
+     "free": 6
+    }
+   ],
+   "total": {
+    "occupied": 51,
+    "beds": 74,
+    "ratio": 0.6892
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 5,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 79
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 26,
+     "ratio": 0.65,
+     "free": 14
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 17,
+     "ratio": 0.7083,
+     "free": 7
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 3,
+     "ratio": 0.3,
+     "free": 7
+    }
+   ],
+   "total": {
+    "occupied": 46,
+    "beds": 74,
+    "ratio": 0.6216
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 71
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 18,
+     "ratio": 0.45,
+     "free": 22
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 15,
+     "ratio": 0.625,
+     "free": 9
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 7,
+     "ratio": 0.7,
+     "free": 3
+    }
+   ],
+   "total": {
+    "occupied": 40,
+    "beds": 74,
+    "ratio": 0.5405
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 2,
+     "longest_wait_min": 20
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 51
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 23,
+     "ratio": 0.575,
+     "free": 17
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 23,
+     "ratio": 0.9583,
+     "free": 1
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 51,
+    "beds": 74,
+    "ratio": 0.6892
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 8,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 35
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "occupancy:Surgical",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 30,
+     "ratio": 0.75,
+     "free": 10
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 19,
+     "ratio": 0.7917,
+     "free": 5
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 4,
+     "ratio": 0.4,
+     "free": 6
+    }
+   ],
+   "total": {
+    "occupied": 53,
+    "beds": 74,
+    "ratio": 0.7162
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 4,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 31
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 18,
+     "ratio": 0.45,
+     "free": 22
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 11,
+     "ratio": 0.4583,
+     "free": 13
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 4,
+     "ratio": 0.4,
+     "free": 6
+    }
+   ],
+   "total": {
+    "occupied": 33,
+    "beds": 74,
+    "ratio": 0.4459
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.04,
+   "upcoming_24h": 81
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 25,
+     "ratio": 0.625,
+     "free": 15
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 16,
+     "ratio": 0.6667,
+     "free": 8
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 4,
+     "ratio": 0.4,
+     "free": 6
+    }
+   ],
+   "total": {
+    "occupied": 45,
+    "beds": 74,
+    "ratio": 0.6081
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 6,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 39
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 16,
+     "ratio": 0.4,
+     "free": 24
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 14,
+     "ratio": 0.5833,
+     "free": 10
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 4,
+     "ratio": 0.4,
+     "free": 6
+    }
+   ],
+   "total": {
+    "occupied": 34,
+    "beds": 74,
+    "ratio": 0.4595
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 45
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 28
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "no_show",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 34,
+     "ratio": 0.85,
+     "free": 6
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 13,
+     "ratio": 0.5417,
+     "free": 11
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 7,
+     "ratio": 0.7,
+     "free": 3
+    }
+   ],
+   "total": {
+    "occupied": 54,
+    "beds": 74,
+    "ratio": 0.7297
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 4,
+     "longest_wait_min": 80
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.12,
+   "upcoming_24h": 41
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "occupancy:General",
+   "waiting"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 38,
+     "ratio": 0.95,
+     "free": 2
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 19,
+     "ratio": 0.7917,
+     "free": 5
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 8,
+     "ratio": 0.8,
+     "free": 2
+    }
+   ],
+   "total": {
+    "occupied": 65,
+    "beds": 74,
+    "ratio": 0.8784
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 3,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.04,
+   "upcoming_24h": 20
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": [
+   "occupancy:General"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 27,
+     "ratio": 0.675,
+     "free": 13
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 18,
+     "ratio": 0.75,
+     "free": 6
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 4,
+     "ratio": 0.4,
+     "free": 6
+    }
+   ],
+   "total": {
+    "occupied": 49,
+    "beds": 74,
+    "ratio": 0.6622
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 3,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.12,
+   "upcoming_24h": 15
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": []
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 21,
+     "ratio": 0.525,
+     "free": 19
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 24,
+     "ratio": 1.0,
+     "free": 0
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 5,
+     "ratio": 0.5,
+     "free": 5
+    }
+   ],
+   "total": {
+    "occupied": 50,
+    "beds": 74,
+    "ratio": 0.6757
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.31,
+   "upcoming_24h": 74
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "occupancy:Surgical"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 31,
+     "ratio": 0.775,
+     "free": 9
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 21,
+     "ratio": 0.875,
+     "free": 3
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 9,
+     "ratio": 0.9,
+     "free": 1
+    }
+   ],
+   "total": {
+    "occupied": 61,
+    "beds": 74,
+    "ratio": 0.8243
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 9,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 44
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "occupancy:ICU",
+   "occupancy:Surgical"
+  ]
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 25,
+     "ratio": 0.625,
+     "free": 15
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 12,
+     "ratio": 0.5,
+     "free": 12
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 3,
+     "ratio": 0.3,
+     "free": 7
+    }
+   ],
+   "total": {
+    "occupied": 40,
+    "beds": 74,
+    "ratio": 0.5405
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 7,
+     "longest_wait_min": 5
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.12,
+   "upcoming_24h": 10
+  },
+  "stock": {
+   "items": [
+    {
+     "name": "Tramadol",
+     "stock": 290,
+     "reorder_level": 300
+    }
+   ]
+  },
+  "expect": []
+ },
+ {
+  "occ": {
+   "items": [
+    {
+     "name": "General",
+     "beds": 40,
+     "occupied": 37,
+     "ratio": 0.925,
+     "free": 3
+    },
+    {
+     "name": "Surgical",
+     "beds": 24,
+     "occupied": 12,
+     "ratio": 0.5,
+     "free": 12
+    },
+    {
+     "name": "ICU",
+     "beds": 10,
+     "occupied": 6,
+     "ratio": 0.6,
+     "free": 4
+    }
+   ],
+   "total": {
+    "occupied": 55,
+    "beds": 74,
+    "ratio": 0.7432
+   }
+  },
+  "wait": {
+   "waiting_now": {
+    "ent": {
+     "patients": 1,
+     "longest_wait_min": 44
+    }
+   },
+   "last_24h": {}
+  },
+  "appt": {
+   "no_show_rate": 0.2,
+   "upcoming_24h": 90
+  },
+  "stock": {
+   "items": []
+  },
+  "expect": [
+   "no_show",
+   "occupancy:General"
+  ]
+ }
+]

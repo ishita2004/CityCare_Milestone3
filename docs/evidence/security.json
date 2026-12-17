@@ -1,0 +1,69 @@
+{
+ "base": "https://shp-gateway.blackisland-9e7cd6e4.centralus.azurecontainerapps.io",
+ "at": "2026-12-17T11:37:09.972723+00:00",
+ "passed": 12,
+ "total": 12,
+ "results": [
+  {
+   "check": "Role matrix: 47 combinations of role and endpoint",
+   "passed": true,
+   "wrong": []
+  },
+  {
+   "check": "Forged and expired tokens are refused",
+   "passed": true,
+   "answers": {
+    "signed with another key": 401,
+    "role raised by hand": 401,
+    "algorithm none": 401,
+    "HMAC confusion": 401,
+    "expired": 401,
+    "garbage": 401
+   }
+  },
+  {
+   "check": "Internal endpoints are not reachable",
+   "passed": true
+  },
+  {
+   "check": "SQL injection finds nothing and breaks nothing",
+   "passed": true
+  },
+  {
+   "check": "SQL injection in the login",
+   "passed": true
+  },
+  {
+   "check": "Path traversal",
+   "passed": true
+  },
+  {
+   "check": "Request body limit",
+   "passed": true
+  },
+  {
+   "check": "Errors reveal no internals",
+   "passed": true
+  },
+  {
+   "check": "Security headers on the web app",
+   "passed": true
+  },
+  {
+   "check": "Alert webhook needs its key",
+   "passed": true
+  },
+  {
+   "check": "Password guessing: no guess works and the account is then locked, also for the right password",
+   "passed": true,
+   "right_password_afterwards": 401,
+   "refused": 40,
+   "limited": 0
+  },
+  {
+   "check": "Prompt injection through the gateway",
+   "passed": true,
+   "rule": "other_patient"
+  }
+ ]
+}

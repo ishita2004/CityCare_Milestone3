@@ -1,0 +1,137 @@
+[
+ {
+  "code": "CONSULT-OPD",
+  "description": "Outpatient consultation",
+  "price": 600
+ },
+ {
+  "code": "CONSULT-IPD",
+  "description": "Inpatient consultant fee",
+  "price": 1500
+ },
+ {
+  "code": "LAB-HGB",
+  "description": "Haemoglobin",
+  "price": 150
+ },
+ {
+  "code": "LAB-WBC",
+  "description": "White cell count",
+  "price": 150
+ },
+ {
+  "code": "LAB-PLT",
+  "description": "Platelet count",
+  "price": 150
+ },
+ {
+  "code": "LAB-NA",
+  "description": "Sodium",
+  "price": 180
+ },
+ {
+  "code": "LAB-K",
+  "description": "Potassium",
+  "price": 180
+ },
+ {
+  "code": "LAB-CREA",
+  "description": "Creatinine",
+  "price": 200
+ },
+ {
+  "code": "LAB-UREA",
+  "description": "Blood urea",
+  "price": 180
+ },
+ {
+  "code": "LAB-GLU",
+  "description": "Random glucose",
+  "price": 100
+ },
+ {
+  "code": "LAB-HBA1C",
+  "description": "HbA1c",
+  "price": 450
+ },
+ {
+  "code": "LAB-CA",
+  "description": "Calcium",
+  "price": 220
+ },
+ {
+  "code": "LAB-ALT",
+  "description": "Alanine aminotransferase",
+  "price": 220
+ },
+ {
+  "code": "LAB-AST",
+  "description": "Aspartate aminotransferase",
+  "price": 220
+ },
+ {
+  "code": "LAB-BILI",
+  "description": "Total bilirubin",
+  "price": 200
+ },
+ {
+  "code": "LAB-CHOL",
+  "description": "Total cholesterol",
+  "price": 300
+ },
+ {
+  "code": "LAB-LDL",
+  "description": "LDL cholesterol",
+  "price": 350
+ },
+ {
+  "code": "LAB-TROP",
+  "description": "Troponin I",
+  "price": 900
+ },
+ {
+  "code": "LAB-INR",
+  "description": "INR",
+  "price": 300
+ },
+ {
+  "code": "LAB-TSH",
+  "description": "Thyroid stimulating hormone",
+  "price": 400
+ },
+ {
+  "code": "LAB-CRP",
+  "description": "C-reactive protein",
+  "price": 350
+ },
+ {
+  "code": "LAB-LACT",
+  "description": "Lactate",
+  "price": 500
+ },
+ {
+  "code": "BED-GENERAL",
+  "description": "General Ward, per day",
+  "price": 1500
+ },
+ {
+  "code": "BED-SURGICAL",
+  "description": "Surgical Ward, per day",
+  "price": 2500
+ },
+ {
+  "code": "BED-ICU",
+  "description": "Intensive Care, per day",
+  "price": 9000
+ },
+ {
+  "code": "BED-MATERNITY",
+  "description": "Maternity Ward, per day",
+  "price": 3000
+ },
+ {
+  "code": "BED-PRIVATE",
+  "description": "Private Rooms, per day",
+  "price": 6000
+ }
+]

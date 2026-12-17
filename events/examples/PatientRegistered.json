@@ -1,0 +1,10 @@
+{
+ "event_id": "3f0c1f6a-0000-4000-8000-000000000001",
+ "event_type": "PatientRegistered",
+ "occurred_at": "2026-12-17T09:00:00+00:00",
+ "source": "patient-service",
+ "correlation_id": "c-example",
+ "data": {
+  "patient_id": "P-0001"
+ }
+}

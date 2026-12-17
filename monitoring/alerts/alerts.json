@@ -1,0 +1,98 @@
+[
+ {
+  "name": "service-down",
+  "severity": 1,
+  "windowMinutes": 5,
+  "frequencyMinutes": 1,
+  "description": "A service stopped sending telemetry or its availability test fails",
+  "query": "AppMetrics | summarize Last = max(TimeGenerated) by AppRoleName | where Last < ago(150s)"
+ },
+ {
+  "name": "failure-rate",
+  "severity": 2,
+  "windowMinutes": 5,
+  "frequencyMinutes": 5,
+  "description": "More than 5 percent of requests of a service fail with 5xx",
+  "query": "AppRequests | summarize Total = count(), Failed = countif(toint(ResultCode) >= 500) by AppRoleName | where Total >= 20 and 100.0 * Failed / Total > 5"
+ },
+ {
+  "name": "booking-slow",
+  "severity": 3,
+  "windowMinutes": 10,
+  "frequencyMinutes": 5,
+  "description": "Booking p95 above 800 ms for 10 minutes",
+  "query": "AppRequests | where AppRoleName == 'gateway' and Name == 'POST /v1/appointments' | summarize p95 = percentile(DurationMs, 95), n = count() | where n >= 5 and p95 > 800"
+ },
+ {
+  "name": "dead-letter",
+  "severity": 2,
+  "windowMinutes": 10,
+  "frequencyMinutes": 5,
+  "description": "A dead-letter queue is not empty or events were dead-lettered",
+  "query": "AppMetrics | where (Name == 'sh.events.dlq_messages' and Max > 0) or Name == 'sh.events.dead_lettered' | summarize Waiting = maxif(Max, Name == 'sh.events.dlq_messages'), New = sumif(Sum, Name == 'sh.events.dead_lettered'), Age = now() - minif(TimeGenerated, Max > 0) by Consumer = coalesce(tostring(Properties['subscription']), tostring(Properties['service'])) | where New > 0 or Waiting > 5 or (Waiting > 0 and Age > 8m)"
+ },
+ {
+  "name": "event-backlog",
+  "severity": 2,
+  "windowMinutes": 5,
+  "frequencyMinutes": 1,
+  "description": "The oldest waiting event is older than 2 minutes",
+  "query": "AppMetrics | where Name == 'sh.events.oldest_age_ms' | summarize Age = max(Max) by Consumer = tostring(Properties['subscription']) | where Age > 120000"
+ },
+ {
+  "name": "critical-lab-late",
+  "severity": 1,
+  "windowMinutes": 5,
+  "frequencyMinutes": 5,
+  "description": "A critical lab alert was not sent in 1 minute or not acknowledged in time",
+  "query": "AppTraces | where Message == 'lab.critical_ack_late' | project AppRoleName | union (AppMetrics | where Name == 'sh.lab.critical_delivery_ms' and Max > 60000 | project AppRoleName)"
+ },
+ {
+  "name": "container-restarts",
+  "severity": 2,
+  "windowMinutes": 15,
+  "frequencyMinutes": 5,
+  "description": "A container restarted more than 3 times in 15 minutes",
+  "query": "ContainerAppSystemLogs_CL | where Reason_s in ('ContainerTerminated', 'ContainerBackOff', 'ContainerCrashing') | summarize n = count() by ContainerAppName_s | where n > 3"
+ },
+ {
+  "name": "database-pressure",
+  "severity": 3,
+  "windowMinutes": 10,
+  "frequencyMinutes": 5,
+  "description": "Database CPU above 85 percent or connections above 80 percent for 10 minutes",
+  "query": "AzureMetrics | where ResourceProvider == 'MICROSOFT.DBFORPOSTGRESQL' and MetricName in ('cpu_percent', 'active_connections') | summarize v = avg(Average) by MetricName | where (MetricName == 'cpu_percent' and v > 85) or (MetricName == 'active_connections' and v > 120)"
+ },
+ {
+  "name": "llm-throttled",
+  "severity": 3,
+  "windowMinutes": 10,
+  "frequencyMinutes": 5,
+  "description": "More than 10 percent of model calls are throttled or fail",
+  "query": "let e = toscalar(AppMetrics | where Name == 'sh.llm.errors' and TimeGenerated > ago(10m) | summarize sum(Sum)); let ok = toscalar(AppMetrics | where Name == 'sh.llm.latency_ms' and TimeGenerated > ago(10m) | summarize sum(ItemCount)); print Errors = coalesce(e, 0.0), Calls = coalesce(todouble(ok), 0.0) | where Errors >= 3 and Errors / (Errors + Calls) > 0.10"
+ },
+ {
+  "name": "guardrail-spike",
+  "severity": 3,
+  "windowMinutes": 60,
+  "frequencyMinutes": 15,
+  "description": "Guardrail blocks are more than 3 times the usual hourly number",
+  "query": "let now_ = toscalar(AppMetrics | where Name == 'sh.agent.guardrail_blocks' and TimeGenerated > ago(1h) | summarize sum(Sum)); let base = toscalar(AppMetrics | where Name == 'sh.agent.guardrail_blocks' and TimeGenerated between (ago(25h) .. ago(1h)) | summarize sum(Sum) / 24.0); print Now = coalesce(now_, 0.0), Base = coalesce(base, 0.0) | where Now >= 10 and Now > 3 * Base"
+ },
+ {
+  "name": "suspicious-access",
+  "severity": 2,
+  "windowMinutes": 5,
+  "frequencyMinutes": 5,
+  "description": "More than 10 rejected or forbidden requests from one source in 5 minutes, or restricted records opened after hours",
+  "query": "AppTraces | where Message in ('access.denied', 'auth.failed', 'auth.login_failed') | summarize n = sum(ItemCount) by Who = coalesce(tostring(Properties['source']), tostring(Properties['subject'])) | where n > 10 | project Who, n | union (AppTraces | where Message == 'audit.access' and tolower(tostring(Properties['after_hours'])) == 'true' and tostring(Properties['user_role']) !in ('doctor', 'nurse', 'system', 'patient') | summarize n = sum(ItemCount) by Who = tostring(Properties['subject']) | where n > 10)"
+ },
+ {
+  "name": "token-budget",
+  "severity": 3,
+  "windowMinutes": 1440,
+  "frequencyMinutes": 60,
+  "description": "Model use reached 80 percent of the daily budget",
+  "query": "AppMetrics | where Name == 'sh.llm.tokens' | summarize Tokens = sum(Sum) by Agent = tostring(Properties['agent']) | where Tokens > 0.8 * 400000"
+ }
+]

@@ -1,0 +1,18 @@
+$ .venv/Scripts/python scripts/test.py
+
+PASS  agents\orchestrator        16 passed in 21.36s
+PASS  agents                     41 passed in 7.18s
+PASS  services\appointment       13 passed in 11.67s
+PASS  services\bed_ward          9 passed in 11.85s
+PASS  services\billing           11 passed in 12.53s
+PASS  services\doctor_staff      8 passed in 13.14s
+PASS  services\emr               14 passed in 12.38s
+PASS  services\gateway           28 passed in 3.10s
+PASS  services\identity          13 passed in 12.17s
+PASS  services\lab               18 passed in 11.99s
+PASS  services\notification      11 passed in 14.30s
+PASS  services\patient           16 passed in 11.15s
+PASS  services\pharmacy          9 passed in 12.00s
+PASS  tests                      54 passed in 1.65s
+
+261 tests passed; failing suites: none

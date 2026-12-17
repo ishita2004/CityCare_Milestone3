@@ -1,0 +1,6 @@
+// Everything that belongs to one correlation id, across services
+let cid = 'c-REPLACE';
+union AppRequests, AppDependencies, AppTraces, AppExceptions
+| where tostring(Properties['correlation_id']) == cid
+| project TimeGenerated, Type, AppRoleName, Name = coalesce(Name, Message), DurationMs, ResultCode, OperationId
+| order by TimeGenerated asc

@@ -1,0 +1,42 @@
+[
+ {
+  "code": "cardiology",
+  "name": "Cardiology",
+  "block": "A"
+ },
+ {
+  "code": "dermatology",
+  "name": "Dermatology",
+  "block": "A"
+ },
+ {
+  "code": "ent",
+  "name": "ENT",
+  "block": "B"
+ },
+ {
+  "code": "general_medicine",
+  "name": "General Medicine",
+  "block": "B"
+ },
+ {
+  "code": "neurology",
+  "name": "Neurology",
+  "block": "C"
+ },
+ {
+  "code": "orthopaedics",
+  "name": "Orthopaedics",
+  "block": "C"
+ },
+ {
+  "code": "paediatrics",
+  "name": "Paediatrics",
+  "block": "D"
+ },
+ {
+  "code": "emergency",
+  "name": "Emergency",
+  "block": "D"
+ }
+]

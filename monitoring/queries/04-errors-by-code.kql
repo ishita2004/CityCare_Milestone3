@@ -1,0 +1,5 @@
+// Errors by code of the error catalogue
+AppTraces
+| where TimeGenerated > ago(24h) and isnotempty(tostring(Properties['error_code']))
+| summarize Count = sum(ItemCount), Last = max(TimeGenerated) by AppRoleName, Code = tostring(Properties['error_code'])
+| order by Count desc

@@ -1,0 +1,12 @@
+{
+ "T9": {
+  "passed": true,
+  "evidence": "1010204 telemetry rows searched for 200 synthetic patient names: 0 hits",
+  "at": "2026-12-17T12:27:04+00:00"
+ },
+ "T3": {
+  "passed": true,
+  "evidence": "Booked while notification-service was stopped. 26 s after the restart the messages were there, each exactly once: reminder at 2026-12-18T04:00, booking_confirmed at 2026-12-17T12:25, reminder at 2026-12-19T02:00",
+  "at": "2026-12-17T12:26:16+00:00"
+ }
+}

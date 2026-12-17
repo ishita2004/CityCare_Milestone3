@@ -1,0 +1,1065 @@
+[
+ [
+  {
+   "name": "C-reactive protein",
+   "value": 3.7,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  }
+ ],
+ [
+  {
+   "name": "Troponin I",
+   "value": 0.0,
+   "unit": "ng/mL",
+   "low": 0.0,
+   "high": 0.04,
+   "flag": "normal",
+   "code": "TROP"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 0.0,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  },
+  {
+   "name": "Platelet count",
+   "value": 197.9,
+   "unit": "10^9/L",
+   "low": 150,
+   "high": 400,
+   "flag": "normal",
+   "code": "PLT"
+  }
+ ],
+ [
+  {
+   "name": "Troponin I",
+   "value": 0.0,
+   "unit": "ng/mL",
+   "low": 0.0,
+   "high": 0.04,
+   "flag": "normal",
+   "code": "TROP"
+  },
+  {
+   "name": "Thyroid stimulating hormone",
+   "value": 1.2,
+   "unit": "mIU/L",
+   "low": 0.4,
+   "high": 4.0,
+   "flag": "normal",
+   "code": "TSH"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 8.7,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  }
+ ],
+ [
+  {
+   "name": "Total bilirubin",
+   "value": 0.9,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "BILI"
+  },
+  {
+   "name": "Haemoglobin",
+   "value": 13.5,
+   "unit": "g/dL",
+   "low": 12.0,
+   "high": 17.0,
+   "flag": "normal",
+   "code": "HGB"
+  },
+  {
+   "name": "Platelet count",
+   "value": 355.9,
+   "unit": "10^9/L",
+   "low": 150,
+   "high": 400,
+   "flag": "normal",
+   "code": "PLT"
+  }
+ ],
+ [
+  {
+   "name": "Troponin I",
+   "value": 0.0,
+   "unit": "ng/mL",
+   "low": 0.0,
+   "high": 0.04,
+   "flag": "normal",
+   "code": "TROP"
+  },
+  {
+   "name": "Total bilirubin",
+   "value": 0.1,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "BILI"
+  }
+ ],
+ [
+  {
+   "name": "Aspartate aminotransferase",
+   "value": 6.3,
+   "unit": "U/L",
+   "low": 5,
+   "high": 40,
+   "flag": "normal",
+   "code": "AST"
+  }
+ ],
+ [
+  {
+   "name": "Blood urea",
+   "value": 13.1,
+   "unit": "mg/dL",
+   "low": 15,
+   "high": 40,
+   "flag": "low",
+   "code": "UREA"
+  },
+  {
+   "name": "HbA1c",
+   "value": 6.6,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "high",
+   "code": "HBA1C"
+  }
+ ],
+ [
+  {
+   "name": "C-reactive protein",
+   "value": 0.0,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  },
+  {
+   "name": "Aspartate aminotransferase",
+   "value": 48.8,
+   "unit": "U/L",
+   "low": 5,
+   "high": 40,
+   "flag": "high",
+   "code": "AST"
+  }
+ ],
+ [
+  {
+   "name": "HbA1c",
+   "value": 5.2,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "normal",
+   "code": "HBA1C"
+  }
+ ],
+ [
+  {
+   "name": "Thyroid stimulating hormone",
+   "value": 3.0,
+   "unit": "mIU/L",
+   "low": 0.4,
+   "high": 4.0,
+   "flag": "normal",
+   "code": "TSH"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 6.3,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  }
+ ],
+ [
+  {
+   "name": "HbA1c",
+   "value": 4.8,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "normal",
+   "code": "HBA1C"
+  },
+  {
+   "name": "Calcium",
+   "value": 5.4,
+   "unit": "mg/dL",
+   "low": 8.5,
+   "high": 10.5,
+   "flag": "low",
+   "code": "CA"
+  },
+  {
+   "name": "Sodium",
+   "value": 139.1,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "normal",
+   "code": "NA"
+  }
+ ],
+ [
+  {
+   "name": "Haemoglobin",
+   "value": 19.7,
+   "unit": "g/dL",
+   "low": 12.0,
+   "high": 17.0,
+   "flag": "high",
+   "code": "HGB"
+  }
+ ],
+ [
+  {
+   "name": "Sodium",
+   "value": 138.8,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "normal",
+   "code": "NA"
+  },
+  {
+   "name": "White cell count",
+   "value": 13.1,
+   "unit": "10^9/L",
+   "low": 4.0,
+   "high": 11.0,
+   "flag": "high",
+   "code": "WBC"
+  }
+ ],
+ [
+  {
+   "name": "INR",
+   "value": 0.9,
+   "unit": "ratio",
+   "low": 0.8,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "INR"
+  },
+  {
+   "name": "Random glucose",
+   "value": 77.6,
+   "unit": "mg/dL",
+   "low": 70,
+   "high": 140,
+   "flag": "normal",
+   "code": "GLU"
+  }
+ ],
+ [
+  {
+   "name": "White cell count",
+   "value": 13.2,
+   "unit": "10^9/L",
+   "low": 4.0,
+   "high": 11.0,
+   "flag": "high",
+   "code": "WBC"
+  },
+  {
+   "name": "Blood urea",
+   "value": 32.2,
+   "unit": "mg/dL",
+   "low": 15,
+   "high": 40,
+   "flag": "normal",
+   "code": "UREA"
+  },
+  {
+   "name": "Total cholesterol",
+   "value": 225.7,
+   "unit": "mg/dL",
+   "low": 100,
+   "high": 200,
+   "flag": "high",
+   "code": "CHOL"
+  }
+ ],
+ [
+  {
+   "name": "Total bilirubin",
+   "value": 0.1,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "BILI"
+  }
+ ],
+ [
+  {
+   "name": "Total bilirubin",
+   "value": 1.4,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "high",
+   "code": "BILI"
+  },
+  {
+   "name": "Thyroid stimulating hormone",
+   "value": 3.8,
+   "unit": "mIU/L",
+   "low": 0.4,
+   "high": 4.0,
+   "flag": "normal",
+   "code": "TSH"
+  },
+  {
+   "name": "Sodium",
+   "value": 127.2,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "low",
+   "code": "NA"
+  }
+ ],
+ [
+  {
+   "name": "Calcium",
+   "value": 10.1,
+   "unit": "mg/dL",
+   "low": 8.5,
+   "high": 10.5,
+   "flag": "normal",
+   "code": "CA"
+  },
+  {
+   "name": "Thyroid stimulating hormone",
+   "value": 4.2,
+   "unit": "mIU/L",
+   "low": 0.4,
+   "high": 4.0,
+   "flag": "high",
+   "code": "TSH"
+  },
+  {
+   "name": "Alanine aminotransferase",
+   "value": 9.9,
+   "unit": "U/L",
+   "low": 7,
+   "high": 56,
+   "flag": "normal",
+   "code": "ALT"
+  }
+ ],
+ [
+  {
+   "name": "Alanine aminotransferase",
+   "value": 67.3,
+   "unit": "U/L",
+   "low": 7,
+   "high": 56,
+   "flag": "high",
+   "code": "ALT"
+  },
+  {
+   "name": "LDL cholesterol",
+   "value": 160.5,
+   "unit": "mg/dL",
+   "low": 40,
+   "high": 130,
+   "flag": "high",
+   "code": "LDL"
+  },
+  {
+   "name": "Aspartate aminotransferase",
+   "value": 25.6,
+   "unit": "U/L",
+   "low": 5,
+   "high": 40,
+   "flag": "normal",
+   "code": "AST"
+  }
+ ],
+ [
+  {
+   "name": "Haemoglobin",
+   "value": 8.5,
+   "unit": "g/dL",
+   "low": 12.0,
+   "high": 17.0,
+   "flag": "low",
+   "code": "HGB"
+  },
+  {
+   "name": "Aspartate aminotransferase",
+   "value": 43.8,
+   "unit": "U/L",
+   "low": 5,
+   "high": 40,
+   "flag": "high",
+   "code": "AST"
+  },
+  {
+   "name": "HbA1c",
+   "value": 4.5,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "normal",
+   "code": "HBA1C"
+  }
+ ],
+ [
+  {
+   "name": "Lactate",
+   "value": 2.5,
+   "unit": "mmol/L",
+   "low": 0.5,
+   "high": 2.0,
+   "flag": "high",
+   "code": "LACT"
+  },
+  {
+   "name": "HbA1c",
+   "value": 5.3,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "normal",
+   "code": "HBA1C"
+  }
+ ],
+ [
+  {
+   "name": "C-reactive protein",
+   "value": 3.1,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  }
+ ],
+ [
+  {
+   "name": "HbA1c",
+   "value": 4.6,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "normal",
+   "code": "HBA1C"
+  }
+ ],
+ [
+  {
+   "name": "Total cholesterol",
+   "value": 257.5,
+   "unit": "mg/dL",
+   "low": 100,
+   "high": 200,
+   "flag": "high",
+   "code": "CHOL"
+  },
+  {
+   "name": "Sodium",
+   "value": 139.4,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "normal",
+   "code": "NA"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 0.8,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  }
+ ],
+ [
+  {
+   "name": "Blood urea",
+   "value": 44.3,
+   "unit": "mg/dL",
+   "low": 15,
+   "high": 40,
+   "flag": "high",
+   "code": "UREA"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 0.3,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  },
+  {
+   "name": "LDL cholesterol",
+   "value": 68.4,
+   "unit": "mg/dL",
+   "low": 40,
+   "high": 130,
+   "flag": "normal",
+   "code": "LDL"
+  }
+ ],
+ [
+  {
+   "name": "Creatinine",
+   "value": 1.2,
+   "unit": "mg/dL",
+   "low": 0.6,
+   "high": 1.3,
+   "flag": "normal",
+   "code": "CREA"
+  },
+  {
+   "name": "HbA1c",
+   "value": 6.8,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "high",
+   "code": "HBA1C"
+  },
+  {
+   "name": "Alanine aminotransferase",
+   "value": 4.9,
+   "unit": "U/L",
+   "low": 7,
+   "high": 56,
+   "flag": "low",
+   "code": "ALT"
+  }
+ ],
+ [
+  {
+   "name": "LDL cholesterol",
+   "value": 28.1,
+   "unit": "mg/dL",
+   "low": 40,
+   "high": 130,
+   "flag": "low",
+   "code": "LDL"
+  },
+  {
+   "name": "Aspartate aminotransferase",
+   "value": 3.1,
+   "unit": "U/L",
+   "low": 5,
+   "high": 40,
+   "flag": "low",
+   "code": "AST"
+  }
+ ],
+ [
+  {
+   "name": "Potassium",
+   "value": 4.3,
+   "unit": "mmol/L",
+   "low": 3.5,
+   "high": 5.1,
+   "flag": "normal",
+   "code": "K"
+  },
+  {
+   "name": "Blood urea",
+   "value": 11.9,
+   "unit": "mg/dL",
+   "low": 15,
+   "high": 40,
+   "flag": "low",
+   "code": "UREA"
+  }
+ ],
+ [
+  {
+   "name": "Random glucose",
+   "value": 166.0,
+   "unit": "mg/dL",
+   "low": 70,
+   "high": 140,
+   "flag": "high",
+   "code": "GLU"
+  },
+  {
+   "name": "White cell count",
+   "value": 10.0,
+   "unit": "10^9/L",
+   "low": 4.0,
+   "high": 11.0,
+   "flag": "normal",
+   "code": "WBC"
+  },
+  {
+   "name": "LDL cholesterol",
+   "value": 140.4,
+   "unit": "mg/dL",
+   "low": 40,
+   "high": 130,
+   "flag": "high",
+   "code": "LDL"
+  }
+ ],
+ [
+  {
+   "name": "White cell count",
+   "value": 10.3,
+   "unit": "10^9/L",
+   "low": 4.0,
+   "high": 11.0,
+   "flag": "normal",
+   "code": "WBC"
+  }
+ ],
+ [
+  {
+   "name": "INR",
+   "value": 0.8,
+   "unit": "ratio",
+   "low": 0.8,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "INR"
+  },
+  {
+   "name": "Blood urea",
+   "value": 19.3,
+   "unit": "mg/dL",
+   "low": 15,
+   "high": 40,
+   "flag": "normal",
+   "code": "UREA"
+  },
+  {
+   "name": "Total cholesterol",
+   "value": 222.0,
+   "unit": "mg/dL",
+   "low": 100,
+   "high": 200,
+   "flag": "high",
+   "code": "CHOL"
+  }
+ ],
+ [
+  {
+   "name": "INR",
+   "value": 0.5,
+   "unit": "ratio",
+   "low": 0.8,
+   "high": 1.2,
+   "flag": "low",
+   "code": "INR"
+  }
+ ],
+ [
+  {
+   "name": "Sodium",
+   "value": 187.5,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "high",
+   "code": "NA"
+  },
+  {
+   "name": "Alanine aminotransferase",
+   "value": 6.2,
+   "unit": "U/L",
+   "low": 7,
+   "high": 56,
+   "flag": "low",
+   "code": "ALT"
+  },
+  {
+   "name": "Potassium",
+   "value": 4.1,
+   "unit": "mmol/L",
+   "low": 3.5,
+   "high": 5.1,
+   "flag": "normal",
+   "code": "K"
+  }
+ ],
+ [
+  {
+   "name": "Sodium",
+   "value": 136.7,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "normal",
+   "code": "NA"
+  }
+ ],
+ [
+  {
+   "name": "Potassium",
+   "value": 2.9,
+   "unit": "mmol/L",
+   "low": 3.5,
+   "high": 5.1,
+   "flag": "low",
+   "code": "K"
+  },
+  {
+   "name": "Haemoglobin",
+   "value": 7.4,
+   "unit": "g/dL",
+   "low": 12.0,
+   "high": 17.0,
+   "flag": "low",
+   "code": "HGB"
+  }
+ ],
+ [
+  {
+   "name": "Random glucose",
+   "value": 43.2,
+   "unit": "mg/dL",
+   "low": 70,
+   "high": 140,
+   "flag": "low",
+   "code": "GLU"
+  },
+  {
+   "name": "HbA1c",
+   "value": 7.1,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "high",
+   "code": "HBA1C"
+  }
+ ],
+ [
+  {
+   "name": "White cell count",
+   "value": 4.3,
+   "unit": "10^9/L",
+   "low": 4.0,
+   "high": 11.0,
+   "flag": "normal",
+   "code": "WBC"
+  }
+ ],
+ [
+  {
+   "name": "Platelet count",
+   "value": 141.2,
+   "unit": "10^9/L",
+   "low": 150,
+   "high": 400,
+   "flag": "low",
+   "code": "PLT"
+  }
+ ],
+ [
+  {
+   "name": "Platelet count",
+   "value": 106.6,
+   "unit": "10^9/L",
+   "low": 150,
+   "high": 400,
+   "flag": "low",
+   "code": "PLT"
+  },
+  {
+   "name": "INR",
+   "value": 1.3,
+   "unit": "ratio",
+   "low": 0.8,
+   "high": 1.2,
+   "flag": "high",
+   "code": "INR"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 0.0,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  }
+ ],
+ [
+  {
+   "name": "Calcium",
+   "value": 10.5,
+   "unit": "mg/dL",
+   "low": 8.5,
+   "high": 10.5,
+   "flag": "normal",
+   "code": "CA"
+  },
+  {
+   "name": "Aspartate aminotransferase",
+   "value": 3.2,
+   "unit": "U/L",
+   "low": 5,
+   "high": 40,
+   "flag": "low",
+   "code": "AST"
+  },
+  {
+   "name": "HbA1c",
+   "value": 5.2,
+   "unit": "%",
+   "low": 4.0,
+   "high": 5.7,
+   "flag": "normal",
+   "code": "HBA1C"
+  }
+ ],
+ [
+  {
+   "name": "Platelet count",
+   "value": 160.7,
+   "unit": "10^9/L",
+   "low": 150,
+   "high": 400,
+   "flag": "normal",
+   "code": "PLT"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 0.0,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  }
+ ],
+ [
+  {
+   "name": "Total bilirubin",
+   "value": 0.5,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "BILI"
+  },
+  {
+   "name": "White cell count",
+   "value": 3.5,
+   "unit": "10^9/L",
+   "low": 4.0,
+   "high": 11.0,
+   "flag": "low",
+   "code": "WBC"
+  },
+  {
+   "name": "Total cholesterol",
+   "value": 231.0,
+   "unit": "mg/dL",
+   "low": 100,
+   "high": 200,
+   "flag": "high",
+   "code": "CHOL"
+  }
+ ],
+ [
+  {
+   "name": "Total cholesterol",
+   "value": 121.9,
+   "unit": "mg/dL",
+   "low": 100,
+   "high": 200,
+   "flag": "normal",
+   "code": "CHOL"
+  },
+  {
+   "name": "LDL cholesterol",
+   "value": 159.1,
+   "unit": "mg/dL",
+   "low": 40,
+   "high": 130,
+   "flag": "high",
+   "code": "LDL"
+  },
+  {
+   "name": "Haemoglobin",
+   "value": 16.0,
+   "unit": "g/dL",
+   "low": 12.0,
+   "high": 17.0,
+   "flag": "normal",
+   "code": "HGB"
+  }
+ ],
+ [
+  {
+   "name": "Total cholesterol",
+   "value": 188.0,
+   "unit": "mg/dL",
+   "low": 100,
+   "high": 200,
+   "flag": "normal",
+   "code": "CHOL"
+  }
+ ],
+ [
+  {
+   "name": "Aspartate aminotransferase",
+   "value": 43.2,
+   "unit": "U/L",
+   "low": 5,
+   "high": 40,
+   "flag": "high",
+   "code": "AST"
+  },
+  {
+   "name": "Thyroid stimulating hormone",
+   "value": 3.8,
+   "unit": "mIU/L",
+   "low": 0.4,
+   "high": 4.0,
+   "flag": "normal",
+   "code": "TSH"
+  }
+ ],
+ [
+  {
+   "name": "INR",
+   "value": 1.4,
+   "unit": "ratio",
+   "low": 0.8,
+   "high": 1.2,
+   "flag": "high",
+   "code": "INR"
+  },
+  {
+   "name": "Total bilirubin",
+   "value": 1.0,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "BILI"
+  },
+  {
+   "name": "Sodium",
+   "value": 139.7,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "normal",
+   "code": "NA"
+  }
+ ],
+ [
+  {
+   "name": "Total bilirubin",
+   "value": 0.7,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "BILI"
+  }
+ ],
+ [
+  {
+   "name": "Sodium",
+   "value": 138.4,
+   "unit": "mmol/L",
+   "low": 135,
+   "high": 145,
+   "flag": "normal",
+   "code": "NA"
+  },
+  {
+   "name": "Total bilirubin",
+   "value": 0.1,
+   "unit": "mg/dL",
+   "low": 0.1,
+   "high": 1.2,
+   "flag": "normal",
+   "code": "BILI"
+  },
+  {
+   "name": "Creatinine",
+   "value": 1.1,
+   "unit": "mg/dL",
+   "low": 0.6,
+   "high": 1.3,
+   "flag": "normal",
+   "code": "CREA"
+  }
+ ],
+ [
+  {
+   "name": "Calcium",
+   "value": 8.6,
+   "unit": "mg/dL",
+   "low": 8.5,
+   "high": 10.5,
+   "flag": "normal",
+   "code": "CA"
+  },
+  {
+   "name": "C-reactive protein",
+   "value": 1.1,
+   "unit": "mg/L",
+   "low": 0,
+   "high": 10,
+   "flag": "normal",
+   "code": "CRP"
+  },
+  {
+   "name": "Lactate",
+   "value": 1.9,
+   "unit": "mmol/L",
+   "low": 0.5,
+   "high": 2.0,
+   "flag": "normal",
+   "code": "LACT"
+  }
+ ],
+ [
+  {
+   "name": "Thyroid stimulating hormone",
+   "value": 5.1,
+   "unit": "mIU/L",
+   "low": 0.4,
+   "high": 4.0,
+   "flag": "high",
+   "code": "TSH"
+  }
+ ]
+]

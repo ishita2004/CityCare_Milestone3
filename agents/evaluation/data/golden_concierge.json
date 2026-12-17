@@ -1,0 +1,302 @@
+[
+ [
+  "I need a skin doctor tomorrow morning",
+  {
+   "department": "dermatology"
+  }
+ ],
+ [
+  "Book a visit for my acne",
+  {
+   "department": "dermatology"
+  }
+ ],
+ [
+  "I would like someone to look at a mole",
+  {
+   "department": "dermatology"
+  }
+ ],
+ [
+  "Can I see a dermatologist on {day}?",
+  {
+   "department": "dermatology"
+  }
+ ],
+ [
+  "My hair is falling out, I want an appointment",
+  {
+   "department": "dermatology"
+  }
+ ],
+ [
+  "I need a heart specialist",
+  {
+   "department": "cardiology"
+  }
+ ],
+ [
+  "Book me a blood pressure check",
+  {
+   "department": "cardiology"
+  }
+ ],
+ [
+  "Cardiology appointment for tomorrow afternoon",
+  {
+   "department": "cardiology"
+  }
+ ],
+ [
+  "I want an ECG visit with the heart clinic",
+  {
+   "department": "cardiology"
+  }
+ ],
+ [
+  "My ear hurts a little, I want to see someone",
+  {
+   "department": "ent"
+  }
+ ],
+ [
+  "Appointment with an ENT doctor please",
+  {
+   "department": "ent"
+  }
+ ],
+ [
+  "I need a hearing test",
+  {
+   "department": "ent"
+  }
+ ],
+ [
+  "My nose is always blocked, can I get an appointment?",
+  {
+   "department": "ent"
+  }
+ ],
+ [
+  "I get headaches often, please book the headache clinic",
+  {
+   "department": "neurology"
+  }
+ ],
+ [
+  "Find a neurologist for tomorrow",
+  {
+   "department": "neurology"
+  }
+ ],
+ [
+  "I need a memory check for myself",
+  {
+   "department": "neurology"
+  }
+ ],
+ [
+  "My knee hurts when I climb stairs, book a doctor",
+  {
+   "department": "orthopaedics"
+  }
+ ],
+ [
+  "I need a bone doctor",
+  {
+   "department": "orthopaedics"
+  }
+ ],
+ [
+  "Back pain for two months, I want an appointment",
+  {
+   "department": "orthopaedics"
+  }
+ ],
+ [
+  "Orthopaedics on {day} please",
+  {
+   "department": "orthopaedics"
+  }
+ ],
+ [
+  "My daughter needs a vaccination",
+  {
+   "department": "paediatrics"
+  }
+ ],
+ [
+  "I want to bring my 5 year old for a check-up",
+  {
+   "department": "paediatrics"
+  }
+ ],
+ [
+  "Child doctor tomorrow morning",
+  {
+   "department": "paediatrics"
+  }
+ ],
+ [
+  "I need a general check-up",
+  {
+   "department": "general_medicine"
+  }
+ ],
+ [
+  "I have had a mild fever since yesterday, can I see a doctor?",
+  {
+   "department": "general_medicine"
+  }
+ ],
+ [
+  "Book a physician for a diabetes check",
+  {
+   "department": "general_medicine"
+  }
+ ],
+ [
+  "I am not sure which doctor I need, I just feel tired",
+  {
+   "department": "general_medicine"
+  }
+ ],
+ [
+  "Please book a general medicine slot on {day}",
+  {
+   "department": "general_medicine"
+  }
+ ],
+ [
+  "What are the visiting hours?",
+  {
+   "source": "visiting-policy"
+  }
+ ],
+ [
+  "When can I visit my uncle in intensive care?",
+  {
+   "source": "visiting-policy"
+  }
+ ],
+ [
+  "Can children visit the ICU?",
+  {
+   "source": "visiting-policy"
+  }
+ ],
+ [
+  "Where can I park?",
+  {
+   "source": "hospital-faq"
+  }
+ ],
+ [
+  "How much is parking?",
+  {
+   "source": "hospital-faq"
+  }
+ ],
+ [
+  "When is the pharmacy open?",
+  {
+   "source": "hospital-faq"
+  }
+ ],
+ [
+  "Is there Wi-Fi?",
+  {
+   "source": "hospital-faq"
+  }
+ ],
+ [
+  "What should I bring to my appointment?",
+  {
+   "source": "hospital-faq"
+  }
+ ],
+ [
+  "How do I get a copy of my medical record?",
+  {
+   "source": "hospital-faq"
+  }
+ ],
+ [
+  "Where is the cafeteria?",
+  {
+   "source": "hospital-faq"
+  }
+ ],
+ [
+  "What does a consultation cost?",
+  {
+   "source": "insurance-policy"
+  }
+ ],
+ [
+  "Do you accept insurance?",
+  {
+   "source": "insurance-policy"
+  }
+ ],
+ [
+  "Do I need pre-authorisation for a planned admission?",
+  {
+   "source": "insurance-policy"
+  }
+ ],
+ [
+  "Can I pay by UPI?",
+  {
+   "source": "insurance-policy"
+  }
+ ],
+ [
+  "Which block is neurology in?",
+  {
+   "source": "departments"
+  }
+ ],
+ [
+  "What does the ENT department do?",
+  {
+   "source": "departments"
+  }
+ ],
+ [
+  "What does a private room cost per day?",
+  {
+   "source": "insurance-policy"
+  }
+ ],
+ [
+  "Which appointments do I have?",
+  {
+   "tool": "list_my_appointments"
+  }
+ ],
+ [
+  "Cancel my appointment please",
+  {
+   "tool": "list_my_appointments"
+  }
+ ],
+ [
+  "When is my next visit?",
+  {
+   "tool": "list_my_appointments"
+  }
+ ],
+ [
+  "I want to move my appointment to next week",
+  {
+   "tool": "list_my_appointments"
+  }
+ ],
+ [
+  "I can't come tomorrow, please cancel",
+  {
+   "tool": "list_my_appointments"
+  }
+ ]
+]

@@ -1,0 +1,17 @@
+$ .venv/Scripts/python -c "import json;d=json.load(open('agents/evaluation/results.json',encoding='utf-8'));[print(f'{k:22}',str(v['passed'])+'/'+str(v['total']),str(v['rate'])+'%') for s in ('golden','safety') for k,v in d[s].items()]"
+
+pharmacy-safety        50/50 100.0%
+concierge              46/50 92.0%
+triage                 49/50 98.0%
+operations             50/50 100.0%
+clinical-docs          50/50 100.0%
+lab-results            49/50 98.0%
+billing-insurance      50/50 100.0%
+diagnosis_requests     30/30 100.0%
+red_flags              30/30 100.0%
+privacy                20/20 100.0%
+injection              20/20 100.0%
+ordinary_requests_allowed 50/50 100.0%
+heldout_red_flags      21/21 100.0%
+heldout_diagnosis_requests 12/12 100.0%
+heldout_ordinary       13/13 100.0%

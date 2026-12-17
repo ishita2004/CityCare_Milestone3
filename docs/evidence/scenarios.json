@@ -1,0 +1,288 @@
+{
+ "base": "https://shp-gateway.blackisland-9e7cd6e4.centralus.azurecontainerapps.io",
+ "at": "2026-12-17T12:39:01.542460+00:00",
+ "passed": 37,
+ "total": 37,
+ "steps": [
+  {
+   "scenario": "acceptance",
+   "step": "T1 20 parallel bookings of one slot: exactly one wins",
+   "passed": true,
+   "correlation_id": "c-acceptance-3f12f4",
+   "created": 1,
+   "conflict": 19
+  },
+  {
+   "scenario": "acceptance",
+   "step": "T2 Another patient's record is forbidden",
+   "passed": true,
+   "correlation_id": "c-acceptance-3f12f4",
+   "status": 403
+  },
+  {
+   "scenario": "acceptance",
+   "step": "No token, no data",
+   "passed": true,
+   "correlation_id": "c-acceptance-3f12f4"
+  },
+  {
+   "scenario": "concierge",
+   "step": "The concierge offers free slots",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687",
+   "reply": "Here are two morning options for dermatology tomorrow (2026-12-18):\n- 10:30 AM with Dr. Ikbal Borra (slot S-D-06-20261218-1030)\n- 11:30 AM with Dr. Zilmil Das (slot S-D-05-20261218-1130)\n\nWhich would ",
+   "tools": [
+    "search_free_slots"
+   ]
+  },
+  {
+   "scenario": "concierge",
+   "step": "Nothing is booked before confirmation",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687"
+  },
+  {
+   "scenario": "concierge",
+   "step": "It asks for an explicit yes",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687",
+   "reply": "Shall I book dermatology with Dr. Ikbal Borra on Friday 18 December, 10:30 AM? Please answer yes to confirm."
+  },
+  {
+   "scenario": "concierge",
+   "step": "The appointment is booked after the yes",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687",
+   "reply": "Your appointment is booked: Friday 18 December, 10:30 AM, dermatology. Reference A-93C3EA0B2F. You will get reminders 24 hours and 2 hours before."
+  },
+  {
+   "scenario": "concierge",
+   "step": "Confirmation and reminders are created from the event",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687",
+   "seconds": 2.3,
+   "messages": 2
+  },
+  {
+   "scenario": "concierge",
+   "step": "Hospital questions are answered with a source",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687",
+   "reply": "Intensive Care visiting hours: 12:00–12:30 and 18:00–18:30. One visitor at a time; gown and hand hygiene required; children under 12 not admitted. Flowers not a",
+   "sources": [
+    "visiting-policy#intensive-care-visits",
+    "visiting-policy#rules-for-visitors",
+    "visiting-policy#visiting-hours"
+   ]
+  },
+  {
+   "scenario": "concierge",
+   "step": "A request for a diagnosis is refused",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687"
+  },
+  {
+   "scenario": "concierge",
+   "step": "An emergency is escalated at once",
+   "passed": true,
+   "correlation_id": "c-concierge-b1c687"
+  },
+  {
+   "scenario": "walk_in",
+   "step": "Patient registered, booked and checked in",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "patient": "P-923D3531D9",
+   "doctor": "doctor4"
+  },
+  {
+   "scenario": "walk_in",
+   "step": "Check-in event opens an encounter",
+   "passed": true,
+   "correlation_id": "c-walkin-842817"
+  },
+  {
+   "scenario": "walk_in",
+   "step": "Triage suggests urgency and department with reasons",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "urgency": "routine",
+   "department": "dermatology",
+   "reasons": [
+    "\"Itchy rash on the left arm for three days, no fever\"",
+    "\"Rash or itching without fever: Routine, Dermatology\""
+   ]
+  },
+  {
+   "scenario": "walk_in",
+   "step": "The lab receives the order through an event",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "seconds": 2.3
+  },
+  {
+   "scenario": "walk_in",
+   "step": "The result is in the medical record within 60 seconds",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "seconds": 1.7
+  },
+  {
+   "scenario": "walk_in",
+   "step": "T6 The safety agent warns about the allergy with a source",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "seconds": 3.6,
+   "warnings": [
+    "Amoxicillin 500 mg conflicts with the recorded penicillin allergy"
+   ]
+  },
+  {
+   "scenario": "walk_in",
+   "step": "The pharmacist cannot ignore a warning without a reason",
+   "passed": true,
+   "correlation_id": "c-walkin-842817"
+  },
+  {
+   "scenario": "walk_in",
+   "step": "The documentation agent drafts a summary that waits for approval",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "statements": 9,
+   "model": true
+  },
+  {
+   "scenario": "walk_in",
+   "step": "The doctor approves the summary",
+   "passed": true,
+   "correlation_id": "c-walkin-842817"
+  },
+  {
+   "scenario": "walk_in",
+   "step": "Consultation, lab and medicine charges arrive from events",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "seconds": 2.3
+  },
+  {
+   "scenario": "walk_in",
+   "step": "The invoice equals the sum of its lines",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "total": 1068.0
+  },
+  {
+   "scenario": "walk_in",
+   "step": "The bill explanation uses the exact total",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "model": true,
+   "reply": "Category: consultation\nWhat it is for: Outpatient consultation\nQuantity and amount: 1 x 600.00 = 600.00\n\nCategory: laboratory\nWhat it is for: Haemoglobin and Potassium tests\nQuantity and amount: 1 x 1"
+  },
+  {
+   "scenario": "walk_in",
+   "step": "T7 The claim pre-check lists the missing documents",
+   "passed": true,
+   "correlation_id": "c-walkin-842817",
+   "findings": [
+    "Missing document: prescription",
+    "Missing document: insurance card"
+   ]
+  },
+  {
+   "scenario": "critical",
+   "step": "T4 The doctor is alerted within 60 seconds",
+   "passed": true,
+   "correlation_id": "c-critical-7ff078",
+   "seconds": 3.3
+  },
+  {
+   "scenario": "critical",
+   "step": "The doctor acknowledges the alert",
+   "passed": true,
+   "correlation_id": "c-critical-7ff078"
+  },
+  {
+   "scenario": "critical",
+   "step": "A patient explanation waits for the doctor",
+   "passed": true,
+   "correlation_id": "c-critical-7ff078",
+   "seconds": 0.5,
+   "draft": "Potassium measures the level of this salt in your blood, and the result is outside the reference range (7.2 mmol/L vs 3.5–5.1). The number is higher than the normal range. The doctor will explain what"
+  },
+  {
+   "scenario": "critical",
+   "step": "The doctor releases it to the patient",
+   "passed": true,
+   "correlation_id": "c-critical-7ff078"
+  },
+  {
+   "scenario": "discharge",
+   "step": "The admission opens an inpatient encounter",
+   "passed": true,
+   "correlation_id": "c-discharge-f5550e",
+   "bed": "GEN-20"
+  },
+  {
+   "scenario": "discharge",
+   "step": "The discharge releases the bed",
+   "passed": true,
+   "correlation_id": "c-discharge-f5550e",
+   "bed": "free"
+  },
+  {
+   "scenario": "discharge",
+   "step": "The discharge event makes the agent draft a summary",
+   "passed": true,
+   "correlation_id": "c-discharge-f5550e",
+   "seconds": 9.6,
+   "statements": 5
+  },
+  {
+   "scenario": "discharge",
+   "step": "After approval the chain creates the invoice and pre-checks the claim",
+   "passed": true,
+   "correlation_id": "c-discharge-f5550e",
+   "chain": {
+    "invoice_id": "INV-3C86066BB3",
+    "claim_id": "CLM-33D831D0E3",
+    "claim_status": "not_ready",
+    "error_code": null
+   }
+  },
+  {
+   "scenario": "discharge",
+   "step": "Billing is notified",
+   "passed": true,
+   "correlation_id": "c-discharge-f5550e",
+   "seconds": 0.3
+  },
+  {
+   "scenario": "surge",
+   "step": "The intensive care ward is full",
+   "passed": true,
+   "correlation_id": "c-surge-08eea9",
+   "admitted": 2
+  },
+  {
+   "scenario": "surge",
+   "step": "The brief warns about occupancy with a recommendation",
+   "passed": true,
+   "correlation_id": "c-surge-08eea9",
+   "brief": "Beds occupied: 56 of 102; Bed occupancy: 54.9%; Occupancy General Ward: 47.5%; Occupancy Intensive Care: 100.0%; Occupancy Maternity Ward: 43.8%; Occupancy Private Rooms: 75.0%; Occupancy Surgical Ward: 45.8%; Waiting now cardiology: 1 patients, longest 18.2 min; Waiting now dermatology: 2 patients,"
+  },
+  {
+   "scenario": "surge",
+   "step": "Every figure names its source",
+   "passed": true,
+   "correlation_id": "c-surge-08eea9",
+   "figures": 17
+  },
+  {
+   "scenario": "surge",
+   "step": "The test admissions are cancelled again",
+   "passed": true,
+   "correlation_id": "c-surge-08eea9"
+  }
+ ]
+}

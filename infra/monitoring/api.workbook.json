@@ -1,0 +1,218 @@
+{
+ "version": "Notebook/1.0",
+ "items": [
+  {
+   "type": 1,
+   "content": {
+    "json": "# API and Dependency Performance\nAudience: Developers, SRE. Synthetic data only."
+   },
+   "name": "title"
+  },
+  {
+   "type": 9,
+   "name": "parameters",
+   "content": {
+    "version": "KqlParameterItem/1.0",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "parameters": [
+     {
+      "id": "817c76ab-c70e-5d27-87c8-d4fcad049b3b",
+      "version": "KqlParameterItem/1.0",
+      "name": "TimeRange",
+      "type": 4,
+      "isRequired": true,
+      "value": {
+       "durationMs": 86400000
+      },
+      "typeSettings": {
+       "selectableValues": [
+        {
+         "durationMs": 3600000
+        },
+        {
+         "durationMs": 14400000
+        },
+        {
+         "durationMs": 86400000
+        },
+        {
+         "durationMs": 172800000
+        },
+        {
+         "durationMs": 604800000
+        }
+       ]
+      }
+     },
+     {
+      "id": "818bbc3e-cfbc-5a4a-9142-1f072a3e53fe",
+      "version": "KqlParameterItem/1.0",
+      "name": "Service",
+      "type": 2,
+      "isRequired": true,
+      "value": "*",
+      "query": "AppRequests | where TimeGenerated > ago(7d) | distinct AppRoleName | project value = AppRoleName, label = AppRoleName | union (print value = '*', label = 'All services') | order by value asc",
+      "queryType": 0,
+      "resourceType": "microsoft.operationalinsights/workspaces"
+     }
+    ]
+   }
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize sum(ItemCount)",
+    "size": 4,
+    "title": "Requests",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-0"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize round(percentile(DurationMs, 95))",
+    "size": 4,
+    "title": "p95 latency (ms)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-1"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.cache.requests' | summarize round(100.0 * sumif(Sum, tostring(Properties['result']) == 'hit') / sum(Sum), 1)",
+    "size": 4,
+    "title": "Slot cache hit rate (%)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-2"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppDependencies | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Success == false | summarize sum(ItemCount)",
+    "size": 4,
+    "title": "Failed dependency calls",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "25",
+   "name": "panel-3"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | summarize Calls = sum(ItemCount), p50_ms = round(percentile(DurationMs, 50)), p95_ms = round(percentile(DurationMs, 95)), Max_ms = round(max(DurationMs)) by Service = AppRoleName, Operation = Name | order by p95_ms desc | take 15",
+    "size": 1,
+    "title": "Slowest operations",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "100",
+   "name": "panel-4"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppRequests | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') | where toint(ResultCode) >= 400 | summarize sum(ItemCount) by bin(TimeGenerated, {TimeRange:grain}), ResultCode",
+    "size": 1,
+    "title": "Responses by status code",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-5"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppTraces | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and isnotempty(tostring(Properties['error_code'])) | summarize Errors = sum(ItemCount) by Code = tostring(Properties['error_code']) | order by Errors desc | take 12",
+    "size": 1,
+    "title": "Errors by code",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "barchart"
+   },
+   "customWidth": "50",
+   "name": "panel-6"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppDependencies | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and DependencyType == 'postgresql' | summarize round(percentile(DurationMs, 95), 1) by bin(TimeGenerated, {TimeRange:grain}), AppRoleName",
+    "size": 1,
+    "title": "Database query p95 (ms)",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "linechart"
+   },
+   "customWidth": "50",
+   "name": "panel-7"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AzureMetrics | where TimeGenerated {TimeRange} and ResourceProvider == 'MICROSOFT.DBFORPOSTGRESQL' and MetricName in ('cpu_percent', 'active_connections', 'memory_percent', 'storage_percent') | summarize Average = round(avg(Average), 1), Maximum = round(max(Maximum), 1) by MetricName",
+    "size": 1,
+    "title": "Database CPU and connections",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "50",
+   "name": "panel-8"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppDependencies | where TimeGenerated {TimeRange} | where ('{Service}' == '*' or AppRoleName == '{Service}') and Success == false | summarize Failed = sum(ItemCount) by Target | order by Failed desc | take 12",
+    "size": 1,
+    "title": "Dependency failures by target",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "barchart"
+   },
+   "customWidth": "50",
+   "name": "panel-9"
+  },
+  {
+   "type": 3,
+   "content": {
+    "version": "KqlItem/1.0",
+    "query": "AppMetrics | where TimeGenerated {TimeRange} and Name == 'sh.http.circuit_events' | summarize Events = sum(Sum), Last = max(TimeGenerated) by Service = AppRoleName, Dependency = tostring(Properties['dependency']), State = tostring(Properties['state']) | order by Last desc",
+    "size": 1,
+    "title": "Circuit breaker events",
+    "queryType": 0,
+    "resourceType": "microsoft.operationalinsights/workspaces",
+    "visualization": "table"
+   },
+   "customWidth": "50",
+   "name": "panel-10"
+  }
+ ],
+ "$schema": "https://github.com/Microsoft/Application-Insights-Workbooks/blob/master/schema/workbook.json"
+}

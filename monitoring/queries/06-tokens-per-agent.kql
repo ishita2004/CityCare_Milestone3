@@ -1,0 +1,5 @@
+// Token use and cost per agent and day
+AppMetrics
+| where TimeGenerated > ago(7d) and Name == 'sh.llm.tokens'
+| summarize In = sumif(Sum, tostring(Properties['kind']) == 'input'), Out = sumif(Sum, tostring(Properties['kind']) == 'output') by bin(TimeGenerated, 1d), Agent = tostring(Properties['agent'])
+| extend CostUSD = round(In * 0.05 / 1e6 + Out * 0.40 / 1e6, 5)

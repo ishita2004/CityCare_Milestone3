@@ -1,0 +1,11 @@
+-r common/requirements.txt
+-r agents/requirements.txt
+fpdf2==2.9.0
+azure-storage-blob==12.31.1
+pytest==9.2.0
+pytest-asyncio==1.5.0
+ruff==0.17.7
+pyyaml==6.0.5
+jsonschema==4.26.0
+faker==40.69.0
+playwright==1.66.0

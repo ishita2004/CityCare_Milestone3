@@ -1,0 +1,4 @@
+// Why events were dead-lettered
+AppTraces
+| where TimeGenerated > ago(24h) and Message == 'event.dead_lettered'
+| summarize Events = sum(ItemCount), Last = max(TimeGenerated) by Consumer = AppRoleName, Event = tostring(Properties['event_type']), Reason = tostring(Properties['reason'])

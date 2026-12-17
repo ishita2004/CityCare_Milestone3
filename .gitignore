@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.env.local
+infra/.suffix
+infra/.secrets*
+infra/outputs.json
+.pytest_cache/
+*.log
+.local/
+node_modules/
+
+infra/.tag

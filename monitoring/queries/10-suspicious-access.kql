@@ -1,0 +1,6 @@
+// Accounts with many refusals, by address
+AppTraces
+| where TimeGenerated > ago(24h) and Message in ('access.denied', 'auth.failed', 'auth.login_failed')
+| summarize Refusals = sum(ItemCount), First = min(TimeGenerated), Last = max(TimeGenerated) by Source = tostring(Properties['source']), Account = tostring(Properties['subject']), Message
+| where Refusals > 5
+| order by Refusals desc
