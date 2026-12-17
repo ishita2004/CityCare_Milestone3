@@ -201,17 +201,19 @@ async function nBeds() {
 }
 
 // ---------------------------------------------------------------- doctor
+// reference ranges hold no patient data: the last copy keeps the doctor's screens working while the lab service is down
+const labRanges = () => get("/lab/reference-ranges").then((r) => { localStorage.setItem("ranges", JSON.stringify(r)); return r; }).catch(() => JSON.parse(localStorage.getItem("ranges") || '{"items":[]}'));
 async function dWork() {
-  const [w, p, al, ap] = await Promise.all([get("/encounters?mine=true&status=waiting"), get("/encounters?mine=true&status=in_consultation"), get("/lab/alerts"), get("/approvals").catch(() => ({ items: [] }))]);
+  const [w, p, al, ap] = await Promise.all([get("/encounters?mine=true&status=waiting"), get("/encounters?mine=true&status=in_consultation"), get("/lab/alerts").catch(() => ({ items: [], down: true })), get("/approvals").catch(() => ({ items: [] }))]);
   const open = al.items.filter((a) => a.status !== "acknowledged" && (!session.doctor_id || a.doctor_id === session.doctor_id));
   const line = (e) => h("div", { className: "item" }, e.status === "waiting" ? waited(e.checked_in_at) : h("span", { className: "dot" }, icon("pulse")), h("div", { className: "grow" }, h("b", {}, e.patient_id), h("span", { className: "muted" }, `${VISIT[e.type] || nice(e.type)}, arrived ${when(e.checked_in_at)}`)), act(e.status === "waiting" ? "Start visit" : "Open record", async () => { if (e.status === "waiting") await post(`/encounters/${e.id}/start`); dEncounter(e.id); }, "primary"));
-  show("My patients", w.items.length ? `${w.items.length} waiting for you.` : "Nobody is waiting for you.", open.map((a) => h("div", { className: "alertbox", role: "alert" }, icon("flask"), h("div", {}, h("b", {}, `Critical lab value: ${a.code}`), h("br"), `Patient ${a.patient_id}, order ${a.order_id}, ${when(a.detected_at)}`), act("Acknowledge", async () => { await post(`/lab/alerts/${a.id}/acknowledge`); toast("Acknowledged"); dWork(); }, "primary"))),
-    stats([[w.items.length, "waiting"], [p.items.length, "in consultation"], [open.length, "critical values open", open.length > 0], [ap.items.length, "AI drafts to approve"]]),
+  show("My patients", w.items.length ? `${w.items.length} waiting for you.` : "Nobody is waiting for you.", al.down && h("div", { className: "alertbox", role: "alert" }, icon("flask"), h("div", {}, h("b", {}, "The lab service is not reachable"), h("br"), "Critical values cannot be shown here at the moment. Phone the lab for urgent results.")), open.map((a) => h("div", { className: "alertbox", role: "alert" }, icon("flask"), h("div", {}, h("b", {}, `Critical lab value: ${a.code}`), h("br"), `Patient ${a.patient_id}, order ${a.order_id}, ${when(a.detected_at)}`), act("Acknowledge", async () => { await post(`/lab/alerts/${a.id}/acknowledge`); toast("Acknowledged"); dWork(); }, "primary"))),
+    stats([[w.items.length, "waiting"], [p.items.length, "in consultation"], [al.down ? "?" : open.length, "critical values open", al.down || open.length > 0], [ap.items.length, "AI drafts to approve"]]),
     h("div", { className: "cols" }, card("Waiting", w.items.length ? h("div", { className: "list" }, w.items.map(line)) : empty("The waiting list is empty.", "clock")), card("In consultation", p.items.length ? h("div", { className: "list" }, p.items.map(line)) : empty("No open consultation.", "people"))));
   timer = setInterval(() => { if (!document.hidden) dWork().catch(() => {}); }, 20000);
 }
 async function dEncounter(id) {
-  const [r, ranges, stock] = await Promise.all([get("/encounters/" + id), get("/lab/reference-ranges"), get("/stock")]);
+  const [r, ranges, stock] = await Promise.all([get("/encounters/" + id), labRanges(), get("/stock")]);
   const e = r.encounter, again = () => dEncounter(id), busy = h("div"), v = r.vitals.at(-1), live = e.status !== "closed";
   const note = (k, label) => form([h("input", { type: "hidden", name: "kind", value: k }), h("label", {}, label, h("textarea", { name: "text", required: true }))], "Save " + k, async (x) => { await post(`/encounters/${id}/notes`, x); again(); });
   show(`Patient ${e.patient_id}`, `${dept(e.department)}, ${nice(e.status)}`,
@@ -229,7 +231,7 @@ async function dEncounter(id) {
       }))));
 }
 async function approvals() {
-  const items = (await get("/approvals")).items, admin = session.role === "administrator", norm = session.role === "doctor" ? (await get("/lab/reference-ranges")).items : [];
+  const items = (await get("/approvals")).items, admin = session.role === "administrator", norm = session.role === "doctor" ? (await labRanges()).items : [];
   const one = (a) => {
     const p = a.payload || {}, edit = p.text ? h("textarea", { rows: Math.min(12, 1 + p.text.split("\n").reduce((n, l) => n + 1 + Math.floor(l.length / 135), 0)), className: "draft" }, p.text) : null, why = h("input", { placeholder: "Reason (needed to reject)" });
     const boxes = p.statements?.map((s) => h("input", { value: s.text, className: "draft", "aria-label": "Statement from " + s.source }));

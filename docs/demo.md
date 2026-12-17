@@ -41,12 +41,16 @@ The demo runs on the local set-up: the Azure resource group was deleted on 17 De
 |---|---|---|
 | 1. Break it | `docker compose stop lab-service` | `az containerapp revision deactivate -g "$RESOURCE_GROUP" -n shp-lab --revision <name>` |
 | 2. See the effect | `labtech1`: the lab orders do not load. `patient1`: booking by chat still works | Same |
-| 3. See the queue | A doctor orders a lab test. `sre1`, *Queues and alerts*: a message waits for the lab service | Same, and the alert *service-down* arrives. In the drill this took 7 min 45 s, so make the fault at minute 16 if you want to show it live |
+| 3. See the queue | A doctor sees the warning that the lab is not reachable, and can still order a lab test. `sre1`, *Queues and alerts*: a message waits for the lab service | Same, and the alert *service-down* arrives. In the drill this took 7 min 45 s, so make the fault at minute 16 if you want to show it live |
 | 4. Follow the runbook | [service-down](../monitoring/runbook.md#service-down) | Same |
 | 5. Repair it | `docker compose start lab-service` | `az containerapp revision activate -g "$RESOURCE_GROUP" -n shp-lab --revision <name>` |
 | 6. Prove that nothing is lost | `labtech1`: the new order is there | Same |
 
 The local set-up has no Azure Monitor, so no alert is sent there. Say so.
+
+## Video
+
+`python scripts/demo_video.py --out <file.mp4>` records the demo from the running local platform, with captions and a computer voice (Windows only). The dashboards in it are pictures from Azure and are marked as such.
 
 ## If something goes wrong
 
