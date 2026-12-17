@@ -6,6 +6,12 @@ A hospital built from ten services and seven AI agents, built for Azure Containe
 
 ![Booking by chat](docs/screenshots/app/work-2-chat-booked.png)
 
+## Demo video
+
+**[Watch the demo (7 minutes, with voice and captions)](https://github.com/ishita2004/CityCare_Milestone3/blob/main/docs/demo-video.mp4)**
+
+It shows the five scenarios and a live fault on the local set-up. The dashboards in it are pictures from Azure and are marked as such. If the player does not start, use [the direct download](https://github.com/ishita2004/CityCare_Milestone3/raw/main/docs/demo-video.mp4).
+
 ## What it does
 
 | You are | You can |
@@ -87,6 +93,8 @@ Results are in the [test report](docs/test-report.md).
 | [Incident report](docs/incident-report.md) | Five drills, one review and one real incident |
 | [Walkthrough](docs/walkthrough.md) | Every phase: where to look and what proves it |
 | [Screenshots](docs/screenshots/README.md) | The running system, and real command output |
+| [Demo video](docs/demo-video.mp4) | The whole demo in seven minutes |
+| [Repository link](docs/evidence/github-link.txt) | Where this project is on GitHub |
 | [Demo script](docs/demo.md) | Thirty minutes, step by step, with a live fault |
 | [Cost](docs/cost.md) | What it costs, and how to keep it low |
 | [Backlog](docs/backlog.md) | Plan, ownership, definition of done, open items |

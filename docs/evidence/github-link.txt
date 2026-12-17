@@ -1,0 +1,5 @@
+Smart Hospital Platform, Milestone 3
+
+Repository: https://github.com/ishita2004/CityCare_Milestone3
+Clone:      https://github.com/ishita2004/CityCare_Milestone3.git
+Demo video: https://github.com/ishita2004/CityCare_Milestone3/blob/main/docs/demo-video.mp4
